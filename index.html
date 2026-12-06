@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Zihin Kodlama Mezuniyet Semineri</title>
-<!-- derleme 2026-12-06 10:55 · zk-mezuniyet-sunum · 67 slayt -->
+<!-- derleme 2026-12-06 15:37 · zk-mezuniyet-sunum · 64 slayt -->
 <script>window.__zkHatalar = []; window.addEventListener('error', function (e) { window.__zkHatalar.push(String(e.message || 'hata') + (e.lineno ? ' (satır ' + e.lineno + ')' : '')); });</script>
 <style>
 /* Zihin Kodlama UI Dili — generated from tokens.json */
@@ -1363,7 +1363,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 /* parcalar/halka.css */
 /* ==========================================================================
    parcalar/halka.css · HALKA AİLESİ (süs bileşenleri, yazısız çizimler)
-   C09 Gerçeklik 4'lüsü ve Muhteşem 5'li zinciri · C10 beş araç şeması · C15 zincir · C16 nokta ızgarası
+   C09 Gerçeklik 4'lüsü ve Muhteşem 5'li zinciri (bakla) · C10 beş araç şeması · C15 zincir · C16 nokta ızgarası
    C28 odak halkası · C31 saat kadranı · C32 ekran ızgarası · C34 iç içe halkalar · C35 tek çizgi beden
    C36 konuşma dalgaları · C37 üç bağ · C39 göz çizgisi · C44 kask · C45 fidan
    Katalog: anlama/kurulum/parca-katalogu-halka.md · Deneme: ornek/04-parca-halka.html
@@ -1434,11 +1434,23 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 }
 
 /* ------------------------------------------------- C09 zincir (Y41) -- */
-/* İki yatay zincir: 4 halka (Gerçeklik 4'lüsü) ve 5 halka (Muhteşem 5'li); halka r 52, merkez aralığı 86 sp.
-   Zincir merkezleri y 140 ve y 420: iki satır arası 280 sp, metin grupları aynı aralıkla dizilir. Halkalar birbirine
-   geçer (önde kalan halka arkadakinin üstünden geçer, arkadakinde boşluk kalır); son halka turuncu (sonuç).
-   Halkalar motorla sırayla çizilir (ciz, --gecikme 0-520 ms): son halka 1,5 sn içinde biter. */
-.p-c09 { width: 454px; height: 560px; }
+/* İki yatay zincir: 4 bakla (Gerçeklik 4'lüsü) ve 5 bakla (Muhteşem 5'li). Tur 4 düzeltmesi (Eren, 6 Aralık 2026:
+   "halka değil de zincir olarak yapalım birbirine tutunsun"): yan yana halkalar Audi logosu gibi durduğu için yerine
+   birbirinin deliğinden geçen dolu bant baklalar geldi. Bakla 140,8 × 88 sp (dış yarıçap 44, bant 15, düz kısım
+   52,8); adım 103,8 sp; komşu baklanın ucu öbürünün deliğindedir, iki bant arası 7 sp. Zincir merkezleri y 140 ve
+   y 420 (iki satır arası 280 sp, metin grupları aynı aralıkla dizilir); beşli zincir 560, dörtlü 456 sp genişliktedir.
+   Örgü: her çiftte üst kesişimde soldaki, alt kesişimde sağdaki bakla öndedir; öndeki baklanın iki yanında 3 sp zemin
+   renginde boşluk (kılıf) kalır. Soldaki baklanın sağ ucunun üst çeyreği (.p-c09-ust) sağdaki baklanın üstüne yeniden
+   çizilir; kılıf yayları 8-82 derecededir, uçları dolgunun içinde kaldığı için dikiş izi bırakmaz.
+   Renk: baklalar kağıt rengiyle zeminin %80 karışımı (opak: üst üste binen parça parlamaz); son bakla turuncu (sonuç).
+   Hareket: baklalar motorla sırayla sağdan gelip bir öncekine takılır (sag, --gecikme 0-720 ms, 130 ms ara). Üst
+   çeyrek kaymaz: sağdaki bakla başladıktan 300 ms sonra yerinde belirir (solma), bakla o anda öne geçer ve takılır.
+   Böylece saydamlıkla açılan iki katman üst üste binip parlamaz. Son bakla 1,9 sn içinde oturur; yazı beklemez. */
+.p-c09 { --p-c09-bakla: color-mix(in srgb, var(--z-guclu) 80%, var(--z-zemin)); width: 560px; height: 560px; }
+.p-c09 .p-c09-bant { fill: var(--p-c09-bakla); fill-rule: evenodd; }
+.p-c09 .p-c09-bakla > .p-c09-bant { stroke: var(--z-zemin); stroke-width: calc(6px / var(--p-olcek)); paint-order: stroke; }
+.p-c09 .p-c09-bakla--son > .p-c09-bant { fill: var(--p-vurgu); }
+.p-c09 .p-c09-kilif { fill: none; stroke: var(--z-zemin); stroke-width: calc(6px / var(--p-olcek)); stroke-linecap: butt; }
 
 /* ------------------------------------------- C10 beş araç şeması (Y52) -- */
 /* Beş kare kutu (104 sp), iki grup: üçü dolu (ZK), ikisi çizgi (Akademi). Grup içi 24 sp, gruplar arası 48 sp;
@@ -1969,7 +1981,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   .slayt [data-cik]:has(> .p-halka) { transition-duration: 1ms !important; transition-delay: 0ms !important; }
 }
 </style>
-<style>.s-y120 .video-kap{display:none}</style></head>
+</head>
 <body class="zk yukleniyor">
 
 <div id="perde">
@@ -2251,7 +2263,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
       <div class="foto-metin">
         <h2 class="t-baslik"><span class="t-baglam">Zihin Kodlama ekibini kurarken</span> iş arkadaşları değil, yol arkadaşları var etmeyi tercih ettim.</h2>
         <p class="t-alt">Bu da mı benden <span class="tasi-soz p-c03 p-c03--son" data-tasi="c03-oturu">ötürü</span>?</p>
-        <p class="t-alt" data-adim="1">3’üncü seçenekte yeni bir <span class="anlam" data-efekt="bam" data-bam-sessiz>Özel Kuvvetler Timimi</span> kurdum.</p>
+        <p class="t-alt" data-adim="1">3’üncü seçenekte yeni bir <span class="anlam" data-efekt="bam" data-bam-sessiz>Özel Kuvvetler Timi</span> kurdum.</p>
       </div>
   </div>
 </section>
@@ -2747,10 +2759,12 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="otuz-gun"].s-y31 .ozet-satir, [data-bolum="otuz-gun"].s-y33 .ozet-satir, [data-bolum="otuz-gun"].s-y34 .ozet-satir, [data-bolum="otuz-gun"].s-y35 .ozet-satir { margin: 0; font-weight: 700; color: var(--z-guclu); }
   /* Y36 · ikiz kare: yazı sol yarının sisli göğünde, ara çizgiyi kesmez */
   [data-bolum="otuz-gun"].s-y36 .alan { left: 96px; top: 96px; width: 763px; height: 464px; }
-  /* Y41 · zincirler solda, metin grupları zincir merkezleriyle aynı satırda (280 sp aralık); kelimeler en çok iki satır; sağ alttaki sessiz ağdan uzak */
-  [data-bolum="otuz-gun"].s-y41 .yer-c09 { left: 96px; top: 340px; width: 454px; height: 560px; }
-  [data-bolum="otuz-gun"].s-y41 .alan { left: 96px; top: 200px; width: 1440px; height: 700px; }
-  [data-bolum="otuz-gun"].s-y41 .sema-gruplar { grid-template-rows: 280px 280px; gap: 0; margin-left: 542px; max-width: 1060px; }
+  /* Y41 · zincirler solda, metin grupları zincir merkezleriyle aynı satırda (280 sp aralık); kelimeler en çok iki satır; sağ alttaki sessiz ağdan uzak.
+     Tur 4 düzeltmesi (6 Aralık 2026): halkalar yerine birbirine geçen baklalar; zincir 454 sp'den 560 sp'ye büyüdü, metin 106 sp sağa kaydı
+     (sütun genişliği aynı 898 sp: satır kırılımları değişmez). */
+  [data-bolum="otuz-gun"].s-y41 .yer-c09 { left: 96px; top: 340px; width: 560px; height: 560px; }
+  [data-bolum="otuz-gun"].s-y41 .alan { left: 96px; top: 200px; width: 1546px; height: 700px; }
+  [data-bolum="otuz-gun"].s-y41 .sema-gruplar { grid-template-rows: 280px 280px; gap: 0; margin-left: 648px; max-width: 1060px; }
   [data-bolum="otuz-gun"].s-y41 .sema-grup { align-self: center; gap: var(--bosluk-2); }
   /* Y42 · tek iddia, sol eksende dikey ortada; ikinci cümle tek satırda kalır; sağdaki ağ çekirdeğinden uzak */
   [data-bolum="otuz-gun"].s-y42 .alan { left: 96px; top: 96px; width: 1500px; height: 888px; }
@@ -3019,42 +3033,26 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 <section data-no="36" class="slayt d-sema s-y41" data-bolum="otuz-gun" data-plan="Y41" data-zemin="gece" data-ag="sessiz" data-ag-yer="sag-alt">
-  <div class="yer yer-c09"><!--parca:C09--><svg class="p-c09 p-halka" aria-hidden="true" viewBox="0 0 454 560" width="454" height="560">
+  <div class="yer yer-c09"><!--parca:C09--><svg class="p-c09 p-halka" aria-hidden="true" viewBox="0 0 560 560" width="560" height="560">
   <g class="p-c09-zincir p-c09-zincir--4">
-    <path class="p-hl-iz" d="M3 140A52 52 0 0 1 107 140" pathLength="1.000" data-acilis="ciz" style="--gecikme:0ms"/>
-    <path class="p-hl-iz" d="M3 140A52 52 0 0 0 94.5 173.8" pathLength="0.774" data-acilis="ciz" style="--gecikme:0ms"/>
-    <path class="p-hl-iz" d="M101 164.3A52 52 0 0 0 107 140" pathLength="0.155" data-acilis="ciz" style="--gecikme:596ms"/>
-    <path class="p-hl-iz" d="M89 140A52 52 0 0 1 95 115.7" pathLength="0.155" data-acilis="ciz" style="--gecikme:80ms"/>
-    <path class="p-hl-iz" d="M101.5 106.2A52 52 0 0 1 193 140" pathLength="0.774" data-acilis="ciz" style="--gecikme:427ms"/>
-    <path class="p-hl-iz" d="M89 140A52 52 0 0 0 180.5 173.8" pathLength="0.774" data-acilis="ciz" style="--gecikme:80ms"/>
-    <path class="p-hl-iz" d="M187 164.3A52 52 0 0 0 193 140" pathLength="0.155" data-acilis="ciz" style="--gecikme:676ms"/>
-    <path class="p-hl-iz" d="M175 140A52 52 0 0 1 181 115.7" pathLength="0.155" data-acilis="ciz" style="--gecikme:160ms"/>
-    <path class="p-hl-iz" d="M187.5 106.2A52 52 0 0 1 279 140" pathLength="0.774" data-acilis="ciz" style="--gecikme:507ms"/>
-    <path class="p-hl-iz" d="M175 140A52 52 0 0 0 266.5 173.8" pathLength="0.774" data-acilis="ciz" style="--gecikme:160ms"/>
-    <path class="p-hl-iz" d="M273 164.3A52 52 0 0 0 279 140" pathLength="0.155" data-acilis="ciz" style="--gecikme:756ms"/>
-    <path class="p-hl-vurgu" d="M261 140A52 52 0 0 1 267 115.7" pathLength="0.155" data-acilis="ciz" style="--gecikme:240ms"/>
-    <path class="p-hl-vurgu" d="M273.5 106.2A52 52 0 0 1 365 140" pathLength="0.774" data-acilis="ciz" style="--gecikme:587ms"/>
-    <path class="p-hl-vurgu" d="M261 140A52 52 0 0 0 365 140" pathLength="1.000" data-acilis="ciz" style="--gecikme:240ms"/>
+    <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:0ms"><path class="p-c09-bant" d="M46 96H98.8A44 44 0 0 1 98.8 184H46A44 44 0 0 1 46 96ZM46 111H98.8A29 29 0 0 1 98.8 169H46A29 29 0 0 1 46 111Z"/></g>
+    <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:130ms"><path class="p-c09-bant" d="M149.8 96H202.6A44 44 0 0 1 202.6 184H149.8A44 44 0 0 1 149.8 96ZM149.8 111H202.6A29 29 0 0 1 202.6 169H149.8A29 29 0 0 1 149.8 111Z"/></g>
+    <g class="p-c09-ust" data-acilis="solma" style="--gecikme:430ms"><path class="p-c09-kilif" d="M142.4 133.9A44 44 0 0 0 104.9 96.4M127.5 136A29 29 0 0 0 102.8 111.3"/><path class="p-c09-bant" d="M142.8 140A44.0 44.0 0 0 0 98.8 96V111A29 29 0 0 1 127.8 140Z"/></g>
+    <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:260ms"><path class="p-c09-bant" d="M253.6 96H306.4A44 44 0 0 1 306.4 184H253.6A44 44 0 0 1 253.6 96ZM253.6 111H306.4A29 29 0 0 1 306.4 169H253.6A29 29 0 0 1 253.6 111Z"/></g>
+    <g class="p-c09-ust" data-acilis="solma" style="--gecikme:560ms"><path class="p-c09-kilif" d="M246.2 133.9A44 44 0 0 0 208.7 96.4M231.3 136A29 29 0 0 0 206.6 111.3"/><path class="p-c09-bant" d="M246.6 140A44.0 44.0 0 0 0 202.6 96V111A29 29 0 0 1 231.6 140Z"/></g>
+    <g class="p-c09-bakla p-c09-bakla--son" data-acilis="sag" style="--gecikme:390ms"><path class="p-c09-bant" d="M357.4 96H410.2A44 44 0 0 1 410.2 184H357.4A44 44 0 0 1 357.4 96ZM357.4 111H410.2A29 29 0 0 1 410.2 169H357.4A29 29 0 0 1 357.4 111Z"/></g>
+    <g class="p-c09-ust" data-acilis="solma" style="--gecikme:690ms"><path class="p-c09-kilif" d="M350 133.9A44 44 0 0 0 312.5 96.4M335.1 136A29 29 0 0 0 310.4 111.3"/><path class="p-c09-bant" d="M350.4 140A44.0 44.0 0 0 0 306.4 96V111A29 29 0 0 1 335.4 140Z"/></g>
   </g>
   <g class="p-c09-zincir p-c09-zincir--5">
-    <path class="p-hl-iz" d="M3 420A52 52 0 0 1 107 420" pathLength="1.000" data-acilis="ciz" style="--gecikme:200ms"/>
-    <path class="p-hl-iz" d="M3 420A52 52 0 0 0 94.5 453.8" pathLength="0.774" data-acilis="ciz" style="--gecikme:200ms"/>
-    <path class="p-hl-iz" d="M101 444.3A52 52 0 0 0 107 420" pathLength="0.155" data-acilis="ciz" style="--gecikme:796ms"/>
-    <path class="p-hl-iz" d="M89 420A52 52 0 0 1 95 395.7" pathLength="0.155" data-acilis="ciz" style="--gecikme:280ms"/>
-    <path class="p-hl-iz" d="M101.5 386.2A52 52 0 0 1 193 420" pathLength="0.774" data-acilis="ciz" style="--gecikme:627ms"/>
-    <path class="p-hl-iz" d="M89 420A52 52 0 0 0 180.5 453.8" pathLength="0.774" data-acilis="ciz" style="--gecikme:280ms"/>
-    <path class="p-hl-iz" d="M187 444.3A52 52 0 0 0 193 420" pathLength="0.155" data-acilis="ciz" style="--gecikme:876ms"/>
-    <path class="p-hl-iz" d="M175 420A52 52 0 0 1 181 395.7" pathLength="0.155" data-acilis="ciz" style="--gecikme:360ms"/>
-    <path class="p-hl-iz" d="M187.5 386.2A52 52 0 0 1 279 420" pathLength="0.774" data-acilis="ciz" style="--gecikme:707ms"/>
-    <path class="p-hl-iz" d="M175 420A52 52 0 0 0 266.5 453.8" pathLength="0.774" data-acilis="ciz" style="--gecikme:360ms"/>
-    <path class="p-hl-iz" d="M273 444.3A52 52 0 0 0 279 420" pathLength="0.155" data-acilis="ciz" style="--gecikme:956ms"/>
-    <path class="p-hl-iz" d="M261 420A52 52 0 0 1 267 395.7" pathLength="0.155" data-acilis="ciz" style="--gecikme:440ms"/>
-    <path class="p-hl-iz" d="M273.5 386.2A52 52 0 0 1 365 420" pathLength="0.774" data-acilis="ciz" style="--gecikme:787ms"/>
-    <path class="p-hl-iz" d="M261 420A52 52 0 0 0 352.5 453.8" pathLength="0.774" data-acilis="ciz" style="--gecikme:440ms"/>
-    <path class="p-hl-iz" d="M359 444.3A52 52 0 0 0 365 420" pathLength="0.155" data-acilis="ciz" style="--gecikme:1036ms"/>
-    <path class="p-hl-vurgu" d="M347 420A52 52 0 0 1 353 395.7" pathLength="0.155" data-acilis="ciz" style="--gecikme:520ms"/>
-    <path class="p-hl-vurgu" d="M359.5 386.2A52 52 0 0 1 451 420" pathLength="0.774" data-acilis="ciz" style="--gecikme:867ms"/>
-    <path class="p-hl-vurgu" d="M347 420A52 52 0 0 0 451 420" pathLength="1.000" data-acilis="ciz" style="--gecikme:520ms"/>
+    <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:200ms"><path class="p-c09-bant" d="M46 376H98.8A44 44 0 0 1 98.8 464H46A44 44 0 0 1 46 376ZM46 391H98.8A29 29 0 0 1 98.8 449H46A29 29 0 0 1 46 391Z"/></g>
+    <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:330ms"><path class="p-c09-bant" d="M149.8 376H202.6A44 44 0 0 1 202.6 464H149.8A44 44 0 0 1 149.8 376ZM149.8 391H202.6A29 29 0 0 1 202.6 449H149.8A29 29 0 0 1 149.8 391Z"/></g>
+    <g class="p-c09-ust" data-acilis="solma" style="--gecikme:630ms"><path class="p-c09-kilif" d="M142.4 413.9A44 44 0 0 0 104.9 376.4M127.5 416A29 29 0 0 0 102.8 391.3"/><path class="p-c09-bant" d="M142.8 420A44.0 44.0 0 0 0 98.8 376V391A29 29 0 0 1 127.8 420Z"/></g>
+    <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:460ms"><path class="p-c09-bant" d="M253.6 376H306.4A44 44 0 0 1 306.4 464H253.6A44 44 0 0 1 253.6 376ZM253.6 391H306.4A29 29 0 0 1 306.4 449H253.6A29 29 0 0 1 253.6 391Z"/></g>
+    <g class="p-c09-ust" data-acilis="solma" style="--gecikme:760ms"><path class="p-c09-kilif" d="M246.2 413.9A44 44 0 0 0 208.7 376.4M231.3 416A29 29 0 0 0 206.6 391.3"/><path class="p-c09-bant" d="M246.6 420A44.0 44.0 0 0 0 202.6 376V391A29 29 0 0 1 231.6 420Z"/></g>
+    <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:590ms"><path class="p-c09-bant" d="M357.4 376H410.2A44 44 0 0 1 410.2 464H357.4A44 44 0 0 1 357.4 376ZM357.4 391H410.2A29 29 0 0 1 410.2 449H357.4A29 29 0 0 1 357.4 391Z"/></g>
+    <g class="p-c09-ust" data-acilis="solma" style="--gecikme:890ms"><path class="p-c09-kilif" d="M350 413.9A44 44 0 0 0 312.5 376.4M335.1 416A29 29 0 0 0 310.4 391.3"/><path class="p-c09-bant" d="M350.4 420A44.0 44.0 0 0 0 306.4 376V391A29 29 0 0 1 335.4 420Z"/></g>
+    <g class="p-c09-bakla p-c09-bakla--son" data-acilis="sag" style="--gecikme:720ms"><path class="p-c09-bant" d="M461.2 376H514A44 44 0 0 1 514 464H461.2A44 44 0 0 1 461.2 376ZM461.2 391H514A29 29 0 0 1 514 449H461.2A29 29 0 0 1 461.2 391Z"/></g>
+    <g class="p-c09-ust" data-acilis="solma" style="--gecikme:1020ms"><path class="p-c09-kilif" d="M453.8 413.9A44 44 0 0 0 416.3 376.4M438.9 416A29 29 0 0 0 414.2 391.3"/><path class="p-c09-bant" d="M454.2 420A44.0 44.0 0 0 0 410.2 376V391A29 29 0 0 1 439.2 420Z"/></g>
   </g>
 </svg><!--/parca:C09--></div>
   <div class="alan alan--ust">
@@ -3806,7 +3804,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 <!-- bolum: 12-kapanis.html -->
-<!-- 12-kapanis.html · kapanis · Y116-Y121 · betik/plan-derle.py ile kuruldu (kurgu-plani.json sürüm 1) · iskelet-imza 7b471af0199d4b8d. Kurallar: anlama/kurulum/kurulum-sartnamesi.md -->
+<!-- 12-kapanis.html · kapanis · Y116-Y118 (tur 4 düzeltmesi, 6 Aralık 2026: Y119-Y121 çıktı, deste Son Söz'le biter) · betik/plan-derle.py ile kuruldu (kurgu-plani.json sürüm 1) · iskelet-imza 7b471af0199d4b8d. Kurallar: anlama/kurulum/kurulum-sartnamesi.md -->
 <style>
   [data-bolum="kapanis"].slayt .alan { position: absolute; z-index: 2; display: flex; flex-direction: column; justify-content: center; margin: 0; }
   [data-bolum="kapanis"].slayt .alan--ust { justify-content: flex-start; }
@@ -3843,28 +3841,17 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="kapanis"].s-y116 .hediye-satir > .bitisik { display: block; }
   [data-bolum="kapanis"].s-y116 .hediye-panel { text-wrap: balance; color: var(--z-ikincil); }
   [data-bolum="kapanis"].s-y116 .hediye-satir [data-efekt="sayac"] { font-weight: 800; color: var(--z-anlam); }
-  [data-bolum="kapanis"].s-y119 .yan-cizim { position: absolute; z-index: 1; overflow: visible; pointer-events: none; --o-cizgi: var(--z-cizgi-guclu); --o-vurgu: var(--z-isaret); --o-saydam: .42; }
-  [data-bolum="kapanis"].s-y119 .yan-cizim circle { transform-box: fill-box; transform-origin: center; }
+  /* Y118 · Tur 4 düzeltmesi (Eren, 6 Aralık 2026: "kalpleri daha belirgin emojiler yapabiliriz, sevgi emojileri olabilir"):
+     motorun çizgi kalpleri bu slaytta dolu kalp emojisine döner. Üç ton sırayla: turuncu (motorun o-vc'si, her üçüncü kalp),
+     kağıt beyazı ve açık turuncu; her kalbin çevresinde ince kenar (turuncuda ve açık turuncuda kağıt beyazı, beyazda turuncu)
+     fotoğrafın açık göğünde de seçilir. Kalpler 1,6 kat büyür (42-83 sp), ölçek kalbin alt ucundan. Kırmızı kalp yok (palet
+     kuralı). Sayı, yerleşim ve süzülme motorundur (en çok 24, 59 sn'de durur); hareket CSS ile değişmez.
+     Destenin son slaytı budur: kapanış sözleri, şarkı teklifi ve şarkı bu sırayla sunucu tarafından elle yürütülür (sözler notta). */
+  [data-bolum="kapanis"].s-y118 > .ortam-kat .o-sprite > svg { transform: scale(1.6); transform-origin: 50% 100%; }
+  [data-bolum="kapanis"].s-y118 > .ortam-kat .o-c { fill: var(--z-guclu); stroke: var(--z-isaret); stroke-opacity: 1; stroke-width: 1.5px; stroke-linejoin: round; }
+  [data-bolum="kapanis"].s-y118 > .ortam-kat .o-sprite:nth-child(3n+1) .o-c { fill: var(--z-isaret); stroke: var(--z-guclu); }
+  [data-bolum="kapanis"].s-y118 > .ortam-kat .o-sprite:nth-child(3n) .o-c { fill: var(--z-anlam); stroke: var(--z-guclu); }
   [data-bolum="kapanis"].s-y118 .alan { left: 96px; top: 96px; width: 1404px; height: 444px; }
-  [data-bolum="kapanis"].s-y119 .alan { left: 400px; top: 96px; width: 1424px; height: 716px; }
-  [data-bolum="kapanis"].s-y119 .soru > p { width: fit-content; max-width: 100%; }
-  [data-bolum="kapanis"].s-y119 .yan-cizim { left: 1448px; top: 518px; width: 376px; height: 330px; }
-  [data-bolum="kapanis"].s-y120 .alan { left: 96px; top: 96px; width: 1728px; height: 96px; justify-content: flex-start; }
-  [data-bolum="kapanis"].s-y120 .p-c43 { display: flex; align-items: baseline; column-gap: 48px; align-self: flex-start; max-width: none; margin: 0; padding-top: 22px; }
-  [data-bolum="kapanis"].s-y120 .p-c43__ad { display: inline; }
-  [data-bolum="kapanis"].s-y120 .p-c43__kim { display: inline; margin: 0 0 0 20px; }
-  [data-bolum="kapanis"].s-y120 .p-c43__ses { white-space: nowrap; }
-  /* Y120 · Tur 4: eser künyesi önce görünür, video küçük ve çerçeveli durur. 1. tıkla video tam sahneye açılır, künyenin
-     üstüne çıkar ve sesli oynar. Video destenin son slaytıdır. Kutu sahne boyundadır; girişte küçültülmüş durur
-     (görünen kutu 1088×612, künyenin altında ortada). */
-  [data-bolum="kapanis"].s-y120 .video-kap { position: absolute; z-index: 3; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 960px 681px; transform: scale(.5667); transition: transform 720ms var(--egri-yerles); }
-  [data-bolum="kapanis"].s-y120 .video-kap::after { transition: opacity 320ms linear; }
-  [data-bolum="kapanis"].s-y120[data-adim-simdi="1"] .video-kap { transform: none; }
-  [data-bolum="kapanis"].s-y120[data-adim-simdi="1"] .video-kap::after { opacity: 0; }
-  [data-bolum="kapanis"].s-y121 .logo-imza { position: absolute; z-index: 2; left: 96px; top: 96px; width: 160px; margin: 0; }
-  [data-bolum="kapanis"].s-y121 .logo-imza > img { display: block; width: 100%; height: auto; }
-  [data-bolum="kapanis"].s-y121 .alan { left: 320px; top: 96px; width: 1504px; height: 432px; }
-  [data-bolum="kapanis"].s-y121 .kapanis-metin { gap: 24px; }
 </style>
 
 <section data-no="63" class="slayt d-iki s-y116" data-bolum="kapanis" data-plan="Y116" data-zemin="gece" data-ag="kose" data-ag-yer="ust">
@@ -3879,64 +3866,13 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 <section data-no="64" class="slayt d-tam s-y118" data-bolum="kapanis" data-plan="Y118" data-zemin="gece" data-ag="yok" data-ag-yer="sol" data-kamera="sol" data-ortam="kalpler" data-kalp-sayi="24">
-  <!-- C26 kalpler: data-ortam ile motor çizer (çizgi kalp, turuncu ve krem; en çok 24, en geç 60 sn'de durur); yazının arkasında kalır -->
+  <!-- C26 kalpler: data-ortam ile motor çizer (en çok 24, en geç 60 sn'de durur); tur 4 düzeltmesinde bölüm stili onları dolu kalp emojisine çevirir (turuncu, kağıt beyazı, açık turuncu); yazının arkasında kalır -->
   <figure class="tam-gorsel"><img src="medya/gorsel/G18.jpg" alt="El ele siluetler: gün batımında tepede el ele duran yetişkinler, arkadan" style="object-view-box: inset(25.4% 15% 0% 10%)" data-goruntu="kenburns"></figure>
   <div class="alan alan--ust koyu-yazi">
       <div class="tam-yazi">
         <h2 class="t-buyuk">Son Söz</h2>
         <p class="t-alt">Ne Mutlu “İyi Ki Bu Oyunda Beraber Varız!” Diyebilene!</p>
       </div>
-  </div>
-</section>
-
-<section data-no="65" class="slayt d-kapanis s-y121" data-bolum="kapanis" data-plan="Y121" data-zemin="gece" data-ag="tam" data-ag-yer="sag-alt" data-gecis="karart" data-kamera="genel">
-  <figure class="tam-gorsel"><img src="medya/gorsel/G01.jpg" alt="Ütopya ufku: şafakta sakin denizin üstünde uzak, yumuşak ışıklı ufuk; gökyüzü lacivertten kreme açılır" style="object-position: 50% 50%" data-goruntu="kenburns"></figure>
-  <figure class="logo-imza"><img src="medya/gorsel/zk-logo-beyaz.svg" alt=""></figure>
-  <div class="alan alan--ust">
-      <div class="kapanis-metin">
-        <h2 class="t-baslik">Sen yaşadım diyebil diye ZK’yı ve Akademiyi hazırladım!</h2>
-        <p class="t-alt">Her birinizin önünde saygıyla eğiliyorum.</p>
-        <p class="t-alt">İyi ki varsınız. İyi ki beraber varsınız.</p>
-      </div>
-  </div>
-</section>
-
-<section data-no="66" class="slayt d-soru s-y119" data-bolum="kapanis" data-plan="Y119" data-zemin="kagit" data-ag="kose" data-ag-yer="sol-alt">
-  <!-- M01: Burak Hoca portresi (Eren'in vereceği gerçek fotoğraf) · sağ yarı, küçük; yer tutucu yok (karar 32: M01 gelene kadar fotoğrafsız düzen) -->
-  <!-- Yan öğe (tur 2): açık zarf ve içinden yükselen boş kart (teklif); 1. tıkta kartta üç bağlı nota belirir (ortak şarkı). -->
-  <svg class="yan-cizim" aria-hidden="true" focusable="false" viewBox="0 0 376 330">
-    <rect class="o-c" x="8" y="150" width="360" height="172" pathLength="1" data-acilis="ciz" style="--sira:4"/>
-    <polyline class="o-c" points="8,150 188,252 368,150" pathLength="1" data-acilis="ciz" style="--sira:7"/>
-    <polyline class="o-c" points="56,150 56,14 320,14 320,150" pathLength="1" data-acilis="ciz" style="--sira:9"/>
-    <line class="o-c" x1="8" y1="150" x2="56" y2="127" pathLength="1" data-acilis="ciz" style="--sira:11"/>
-    <line class="o-c" x1="368" y1="150" x2="320" y2="127" pathLength="1" data-acilis="ciz" style="--sira:11"/>
-    <circle class="o-d" cx="112" cy="124" r="7" data-adim="1" data-acilis="olcek"/>
-    <circle class="o-d" cx="184" cy="112" r="7" data-adim="1" data-acilis="olcek" style="--sira:1"/>
-    <circle class="o-v" cx="256" cy="120" r="7" data-adim="1" data-acilis="olcek" style="--sira:2"/>
-    <line class="o-c" x1="118" y1="124" x2="118" y2="54" pathLength="1" data-adim="1" data-acilis="ciz" data-ciz-sure="600" style="--sira:1"/>
-    <line class="o-c" x1="190" y1="112" x2="190" y2="48" pathLength="1" data-adim="1" data-acilis="ciz" data-ciz-sure="600" style="--sira:2"/>
-    <line class="o-c" x1="262" y1="120" x2="262" y2="42" pathLength="1" data-adim="1" data-acilis="ciz" data-ciz-sure="600" style="--sira:3"/>
-    <line class="o-c o-k" x1="118" y1="54" x2="262" y2="42" pathLength="1" data-adim="1" data-acilis="ciz" data-ciz-sure="700" style="--sira:6"/>
-  </svg>
-  <div class="alan">
-      <div class="soru">
-        <h2 class="t-buyuk">Sizleri gerçek anlamda çok seviyorum sevgili dostlar</h2>
-        <p class="t-alt" data-efekt="bam" data-bam-sessiz data-bam-olcek="1.6">Size bir teklifim var!</p>
-        <p class="t-alt" data-adim="1">Sizinle ortak bir şarkımız olsun mu?</p>
-      </div>
-  </div>
-</section>
-
-<section data-no="67" class="slayt d-video s-y120" data-bolum="kapanis" data-plan="Y120" data-zemin="gece" data-ag="yok" data-ag-yer="alt" data-kamera="alt">
-  <div class="alan">
-      <div class="p-c43">
-        <h2 class="p-c43__eser"><span class="p-c43__ad t-okuma">‘Yaşamaya Dair’</span> <span class="p-c43__kim t-taban">Fazıl Say, Nazım Oratoryosu</span></h2>
-        <p class="p-c43__ses t-taban">Genco Erkal’ın seslendirdiği</p>
-      </div>
-  </div>
-  <div class="video-kap" data-malzeme="M08">
-    <video data-adim-oynat="1"></video>
-    <span class="oynat" aria-hidden="true"></span>
   </div>
 </section>
     </main>
