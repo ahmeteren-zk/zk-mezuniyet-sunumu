@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Zihin Kodlama Mezuniyet Semineri</title>
-<!-- derleme 2026-12-07 15:45 · zk-mezuniyet-sunum · 70 slayt -->
+<!-- derleme 2026-12-07 16:48 · zk-mezuniyet-sunum · 70 slayt -->
 <script>window.__zkHatalar = []; window.addEventListener('error', function (e) { window.__zkHatalar.push(String(e.message || 'hata') + (e.lineno ? ' (satır ' + e.lineno + ')' : '')); });</script>
 <style>
 /* Zihin Kodlama UI Dili — generated from tokens.json */
@@ -2168,8 +2168,9 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="hayatimdan-1"].slayt .anlam[data-efekt~="bam"] { display: inline-block; }
   [data-bolum="hayatimdan-1"].s-y07 .alan { left: 96px; top: 96px; width: 1728px; height: 808px; }
   [data-bolum="hayatimdan-1"].s-y07 .ayrac { width: 1040px; }
-  [data-bolum="hayatimdan-1"].s-y08 .gorsel--yari-sag { left: 1152px; top: 0px; width: 768px; height: 1080px; }
-  [data-bolum="hayatimdan-1"].s-y08 .alan { left: 96px; top: 96px; width: 960px; height: 888px; }
+  /* Tur 5 dördüncü ek düzeltmesi: aile fotoğrafı (M21) kesilmesin diye görsel 1120 sp, yazı alanı 656 sp. */
+  [data-bolum="hayatimdan-1"].s-y08 .gorsel--yari-sag { left: 800px; top: 0px; width: 1120px; height: 1080px; }
+  [data-bolum="hayatimdan-1"].s-y08 .alan { left: 96px; top: 96px; width: 656px; height: 888px; }
   [data-bolum="hayatimdan-1"].s-y09 .alan { left: 259px; top: 227px; width: 1300px; height: 570px; justify-content: flex-start; }
   [data-bolum="hayatimdan-1"].s-y10 .alan { left: 96px; top: 176px; width: 1464px; height: 600px; justify-content: flex-start; }
   [data-bolum="hayatimdan-1"].s-y09 .yan-cizim { position: absolute; z-index: 1; left: 1520px; top: 104px; width: 300px; height: 240px; overflow: visible; --o-saydam: .7; }
@@ -2178,7 +2179,12 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="hayatimdan-1"].s-y09 .yan-cizim .k, [data-bolum="hayatimdan-1"].s-y10 .yan-cizim .k { stroke-width: 3px; }
   [data-bolum="hayatimdan-1"].s-y09 .yan-cizim .d, [data-bolum="hayatimdan-1"].s-y10 .yan-cizim .d { stroke-width: 7px; }
   [data-bolum="hayatimdan-1"].s-y09 .yan-cizim .t, [data-bolum="hayatimdan-1"].s-y10 .yan-cizim .t { fill: none; stroke: var(--z-isaret); stroke-width: 3px; stroke-linecap: round; }
-  [data-bolum="hayatimdan-1"].s-y11 .alan { left: 96px; top: 96px; width: 1424px; height: 560px; justify-content: flex-end; }
+  /* Tur 5 dördüncü ek düzeltmesi: ekip fotoğrafı (M22) sağ altta 960 x 660 sp; başlık ve 1. tık satırı üstte, tim satırı
+     alta, fotoğrafın yanına iner (yazı alanı tam yükseklik, son satır alt kenara oturur). */
+  [data-bolum="hayatimdan-1"].s-y11 .gorsel--yari-sag { left: 960px; top: 420px; width: 960px; height: 660px; }
+  [data-bolum="hayatimdan-1"].s-y11 .alan { left: 96px; top: 104px; width: 1424px; height: 880px; justify-content: flex-start; }
+  [data-bolum="hayatimdan-1"].s-y11 .foto-metin { height: 100%; grid-template-rows: auto auto 1fr; }
+  [data-bolum="hayatimdan-1"].s-y11 .foto-metin > [data-adim="2"] { align-self: end; }
   [data-bolum="hayatimdan-1"].s-y12 .alan { left: 96px; top: 360px; width: 1728px; height: 448px; justify-content: flex-start; }
   [data-bolum="hayatimdan-1"].s-y12 .ifade { width: 1400px; }
   /* Y13 ve Y13b (Para 1 ve 2) aynı düzendedir: "Para" başlığı ve ev (C04) iki slaytta aynı yerde durur, ikisi de
@@ -2224,8 +2230,8 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="8" class="slayt d-foto s-y08" data-bolum="hayatimdan-1" data-plan="Y08" data-zemin="kagit" data-ag="kose" data-ag-yer="alt">
-  <figure class="gorsel gorsel--yari-sag"><img src="medya/gorsel/G04.jpg" alt="Aile sofrası: akşam ışığında ev yemeği masası; yalnız eller ve kollar, yüz yok" style="object-position: 100% 50%" data-goruntu="kenburns" data-odak="57% 38%"></figure>
+<section data-no="8" class="slayt d-foto s-y08" data-bolum="hayatimdan-1" data-plan="Y08" data-zemin="kagit" data-ag="yok" data-ag-yer="alt" data-kamera="alt">
+  <figure class="gorsel gorsel--yari-sag" data-malzeme="M21"><img src="medya/foto/aile-y08.jpg" alt="Aile fotoğrafı: güneşli bir günde havuz başında altı kişi ve bir köpek" data-goruntu="kenburns" data-odak="47% 30%"></figure>
   <div class="alan">
       <div class="foto-metin">
         <h2 class="t-baslik">İlişkiler</h2>
@@ -2279,7 +2285,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 <section data-no="11" class="slayt d-foto s-y11" data-bolum="hayatimdan-1" data-plan="Y11" data-zemin="kagit" data-ag="kose" data-ag-yer="sag-ust">
-  <figure class="gorsel gorsel--bant"><img src="medya/gorsel/G05.jpg" alt="Sırtta yürüyen siluetler: gün doğumunda arkadan görülen küçük topluluk; biri ötekine elini uzatır" style="object-position: 50% 92.8%" data-goruntu="kenburns"></figure>
+  <figure class="gorsel gorsel--yari-sag" data-malzeme="M22"><img src="medya/foto/tim-y11.jpg" alt="Karlı çam ormanının yanında yol kenarında bir araya gelmiş ekip; sırt çantaları ve yürüyüş sopalarıyla" data-goruntu="kenburns" data-odak="46% 40%"></figure>
   <div class="alan">
       <div class="foto-metin">
         <h2 class="t-baslik"><span class="t-baglam">Zihin Kodlama ekibini kurarken</span> iş arkadaşları değil, yol arkadaşları var etmeyi tercih ettim.</h2>
@@ -2328,7 +2334,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 <section data-no="15" class="slayt d-foto s-y14" data-bolum="hayatimdan-1" data-plan="Y14" data-zemin="gece" data-ag="kose" data-ag-yer="sol">
-  <figure class="gorsel gorsel--yari-sag"><img src="medya/gorsel/G06.jpg" alt="Zeytin gövdesi ve filiz: yaralı yaşlı gövdeden çıkan taze yeşil filiz" style="object-position: 90% 50%" data-goruntu="kenburns"></figure>
+  <figure class="gorsel gorsel--yari-sag" data-malzeme="M19"><img src="medya/foto/hastane-y14.jpg" alt="Hastane odasında yatakta uzanan Burak Dalgül: mavi hasta önlüğü, üstünde beyaz pike örtü" data-goruntu="kenburns" data-odak="44% 45%"></figure>
   <div class="alan">
       <div class="foto-metin">
         <h2 class="t-baslik">Sağlık</h2>
@@ -2369,7 +2375,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 <section data-no="18" class="slayt d-foto s-y17" data-bolum="hayatimdan-1" data-plan="Y17" data-zemin="gece" data-ag="kose" data-ag-yer="sag-alt">
-  <figure class="gorsel gorsel--yari-sol"><img src="medya/gorsel/G24.jpg" alt="Orman yolunda ayrım: ikiye ayrılan sessiz orman yolu; bir kol gölgede, öteki sabah ışığında" style="object-position: 60.3% 50%" data-goruntu="kenburns"></figure>
+  <figure class="gorsel gorsel--yari-sol" data-malzeme="M20"><img src="medya/foto/doktor-y17.jpg" alt="Burak Dalgül ve doktoru kucaklaşırken gülümsüyor: solda koyu formalı doktor, sağda Burak Dalgül" data-goruntu="kenburns" data-odak="50% 35%"></figure>
   <div class="alan">
       <div class="foto-metin">
         <h2 class="t-baslik">Yanma Deneyimim</h2>
