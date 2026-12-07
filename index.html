@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Zihin Kodlama Mezuniyet Semineri</title>
-<!-- derleme 2026-12-07 02:58 · zk-mezuniyet-sunum · 69 slayt -->
+<!-- derleme 2026-12-07 11:21 · zk-mezuniyet-sunum · 70 slayt -->
 <script>window.__zkHatalar = []; window.addEventListener('error', function (e) { window.__zkHatalar.push(String(e.message || 'hata') + (e.lineno ? ' (satır ' + e.lineno + ')' : '')); });</script>
 <style>
 /* Zihin Kodlama UI Dili — generated from tokens.json */
@@ -2832,6 +2832,22 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
      kalınlığını ve rengini korur: bu kural yalnız motorun .t-alt[data-adim] vurgusunu ve geçen maddenin sönmesini kaldırır
      (özgüllük 0,2,1; slayta özel kurallar yine geçerlidir). */
   [data-bolum="otuz-gun"] :is(p, li).duz { font-weight: 500; color: var(--z-metin); }
+  /* Y39 · tur 5 düzeltmesi (Eren, 7 Aralık 2026; sesli not 23.38.36 ve kurgu K0143-K0147): kağıt zemin. 'Bak, anla bunu:'
+     girişte; altı 'Anlamadığın…' satırı 1-6. tıkta birer birer, 7. tıkta soru. Satırların hepsi aynı sol eksende başlar:
+     tekrar eden 'Anlamadığın…' öbeği alt alta bir sütun kurar. §14 giriş öbeği kuralı: sabit öbek t-baglam (500,
+     metin rengi), değişen öbek satırın kendi 800 ağırlığında. Eren 'çok büyük' dedi: satırlar başlık boyunda (80 sp), her biri tek satır; en uzunu 1728 sp'lik
+     alana sığar. Soru, Y31-Y35 özet çizgisinin aynısıyla ayrılır: çizgi kendini çizer, başındaki turuncu düğüm bir sonraki
+     slaytın turuncu vuruşunu haber verir. Ağ yok; kamera Y36'nın noktasında bekler. */
+  [data-bolum="otuz-gun"].s-y39 .alan { left: 96px; top: 96px; width: 1728px; height: 888px; }
+  [data-bolum="otuz-gun"].s-y39 .anla-satirlar { display: grid; gap: 12px; margin-top: 40px; }
+  [data-bolum="otuz-gun"].s-y39 .anla-satirlar > p { white-space: nowrap; }
+  [data-bolum="otuz-gun"].s-y39 .anla-soru { display: grid; gap: 12px; margin-top: 36px; }
+  [data-bolum="otuz-gun"].s-y39 .anla-cizgi { display: block; overflow: visible; }
+  [data-bolum="otuz-gun"].s-y39 .anla-cizgi > path { fill: none; stroke: var(--z-isaret); stroke-width: 2; }
+  [data-bolum="otuz-gun"].s-y39 .anla-dugum { transform-box: fill-box; transform-origin: 50% 50%; }
+  [data-bolum="otuz-gun"].s-y39 .anla-dugum > .ort { fill: var(--z-zemin); }
+  [data-bolum="otuz-gun"].s-y39 .anla-dugum > .halka { fill: none; stroke: var(--z-isaret); stroke-width: 2; }
+  [data-bolum="otuz-gun"].s-y39 .anla-dugum > .nokta { fill: var(--z-isaret); }
   /* Y40 · tur 5 (Eren, 7 Aralık 2026): turuncu vuruş. Girişte alt yarıda 'Krallar gibi, kraliçeler gibi acı çekersin!'; kral ve
      kraliçe tacı ince çizgiyle kendini çizerek kelimelerin üstüne iner (perde-ust ve ciz; motor değişmez). 1. tıkta en üstte
      destenin en büyük yazısı 'Anlamak derin bir mevzudur.' bam ile gelir. Ağ yok; kamera Y36'nın noktasında bekler. */
@@ -3101,7 +3117,28 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="38" class="slayt d-ifade s-y40" data-bolum="otuz-gun" data-plan="Y40" data-zemin="turuncu" data-ag="yok" data-ag-yer="ust" data-kamera="ust">
+<section data-no="38" class="slayt d-liste s-y39" data-bolum="otuz-gun" data-plan="Y39" data-zemin="kagit" data-ag="yok" data-ag-yer="ust" data-kamera="ust">
+  <div class="alan alan--ust">
+      <h2 class="t-baslik">Bak, anla bunu:</h2>
+      <div class="anla-satirlar">
+        <p class="t-baslik" data-adim="1"><span class="t-baglam">Anlamadığın şeyden</span> korkarsın, üzülürsün.</p>
+        <p class="t-baslik" data-adim="2"><span class="t-baglam">Anlamadığın şeye</span> inanırsın.</p>
+        <p class="t-baslik" data-adim="3"><span class="t-baglam">Anlamadığın şeye</span> öfkelenirsin.</p>
+        <p class="t-baslik" data-adim="4"><span class="t-baglam">Anlamadığın şeyden</span> şikayet edersin, eleştirirsin.</p>
+        <p class="t-baslik" data-adim="5"><span class="t-baglam">Anlamadığın şeyle</span> savaşırsın, kaçarsın.</p>
+        <p class="t-baslik" data-adim="6"><span class="t-baglam">Anlamadığın için</span> hayatında 6 konuyu var edersin.</p>
+      </div>
+      <div class="anla-soru" data-adim="7">
+        <svg class="anla-cizgi" aria-hidden="true" focusable="false" viewBox="0 0 1728 32" width="1728" height="32">
+          <path d="M0 16H1728" pathLength="1" data-acilis="ciz" data-ciz-sure="700"/>
+          <g class="anla-dugum" data-acilis="olcek" style="--gecikme:180ms"><circle class="ort" cx="16" cy="16" r="14"/><circle class="halka" cx="16" cy="16" r="15"/><circle class="nokta" cx="16" cy="16" r="7"/></g>
+        </svg>
+        <p class="t-baslik">Peki sonucu ne olur bunun?</p>
+      </div>
+  </div>
+</section>
+
+<section data-no="39" class="slayt d-ifade s-y40" data-bolum="otuz-gun" data-plan="Y40" data-zemin="turuncu" data-ag="yok" data-ag-yer="ust" data-kamera="ust">
   <div class="alan anlam-alan">
       <p class="anlam-soz t-dev" data-adim="1" data-efekt="bam">Anlamak derin bir mevzudur.</p>
   </div>
@@ -3110,7 +3147,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="39" class="slayt d-sema s-y41" data-bolum="otuz-gun" data-plan="Y41" data-zemin="gece" data-ag="sessiz" data-ag-yer="sag-alt">
+<section data-no="40" class="slayt d-sema s-y41" data-bolum="otuz-gun" data-plan="Y41" data-zemin="gece" data-ag="sessiz" data-ag-yer="sag-alt">
   <div class="yer yer-c09"><!--parca:C09--><svg class="p-c09 p-halka" aria-hidden="true" viewBox="0 0 560 560" width="560" height="560">
   <g class="p-c09-zincir p-c09-zincir--4" data-adim="1">
     <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:0ms"><path class="p-c09-bant" d="M46 96H98.8A44 44 0 0 1 98.8 184H46A44 44 0 0 1 46 96ZM46 111H98.8A29 29 0 0 1 98.8 169H46A29 29 0 0 1 46 111Z"/></g>
@@ -3148,7 +3185,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="40" class="slayt d-ifade s-y42" data-bolum="otuz-gun" data-plan="Y42" data-zemin="kagit" data-ag="kose" data-ag-yer="sag">
+<section data-no="41" class="slayt d-ifade s-y42" data-bolum="otuz-gun" data-plan="Y42" data-zemin="kagit" data-ag="kose" data-ag-yer="sag">
   <svg class="yan-oge" aria-hidden="true" focusable="false" viewBox="0 0 480 288" width="480" height="288">
     <path class="kalin" d="M176 112Q176 144 208 144Q176 144 176 176Q176 144 144 144Q176 144 176 112Z" pathLength="1" data-acilis="ciz" data-ciz-sure="1200" style="--sira:2"/>
     <path d="M330 52Q330 70 348 70Q330 70 330 88Q330 70 312 70Q330 70 330 52Z" pathLength="1" data-acilis="ciz" data-ciz-sure="1000" style="--sira:4"/>
@@ -3252,7 +3289,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="ustalik-1"].s-y47 .liste > li.gecti:not(.duz) { color: var(--z-guclu); }
 </style>
 
-<section data-no="41" class="slayt d-ayrac s-y46" data-bolum="ustalik-1" data-plan="Y46" data-zemin="gece" data-ag="tam" data-ag-yer="sol" data-kamera="sol">
+<section data-no="42" class="slayt d-ayrac s-y46" data-bolum="ustalik-1" data-plan="Y46" data-zemin="gece" data-ag="tam" data-ag-yer="sol" data-kamera="sol">
   <figure class="tam-gorsel"><img src="medya/gorsel/G10.jpg" alt="Taş basamaklar: sabah sisinde yamaca tırmanan on iki eski taş basamak" style="object-position: 50% 50%"></figure>
   <div data-sahne="sis" data-alan="sag" data-sis="incelen" data-sahne-sure="4000"></div>
   <div class="alan">
@@ -3263,7 +3300,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="42" class="slayt d-liste s-y47" data-bolum="ustalik-1" data-plan="Y47" data-zemin="kagit" data-ag="yok" data-ag-yer="sol-alt" data-kamera="sol-alt" data-ortam="bildirimler figurler" data-figur-adim="3" data-figur-hiz="hizli" data-figur-alan="96 624 1728 360" data-figur-boy="320">
+<section data-no="43" class="slayt d-liste s-y47" data-bolum="ustalik-1" data-plan="Y47" data-zemin="kagit" data-ag="yok" data-ag-yer="sol-alt" data-kamera="sol-alt" data-ortam="bildirimler figurler" data-figur-adim="3" data-figur-hiz="hizli" data-figur-alan="96 624 1728 360" data-figur-boy="320">
   <div class="alan">
       <h2 class="baslik t-baslik">Zihin Kodlama Akademisini Neden Var Ettim?</h2>
       <p class="cunku t-alt" data-adim="1">Çünkü;</p>
@@ -3275,7 +3312,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="43" class="slayt d-iki s-y49" data-bolum="ustalik-1" data-plan="Y49" data-zemin="kagit" data-ag="yok" data-ag-yer="sag-alt" data-kamera="sag-alt">
+<section data-no="44" class="slayt d-iki s-y49" data-bolum="ustalik-1" data-plan="Y49" data-zemin="kagit" data-ag="yok" data-ag-yer="sag-alt" data-kamera="sag-alt">
   <figure class="gorsel gorsel--ikiz-sol" data-adim="1" data-acilis="solma"><img src="medya/gorsel/G07.jpg" alt="Kök kesiti: cam panelin ardında toprak; üstte genç fidan, altta geniş ve derin kökler" style="object-position: 100% 50%"></figure>
   <figure class="gorsel gorsel--ikiz-sag" data-adim="2" data-acilis="solma" data-tasi="g08b-mese"><img src="medya/gorsel/G08B.jpg" alt="Fırtına öncesi meşe: G08&#x27;in yağmursuz varyantı; aynı ağaç ve kadraj, koyu fırtına göğü, yağmur yok" style="object-position: 4% 50%"></figure>
   <div class="alan alan--ust">
@@ -3285,7 +3322,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="44" class="slayt d-tam s-y50" data-bolum="ustalik-1" data-plan="Y50" data-zemin="gece" data-ag="yok" data-ag-yer="sag" data-kamera="sag">
+<section data-no="45" class="slayt d-tam s-y50" data-bolum="ustalik-1" data-plan="Y50" data-zemin="gece" data-ag="yok" data-ag-yer="sag" data-kamera="sag">
   <figure class="tam-gorsel" data-tasi="g08b-mese"><img src="medya/gorsel/G08B.jpg" alt="Fırtına öncesi meşe: G08&#x27;in yağmursuz varyantı; aynı ağaç ve kadraj, koyu fırtına göğü, yağmur yok" style="object-position: 50% 50%"></figure>
   <div data-sahne="yagmur" data-alan="sol"></div>
   <div class="alan alan--ust">
@@ -3296,7 +3333,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="45" class="slayt d-sema s-y52" data-bolum="ustalik-1" data-plan="Y52" data-zemin="gece" data-ag="sessiz" data-ag-yer="ust">
+<section data-no="46" class="slayt d-sema s-y52" data-bolum="ustalik-1" data-plan="Y52" data-zemin="gece" data-ag="sessiz" data-ag-yer="ust">
   <div class="yer yer-c10"><!--parca:C10--><div class="p-c10 p-halka" aria-hidden="true" data-acilis="solma">
   <i class="p-c10-kutu p-c10-kutu--dolu" data-tasi="basamak-1"></i>
   <i class="p-c10-kutu p-c10-kutu--dolu" data-tasi="basamak-2"></i>
@@ -3319,7 +3356,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </ul>
 </section>
 
-<section data-no="46" class="slayt d-duvar s-y54" data-bolum="ustalik-1" data-plan="Y54" data-zemin="lacivert" data-ag="sessiz" data-ag-yer="sol">
+<section data-no="47" class="slayt d-duvar s-y54" data-bolum="ustalik-1" data-plan="Y54" data-zemin="lacivert" data-ag="sessiz" data-ag-yer="sol">
   <div class="alan">
       <h2 class="baslik t-baslik">Zihin Kodlama Akademisi</h2>
   </div>
@@ -3407,7 +3444,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="ustalik-2"].s-y67 .vurgulu > .no, [data-bolum="ustalik-2"].s-y67b .vurgulu > .no, [data-bolum="ustalik-2"].s-y67c .vurgulu > .no { font-weight: 700; color: var(--turuncu-metin); }
 </style>
 
-<section data-no="47" class="slayt d-liste s-y63" data-bolum="ustalik-2" data-plan="Y63" data-zemin="kagit" data-ag="sessiz" data-ag-yer="sol-alt">
+<section data-no="48" class="slayt d-liste s-y63" data-bolum="ustalik-2" data-plan="Y63" data-zemin="kagit" data-ag="sessiz" data-ag-yer="sol-alt">
   <div class="alan">
       <h2 class="baslik t-baslik"><span class="p-c05">Akademi Eğitiminin Ana Bölümleri;</span></h2>
       <ul class="liste">
@@ -3425,7 +3462,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="48" class="slayt d-soru s-y65a" data-bolum="ustalik-2" data-plan="Y65a" data-zemin="gece" data-ag="kose" data-ag-yer="sag-ust">
+<section data-no="49" class="slayt d-soru s-y65a" data-bolum="ustalik-2" data-plan="Y65a" data-zemin="gece" data-ag="kose" data-ag-yer="sag-ust">
   <div class="yer yer-c35g"><!--parca:C35--><svg class="p-c35 p-halka" aria-hidden="true" viewBox="0 0 520 480" width="520" height="480">
   <path class="p-hl-iz p-c35-beden" d="M24 456H110C82 456 66 444 68 428C70 410 96 402 128 402C148 402 160 396 164 386C170 360 152 320 150 290C148 256 156 232 176 222C204 210 238 212 246 196L247 183.7A38 38 0 1 1 273 183.7L274 196C282 212 316 210 344 222C364 232 372 256 370 290C368 320 350 360 356 386C360 396 372 402 392 402C424 402 450 410 452 428C454 444 438 456 410 456H496" pathLength="1" data-acilis="ciz"/>
   <g class="p-c35-odak" data-acilis="olcek" style="--gecikme:380ms">
@@ -3442,7 +3479,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="49" class="slayt d-liste s-y65" data-bolum="ustalik-2" data-plan="Y65" data-zemin="kagit" data-ag="sessiz" data-ag-yer="sag-alt">
+<section data-no="50" class="slayt d-liste s-y65" data-bolum="ustalik-2" data-plan="Y65" data-zemin="kagit" data-ag="sessiz" data-ag-yer="sag-alt">
   <div class="alan">
       <h2 class="baslik t-baslik"><span class="t-baglam">4’üncü Bölüm:</span> Fiziksel Bedenin Kullanma Kılavuzu</h2>
       <ul class="liste">
@@ -3460,7 +3497,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="50" class="slayt d-soru s-y66" data-bolum="ustalik-2" data-plan="Y66" data-zemin="gece" data-ag="kose" data-ag-yer="sag">
+<section data-no="51" class="slayt d-soru s-y66" data-bolum="ustalik-2" data-plan="Y66" data-zemin="gece" data-ag="kose" data-ag-yer="sag">
   <div class="yer yer-c37" data-cik="1"><!--parca:C37--><svg class="p-c37 p-halka" aria-hidden="true" viewBox="0 0 640 600" width="640" height="600">
   <g class="p-c37-bag p-c37-bag--eski p-c37-bag--kosullu">
     <circle class="p-hl-iz" cx="120" cy="100" r="40" transform="rotate(180 120 100)" pathLength="1" data-acilis="ciz"/>
@@ -3525,7 +3562,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="51" class="slayt d-liste s-y67" data-bolum="ustalik-2" data-plan="Y67" data-zemin="kagit" data-ag="sessiz" data-ag-yer="sag-ust">
+<section data-no="52" class="slayt d-liste s-y67" data-bolum="ustalik-2" data-plan="Y67" data-zemin="kagit" data-ag="sessiz" data-ag-yer="sag-ust">
   <div class="alan">
       <h2 class="baslik t-baslik" data-tasi="y67-baslik"><span class="p-c05"><span class="t-baglam">7’nci Bölüm:</span> İlişkilerde Bilgelik</span></h2>
       <ul class="liste">
@@ -3543,7 +3580,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="52" class="slayt d-liste s-y67b" data-bolum="ustalik-2" data-plan="Y67b" data-zemin="kagit" data-ag="sessiz" data-ag-yer="ust">
+<section data-no="53" class="slayt d-liste s-y67b" data-bolum="ustalik-2" data-plan="Y67b" data-zemin="kagit" data-ag="sessiz" data-ag-yer="ust">
   <div class="alan">
       <h2 class="baslik t-baslik" data-tasi="y67-baslik"><span class="p-c05"><span class="t-baglam">7’nci Bölüm:</span> İlişkilerde Bilgelik</span></h2>
       <ul class="liste">
@@ -3561,7 +3598,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="53" class="slayt d-liste s-y67c" data-bolum="ustalik-2" data-plan="Y67c" data-zemin="kagit" data-ag="sessiz" data-ag-yer="sol-ust">
+<section data-no="54" class="slayt d-liste s-y67c" data-bolum="ustalik-2" data-plan="Y67c" data-zemin="kagit" data-ag="sessiz" data-ag-yer="sol-ust">
   <div class="alan">
       <h2 class="baslik t-baslik" data-tasi="y67-baslik"><span class="p-c05"><span class="t-baglam">7’nci Bölüm:</span> İlişkilerde Bilgelik</span></h2>
       <ul class="liste">
@@ -3615,6 +3652,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="deger-teklif"].s-y73 .ozel { width: min-content; line-height: 1.25; color: var(--z-anlam); font-weight: 700; }
   [data-bolum="deger-teklif"].s-y73 .kosul { flex: 0 0 100%; text-align: center; white-space: nowrap; color: var(--z-metin); font-weight: 600; line-height: 1.3; }
   [data-bolum="deger-teklif"].s-y73 .fiyat-tutar { color: var(--z-guclu); white-space: nowrap; }
+  /* Y77 · tur 5 düzeltmesi (Eren, 7 Aralık 2026): görsel girişte; alt başlık 1. tıkta, dört bonus adı 2. tıkta birlikte gelir. */
   [data-bolum="deger-teklif"].s-y77 .bonus-baslik { left: 96px; top: 104px; width: 1728px; height: 176px; justify-content: flex-start; align-items: center; gap: 16px; text-align: center; }
   [data-bolum="deger-teklif"].s-y77 .bonus-baslik > * { margin: 0; }
   [data-bolum="deger-teklif"].s-y77 .bonus-deger { color: var(--z-anlam); }
@@ -3661,7 +3699,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="deger-teklif"].s-y77d .goz-isik > video { display: block; width: 100%; height: 100%; object-fit: cover; }
 </style>
 
-<section data-no="54" class="slayt d-iki s-y68" data-bolum="deger-teklif" data-plan="Y68" data-zemin="gece" data-ag="kose" data-ag-yer="ust">
+<section data-no="55" class="slayt d-iki s-y68" data-bolum="deger-teklif" data-plan="Y68" data-zemin="gece" data-ag="kose" data-ag-yer="ust">
   <figure class="gorsel gorsel--nesne" data-hediye="1"><img src="medya/gorsel/G14.webp" alt="Hediye kutusu: krem el yapımı kağıda sarılı, lacivert kurdeleli, kapağı aralık kutu (saydam zemin)" style="object-fit: contain; object-position: 50% 50%"></figure>
   <div class="alan">
       <div class="iki-yigin">
@@ -3678,7 +3716,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="55" class="slayt d-deger s-y73" data-bolum="deger-teklif" data-plan="Y73" data-zemin="lacivert" data-ag="yok" data-ag-yer="sag-alt" data-kamera="sag-alt" data-gecis="akis">
+<section data-no="56" class="slayt d-deger s-y73" data-bolum="deger-teklif" data-plan="Y73" data-zemin="lacivert" data-ag="yok" data-ag-yer="sag-alt" data-kamera="sag-alt" data-gecis="akis">
   <figure class="gorsel gorsel--kapak" data-acilis="solma"><img src="medya/eski/s032-kapaklar.webp" alt="Akademinin yirmi eğitim kapağı tablet ekranlarında; kapaklar ortası boş bir çerçeve halinde dizili" style="object-fit: contain; object-position: 50% 50%"></figure>
   <div class="alan plaka-alan">
       <p class="p-c13 plaka" data-adim="1"><span class="plaka-ad t-taban">Toplam Değer</span> <span class="p-c30 t-buyuk" data-isaret="2">26.000 TL</span></p>
@@ -3690,7 +3728,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="56" class="slayt d-foto s-y77" data-bolum="deger-teklif" data-plan="Y77" data-zemin="gece" data-ag="kose" data-ag-yer="sol-ust">
+<section data-no="57" class="slayt d-foto s-y77" data-bolum="deger-teklif" data-plan="Y77" data-zemin="gece" data-ag="kose" data-ag-yer="sol-ust">
   <div class="alan bonus-baslik">
       <h2 class="t-baslik"><span class="bonus-deger">4.800 TL</span> Değerinde Bonus Hediyeler</h2>
       <p class="t-alt duz" data-adim="1">Bu yayında akademiye katılanlar için</p>
@@ -3698,13 +3736,13 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <figure class="gorsel gorsel--bonus" data-acilis="yuksel"><img src="medya/eski/s034-bonus.webp" alt="Dört bonus PDF'in kapakları dört telefon ekranında yan yana" style="object-fit: cover; object-view-box: inset(2.8% 0% 42% 0%)"></figure>
   <ul class="bonus-adlar">
     <li class="t-taban" data-adim="2">Hipnotik Dil Kalıpları</li>
-    <li class="t-taban" data-adim="3">Fiziksel Bedenini Ustaca Kullanmanın Stratejisi</li>
-    <li class="t-taban" data-adim="4">Hayatının Yönünü Belirleme Stratejisi</li>
-    <li class="t-taban" data-adim="5">Özdenetim: Tüm Özkavramların Nedeni</li>
+    <li class="t-taban" data-adim="2">Fiziksel Bedenini Ustaca Kullanmanın Stratejisi</li>
+    <li class="t-taban" data-adim="2">Hayatının Yönünü Belirleme Stratejisi</li>
+    <li class="t-taban" data-adim="2">Özdenetim: Tüm Özkavramların Nedeni</li>
   </ul>
 </section>
 
-<section data-no="57" class="slayt d-liste s-y77b" data-bolum="deger-teklif" data-plan="Y77b" data-zemin="lacivert" data-ag="kose" data-ag-yer="sag-alt">
+<section data-no="58" class="slayt d-liste s-y77b" data-bolum="deger-teklif" data-plan="Y77b" data-zemin="lacivert" data-ag="kose" data-ag-yer="sag-alt">
   <div class="alan">
       <h2 class="ozel-baslik t-baslik"><span class="p-c05">Canlı Yayına Özel</span></h2>
       <ul class="liste">
@@ -3716,7 +3754,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="58" class="slayt d-liste s-y77c" data-bolum="deger-teklif" data-plan="Y77c" data-zemin="kagit" data-ag="yok" data-ag-yer="sag-alt" data-kamera="sag-alt">
+<section data-no="59" class="slayt d-liste s-y77c" data-bolum="deger-teklif" data-plan="Y77c" data-zemin="kagit" data-ag="yok" data-ag-yer="sag-alt" data-kamera="sag-alt">
   <div class="alan"><h2 class="baslik t-baslik">Geçtiğimiz 4 canlı yayında</h2></div>
   <svg class="yol-cizim" aria-hidden="true" focusable="false" viewBox="0 0 1728 80" width="1728" height="80">
     <path class="yol" pathLength="1" data-acilis="ciz" data-ciz-sure="1100" d="M0 40H1668"/>
@@ -3734,7 +3772,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <svg class="isik" data-adim="5" data-acilis="olcek" aria-hidden="true" focusable="false" viewBox="0 0 44 44" style="left:1558px"><circle cx="22" cy="22" r="14"/></svg><div class="durak-yazi durak-yazi--alt" data-adim="5" style="left:1260px"><p class="hafta t-taban">4. hafta</p><p class="secim t-alt"><span class="p-c30">Sağlık, mutluluk</span> <br><span class="p-c30">ve başarı</span></p></div>
 </section>
 
-<section data-no="59" class="slayt d-ifade s-y77d" data-bolum="deger-teklif" data-plan="Y77d" data-zemin="gece" data-ag="yok" data-ag-yer="sag-alt" data-kamera="sag-alt">
+<section data-no="60" class="slayt d-ifade s-y77d" data-bolum="deger-teklif" data-plan="Y77d" data-zemin="gece" data-ag="yok" data-ag-yer="sag-alt" data-kamera="sag-alt">
   <div class="tam-gorsel" aria-hidden="true">
     <video src="medya/video/goz-acilis.mp4" poster="medya/video/goz-kapali.webp" muted playsinline preload="auto" data-adim-oynat="1"></video>
     <div class="goz-isik" data-adim="2" data-acilis="solma"><video src="medya/video/goz-isik.mp4" poster="medya/video/goz-isik.webp" muted playsinline preload="auto" data-adim-oynat="2"></video></div>
@@ -3828,7 +3866,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="aile"] :is(p, li).duz { font-weight: 500; color: var(--z-metin); }
 </style>
 
-<section data-no="60" class="slayt d-ayrac s-y78" data-bolum="aile" data-plan="Y78" data-zemin="gece" data-ag="tam" data-ag-yer="sol" data-kamera="sol">
+<section data-no="61" class="slayt d-ayrac s-y78" data-bolum="aile" data-plan="Y78" data-zemin="gece" data-ag="tam" data-ag-yer="sol" data-kamera="sol">
   <figure class="gorsel gorsel--bant"><img src="medya/gorsel/G05.jpg" alt="Sırtta yürüyen siluetler: gün doğumunda arkadan görülen küçük topluluk; biri ötekine elini uzatır" style="object-position: 50% 92.8%" data-goruntu="kenburns"></figure>
   <div class="alan">
       <div class="ayrac">
@@ -3838,7 +3876,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="61" class="slayt d-foto s-y79" data-bolum="aile" data-plan="Y79" data-zemin="kagit" data-ag="kose" data-ag-yer="sol-alt">
+<section data-no="62" class="slayt d-foto s-y79" data-bolum="aile" data-plan="Y79" data-zemin="kagit" data-ag="kose" data-ag-yer="sol-alt">
   <div class="alan baslik-alan">
       <h2 class="t-baslik">Birbirinizin deneyiminden beraber öğreniyorsunuz.</h2>
       <div class="yol-satir">
@@ -3850,7 +3888,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <figure class="gorsel gorsel--paylasim gorsel--uye-2" data-acilis="yuksel"><img src="medya/eski/s035-uye-2.png" alt="Zihin Kodlama Ailesi grubunda bir mezunun ve Akademi öğrencisinin paylaşımı (ekran görüntüsü)" style="object-fit: contain; object-position: 50% 50%"></figure>
 </section>
 
-<section data-no="62" class="slayt d-soz s-y80" data-bolum="aile" data-plan="Y80" data-zemin="gece" data-ag="yok" data-ag-yer="alt" data-kamera="alt" data-ortam="baloncuklar">
+<section data-no="63" class="slayt d-soz s-y80" data-bolum="aile" data-plan="Y80" data-zemin="gece" data-ag="yok" data-ag-yer="alt" data-kamera="alt" data-ortam="baloncuklar">
   <!-- C24 baloncuklar: data-ortam ile motor çizer (kenarlarda, en çok 4); yazı alanı ve iki görüntü arasındaki boşlukta durur -->
   <div class="alan">
       <figure class="soz">
@@ -3864,7 +3902,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <figure class="gorsel gorsel--paylasim gorsel--soz-2" data-acilis="yuksel"><img src="medya/eski/s036-uye-2.png" alt="Zihin Kodlama Ailesi grubunda Zihin Kodlama Çocuk Eğitimi paylaşımı (ekran görüntüsü)" style="object-fit: contain; object-position: 50% 50%"></figure>
 </section>
 
-<section data-no="63" class="slayt d-foto s-y81" data-bolum="aile" data-plan="Y81" data-zemin="kagit" data-ag="kose" data-ag-yer="sag-alt">
+<section data-no="64" class="slayt d-foto s-y81" data-bolum="aile" data-plan="Y81" data-zemin="kagit" data-ag="kose" data-ag-yer="sag-alt">
   <figure class="gorsel gorsel--sertifika" data-acilis="yuksel"><img src="medya/eski/s037-tema.png" alt="TEMA Vakfı hatıra ormanı sertifikası: Zihin Kodlama Ailesi adına Karaman Gökçeköy Hatıra Ormanı'na bağışlanan 3.047 fidan" style="object-fit: contain; object-position: 50% 50%"></figure>
   <div class="yer yer-c45" data-adim="1"><!--parca:C45--><svg class="p-c45 p-halka" aria-hidden="true" viewBox="0 0 320 420" width="320" height="420">
   <path class="p-hl-iz p-c45-yer" d="M160 396H40" pathLength="1" data-acilis="ciz" data-ciz-sure="480"/>
@@ -3904,7 +3942,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="64" class="slayt d-foto s-y82" data-bolum="aile" data-plan="Y82" data-zemin="gece" data-ag="kose" data-ag-yer="sag">
+<section data-no="65" class="slayt d-foto s-y82" data-bolum="aile" data-plan="Y82" data-zemin="gece" data-ag="kose" data-ag-yer="sag">
   <figure class="gorsel gorsel--harita" data-acilis="yuksel"><img src="medya/eski/s038-harita.webp" alt="Yaşadım Diyebilmen İçin paneli: Türkiye haritasında kitap ulaştırılan kurumlar ve süreç sayıları" style="object-fit: contain; object-position: 50% 50%"></figure>
   <figure class="gorsel gorsel--kitap" data-acilis="yuksel"><img src="medya/eski/s038-kitap.png" alt="Kurumlara gönderilmek üzere kolilere yerleştirilmiş kitaplar ve üst yazılar" style="object-fit: cover; object-view-box: inset(15.84% 0% 42.34% 72.97%)"></figure>
   <div class="alan">
@@ -3916,7 +3954,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="65" class="slayt d-foto s-y83" data-bolum="aile" data-plan="Y83" data-zemin="lacivert" data-ag="yok" data-ag-yer="sag-ust" data-gecis="akis">
+<section data-no="66" class="slayt d-foto s-y83" data-bolum="aile" data-plan="Y83" data-zemin="lacivert" data-ag="yok" data-ag-yer="sag-ust" data-gecis="akis">
   <figure class="gorsel gorsel--tam"><img src="medya/gorsel/G21.jpg" alt="Boş sahne: koyu mavi kadife perdeler arasında tahta sahne; tepeden inen ışık huzmesinde yerde beyaz bir maske" style="object-position: 50% 50%"></figure>
   <div class="alan">
       <div class="tiyatro">
@@ -3926,7 +3964,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="66" class="slayt d-soru s-y84" data-bolum="aile" data-plan="Y84" data-zemin="kagit" data-ag="kose" data-ag-yer="ust">
+<section data-no="67" class="slayt d-soru s-y84" data-bolum="aile" data-plan="Y84" data-zemin="kagit" data-ag="kose" data-ag-yer="ust">
   <figure class="gorsel gorsel--yari-sag"><img src="medya/gorsel/G23B.jpg" alt="Aralık kapı: loş odada aralık duran ahşap kapı; kulp ışığın girdiği kenarda, yere ince ışık çizgisi düşüyor" style="object-position: 100% 50%" data-goruntu="kenburns"></figure>
   <div class="alan">
       <div class="soru">
@@ -3936,7 +3974,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="67" class="slayt d-deger s-y84b" data-bolum="aile" data-plan="Y84b" data-zemin="lacivert" data-ag="kose" data-ag-yer="sol-ust">
+<section data-no="68" class="slayt d-deger s-y84b" data-bolum="aile" data-plan="Y84b" data-zemin="lacivert" data-ag="kose" data-ag-yer="sol-ust">
   <figure class="gorsel gorsel--kapak" data-acilis="solma"><img src="medya/eski/s032-kapaklar.webp" alt="Akademinin yirmi eğitim kapağı tablet ekranlarında; kapaklar ortası boş bir çerçeve halinde dizili" style="object-fit: contain; object-position: 50% 50%"></figure>
   <div class="alan plaka-alan">
       <p class="p-c13 plaka"><span class="plaka-ad t-taban">Toplam Değer</span> <span class="plaka-tutar t-buyuk">26.000 TL<span class="p-c13__ciz" aria-hidden="true"></span></span></p>
@@ -4005,7 +4043,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="kapanis"] :is(p, li).duz { font-weight: 500; color: var(--z-metin); }
 </style>
 
-<section data-no="68" class="slayt d-iki s-y116" data-bolum="kapanis" data-plan="Y116" data-zemin="gece" data-ag="kose" data-ag-yer="ust">
+<section data-no="69" class="slayt d-iki s-y116" data-bolum="kapanis" data-plan="Y116" data-zemin="gece" data-ag="kose" data-ag-yer="ust">
   <figure class="gorsel gorsel--hediye" data-acilis="solma"><img src="medya/eski/s041-hediye.png" alt="Mezuniyet hediyeleri: beş PDF kapağı, Akademi'nin ilk videosu ve üç özel yayın kapağı" style="object-fit: cover; object-view-box: inset(31% 28.4% 4% 2.8%)"></figure>
   <div class="alan">
       <div class="iki-tek">
@@ -4016,7 +4054,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="69" class="slayt d-tam s-y118" data-bolum="kapanis" data-plan="Y118" data-zemin="gece" data-ag="yok" data-ag-yer="sol" data-kamera="sol" data-ortam="kalpler" data-kalp-sayi="24">
+<section data-no="70" class="slayt d-tam s-y118" data-bolum="kapanis" data-plan="Y118" data-zemin="gece" data-ag="yok" data-ag-yer="sol" data-kamera="sol" data-ortam="kalpler" data-kalp-sayi="24">
   <!-- C26 kalpler: data-ortam ile motor çizer (en çok 24, en geç 60 sn'de durur); tur 4 düzeltmesinde bölüm stili onları dolu kalp emojisine çevirir (turuncu, kağıt beyazı, açık turuncu); yazının arkasında kalır -->
   <figure class="tam-gorsel"><img src="medya/gorsel/G18.jpg" alt="El ele siluetler: gün batımında tepede el ele duran yetişkinler, arkadan" style="object-view-box: inset(25.4% 15% 0% 10%)" data-goruntu="kenburns"></figure>
   <div class="alan alan--ust koyu-yazi">
