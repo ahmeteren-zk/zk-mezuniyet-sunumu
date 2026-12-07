@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Zihin Kodlama Mezuniyet Semineri</title>
-<!-- derleme 2026-12-07 12:22 · zk-mezuniyet-sunum · 70 slayt -->
+<!-- derleme 2026-12-07 13:17 · zk-mezuniyet-sunum · 70 slayt -->
 <script>window.__zkHatalar = []; window.addEventListener('error', function (e) { window.__zkHatalar.push(String(e.message || 'hata') + (e.lineno ? ' (satır ' + e.lineno + ')' : '')); });</script>
 <style>
 /* Zihin Kodlama UI Dili — generated from tokens.json */
@@ -3664,24 +3664,40 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="deger-teklif"].s-y68 .bilgelik { color: var(--z-anlam); }
   [data-bolum="deger-teklif"].s-y68 .hediye-soz { margin-top: 4px; }
   /* Y73 · tur 5 (Eren, 7 Aralık 2026): kapak halkası tam ekran (ağ yok); halkanın boş ortası yaklaşık x 250-1692, y 316-748.
-     1. tıkta plaka halkanın ortasını doldurur; 2. tıkta 26.000 TL çizilirken üst yarıdaki yerine kayıp küçülür; 3. tıkta altında 'Yayına özel' ile 18.000 TL bir arada ortalı,
-     koşul satırı onların altında tam genişlikte ortalı gelir. Kapak sıralarıyla yazı arasındaki boşluklar 24-28 sp. */
+     1. tıkta plaka halkanın ortasında parlayarak gelir; 2. tıkta 26.000 TL çizilirken üst yarıya kayıp küçülür; 3. tıkta altında 'Yayına özel' ile 18.000 TL bir arada ortalı,
+     koşul satırı onların altında tam genişlikte ortalı gelir, eski fiyat plakası yukarıda küçülüp söner. Kapak sıralarıyla yazı arasındaki boşluklar 24-28 sp. */
   [data-bolum="deger-teklif"].s-y73 .gorsel--kapak { left: 0; top: 0; width: 1920px; height: 1080px; }
-  [data-bolum="deger-teklif"].s-y73 .plaka-alan { left: 250px; top: 334px; width: 1442px; height: 176px; align-items: center; }
-  [data-bolum="deger-teklif"].s-y73 .plaka { align-items: center; column-gap: 40px; padding: 30px 56px 34px; color: var(--z-guclu); }
-  [data-bolum="deger-teklif"].s-y73 .plaka-ad { width: min-content; line-height: 1.25; font-weight: 600; color: var(--z-metin); }
+  [data-bolum="deger-teklif"].s-y73 .plaka-alan { left: 250px; top: 390px; width: 1442px; height: 254px; align-items: center; }
+  [data-bolum="deger-teklif"].s-y73 .plaka { align-items: center; column-gap: 57px; padding: 43px 80px 49px; color: var(--z-guclu); }
+  [data-bolum="deger-teklif"].s-y73 .plaka-ad { width: min-content; line-height: 1.25; font-weight: 600; color: var(--z-metin); transition: color 480ms var(--e-sinema); }
   [data-bolum="deger-teklif"].s-y73 .plaka .p-c30::after { right: 0; }
   [data-bolum="deger-teklif"].s-y73 .fiyat-alan { left: 250px; top: 518px; width: 1442px; flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 40px; row-gap: 0; }
   [data-bolum="deger-teklif"].s-y73 .fiyat-alan > * { margin: 0; }
   [data-bolum="deger-teklif"].s-y73 .ozel { width: min-content; line-height: 1.25; color: var(--z-anlam); font-weight: 700; }
   [data-bolum="deger-teklif"].s-y73 .kosul { flex: 0 0 100%; text-align: center; white-space: nowrap; color: var(--z-guclu); font-weight: 600; line-height: 1.3; }
   [data-bolum="deger-teklif"].s-y73 .fiyat-tutar { color: var(--z-guclu); white-space: nowrap; }
-  /* Tur 5 ek düzeltmesi (Eren, 7 Aralık 2026): plaka 1. tıkta halkanın ortasını doldurur (1,6 kat, merkezi
-     y 517); 2. tıkta 26.000 TL çizilirken asıl yerine kayıp küçülür. Dönüşüm iç sarmalayıcıdadır; motorun
-     açılış hareketi plakanın kendisinde kalır. Etkin olmayan slaytta geçiş anında biter. */
-  [data-bolum="deger-teklif"].s-y73 .plaka-sahne { transform: translateY(95px) scale(1.6); transition: transform 480ms var(--e-sinema); }
-  [data-bolum="deger-teklif"].s-y73 .plaka-sahne:has(.isaretli) { transform: none; }
-  [data-bolum="deger-teklif"].s-y73:not(.etkin):not(.cikan) .plaka-sahne { transition-duration: 1ms; }
+  /* Tur 5 ikinci ek düzeltmesi (Eren, 7 Aralık 2026): plaka 1. tıkta halkanın ortasında (merkez y 517) asıl boyuyla,
+     fiyat ışığıyla parlayarak gelir (data-efekt fiyat; sarsıntısız, vuruş 1,25 ölçekten). Işığın ölçüsü slayta girerken
+     alındığı için 1. tıktaki hal dönüşümsüzdür; sonraki haller iç sarmalayıcıda küçültmedir, ışık plakayla birlikte
+     küçülür. 2. tıkta 26.000 TL çizilir, plaka yukarı kayıp 0,85 kata iner. 3. tıkta yeni fiyat gelirken plaka yukarıda
+     0,69 kata küçülür ('Toplam Değer' 44 sp tabanında kalır) ve söner: yazı sönük tona iner (beyazın %55'i zeminle;
+     sistemin sönük tonuyla aynı oran), kart işareti aynı tona, eski ışık .1 opaklığa iner; üstü çizgisi turuncu kalır.
+     Eren'in açık isteğidir: soluk yazı yasağının tek istisnası bu eski fiyattır. Motorun açılış hareketi plakanın
+     kendisinde kalır. Etkin olmayan slaytta geçişler anında biter. Küçültme yalnız etkin ya da çıkan slaytta
+     uygulanır: motor ışığı slayt henüz etkin değilken ölçer, böylece sayfaya 2. ya da 3. tıkta doğrudan veya geriden
+     girişte de ışık asıl boydan ölçülür (geri yol 56.3 → 56.2 farkı). Geri ve doğrudan girişte slayt .kur ya da
+     #sahne.anlik altında etkin olur; küçültme geçişsiz son haliyle gelir. */
+  [data-bolum="deger-teklif"].s-y73 { --solgun: color-mix(in srgb, var(--z-guclu) 55%, var(--z-zemin)); }
+  [data-bolum="deger-teklif"].s-y73 .plaka-sahne { transition: transform 480ms var(--e-sinema); }
+  [data-bolum="deger-teklif"].s-y73:is(.etkin, .cikan) .plaka-sahne:has(.isaretli) { transform: translateY(-87px) scale(.85); }
+  [data-bolum="deger-teklif"].s-y73:is(.etkin, .cikan):has(.fiyat-alan .gorunur) .plaka-sahne { transform: translateY(-97px) scale(.69); }
+  [data-bolum="deger-teklif"].s-y73 .plaka::before { transition: background-color 480ms var(--e-sinema); }
+  [data-bolum="deger-teklif"].s-y73 .plaka > .fiyat-isik { transition: opacity 480ms var(--e-sinema); }
+  [data-bolum="deger-teklif"].s-y73:has(.fiyat-alan .gorunur) :is(.plaka-ad, .plaka .p-c30) { color: var(--solgun); transition: color 480ms var(--e-sinema); }
+  [data-bolum="deger-teklif"].s-y73:has(.fiyat-alan .gorunur) .plaka::before { background-color: var(--solgun); }
+  [data-bolum="deger-teklif"].s-y73:has(.fiyat-alan .gorunur) .plaka > .fiyat-isik { opacity: .1; }
+  [data-bolum="deger-teklif"].s-y73:not(.etkin):not(.cikan) :is(.plaka-sahne, .plaka-ad, .plaka .p-c30, .plaka > .fiyat-isik),
+  [data-bolum="deger-teklif"].s-y73:not(.etkin):not(.cikan) .plaka::before { transition-duration: 1ms; transition-delay: 0ms; }
   /* Y77 · tur 5 düzeltmesi (Eren, 7 Aralık 2026): görsel girişte; alt başlık 1. tıkta, dört bonus adı 2. tıkta birlikte gelir. */
   [data-bolum="deger-teklif"].s-y77 .bonus-baslik { left: 96px; top: 104px; width: 1728px; height: 176px; justify-content: flex-start; align-items: center; gap: 16px; text-align: center; }
   [data-bolum="deger-teklif"].s-y77 .bonus-baslik > * { margin: 0; }
@@ -3753,7 +3769,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 <section data-no="56" class="slayt d-deger s-y73" data-bolum="deger-teklif" data-plan="Y73" data-zemin="lacivert" data-ag="yok" data-ag-yer="sag-alt" data-kamera="sag-alt" data-gecis="akis">
   <figure class="gorsel gorsel--kapak" data-acilis="solma"><img src="medya/eski/s032-kapaklar.webp" alt="Akademinin yirmi eğitim kapağı tablet ekranlarında; kapaklar ortası boş bir çerçeve halinde dizili" style="object-fit: contain; object-position: 50% 50%"></figure>
   <div class="alan plaka-alan">
-      <div class="plaka-sahne"><p class="p-c13 plaka" data-adim="1"><span class="plaka-ad t-taban">Toplam Değer</span> <span class="p-c30 t-buyuk" data-isaret="2">26.000 TL</span></p></div>
+      <div class="plaka-sahne"><p class="p-c13 plaka" data-adim="1" data-efekt="fiyat" data-bam-sessiz data-bam-olcek="1.25"><span class="plaka-ad t-alt">Toplam Değer</span> <span class="p-c30 t-ekran" data-isaret="2">26.000 TL</span></p></div>
   </div>
   <div class="alan fiyat-alan">
       <p class="ozel t-taban" data-adim="3">Yayına özel</p>
@@ -4020,7 +4036,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <div class="alan fiyat-alan">
       <div class="fiyat-kosul">
         <p class="ozel t-taban">Yayına özel</p>
-        <p class="kosul t-taban"><span class="bitisik">Vade farksız 6 taksit · +1 yıl erişim ·</span> <span class="bitisik">%30 indirimle şimdi katıl</span></p>
+        <p class="kosul t-taban"><span class="bitisik"><span class="p-c05">Vade farksız 6 taksit</span> · +1 yıl erişim ·</span> <span class="bitisik">%30 indirimle şimdi katıl</span></p>
       </div>
       <p class="fiyat-tutar t-ekran" data-efekt="fiyat">18.000 TL</p>
   </div>
