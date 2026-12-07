@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Zihin Kodlama Mezuniyet Semineri</title>
-<!-- derleme 2026-12-07 13:17 · zk-mezuniyet-sunum · 70 slayt -->
+<!-- derleme 2026-12-07 15:45 · zk-mezuniyet-sunum · 70 slayt -->
 <script>window.__zkHatalar = []; window.addEventListener('error', function (e) { window.__zkHatalar.push(String(e.message || 'hata') + (e.lineno ? ' (satır ' + e.lineno + ')' : '')); });</script>
 <style>
 /* Zihin Kodlama UI Dili — generated from tokens.json */
@@ -3269,7 +3269,8 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   /* Y52 · tur 3 (eski S018): beş kazanım kutusu, altı sütunlu ızgarada (sütun 248, ara 48): kutu iki sütun (544 x 288 sp);
      üstte üç ZK kutusu, altta iki Akademi kutusu ortada. Kutu çerçeveleri C10'un beş kutusudur, yazı kutularıyla aynı ızgarada
      üst üste durur: ZK kutuları kart tonunda dolu ve ince çizgili, Akademi kutuları turuncu ince çizgili ve boş (ton farkı).
-     Akademi çerçeveleri yazılarıyla birlikte 1. tıkta gelir. Kutuda ad üstte (64), ne işe yaradığı ve nerede kazanıldığı altta
+     Tur 5 üçüncü ek düzeltmesinden beri ZK kutuları 1. tıkta birlikte, Akademi kutuları 2. ve 3. tıkta tek tek, her biri
+     çerçevesiyle gelir. Kutuda ad üstte (64), ne işe yaradığı ve nerede kazanıldığı altta
      turuncu ayraçla (56). Başlık ve alt satır ortada; üst orta bant sessiz ağa kalır, sığmazsa ağ söner. */
   [data-bolum="ustalik-1"].s-y52 .alan { left: 96px; top: 96px; width: 1728px; height: 200px; justify-content: flex-start; }
   [data-bolum="ustalik-1"].s-y52 .sema-metin { justify-items: center; text-align: center; gap: var(--bosluk-5); }
@@ -3283,7 +3284,13 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="ustalik-1"].s-y52 .p-c10 .p-c10-kutu--ilk-bos, [data-bolum="ustalik-1"].s-y52 .kutu--akademi:nth-child(4) { grid-column: 2 / span 2; }
   [data-bolum="ustalik-1"].s-y52 .p-c10 .p-c10-kutu--ilk-bos + .p-c10-kutu, [data-bolum="ustalik-1"].s-y52 .kutu--akademi:nth-child(5) { grid-column: 4 / span 2; }
   [data-bolum="ustalik-1"].s-y52 .p-c10 .p-c10-kutu:not(.p-c10-kutu--dolu) { border-color: transparent; transition: border-color 240ms ease-out; }
-  [data-bolum="ustalik-1"].s-y52:has(.kutu--akademi.gorunur) .p-c10 .p-c10-kutu:not(.p-c10-kutu--dolu) { border-color: var(--z-isaret); }
+  /* Tur 5 üçüncü ek düzeltmesi (Eren, 7 Aralık 2026): girişte yalnız başlık ve '5 temel aracın 3’ü ZK’daydı.'; 1. tıkta
+     üç ZK basamağı birlikte, 2. ve 3. tıkta alttaki iki Akademi basamağı tek tek gelir. Her kutunun çerçevesi (C10)
+     kendi yazısıyla açılır; parça işaretinin içi değişmez, bağ :has() ile kurulur. */
+  [data-bolum="ustalik-1"].s-y52 .p-c10 .p-c10-kutu--dolu { border-color: transparent; background: transparent; transition: border-color 240ms ease-out, background-color 240ms ease-out; }
+  [data-bolum="ustalik-1"].s-y52:has(.kutu--zk.gorunur) .p-c10 .p-c10-kutu--dolu { border-color: var(--z-cizgi); background: var(--z-kart); }
+  [data-bolum="ustalik-1"].s-y52:has(.kutu--akademi:nth-child(4).gorunur) .p-c10 .p-c10-kutu--ilk-bos,
+  [data-bolum="ustalik-1"].s-y52:has(.kutu--akademi:nth-child(5).gorunur) .p-c10 .p-c10-kutu--ilk-bos + .p-c10-kutu { border-color: var(--z-isaret); }
   [data-bolum="ustalik-1"].s-y52 .kutu { grid-column: span 2; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: var(--bosluk-4); align-content: center; padding: 0 40px; }
   [data-bolum="ustalik-1"].s-y52 .kutu-ad { grid-column: 1 / -1; margin-bottom: var(--bosluk-3); font-weight: 800; }
   [data-bolum="ustalik-1"].s-y52 .kutu-ara { grid-column: 1; font-weight: 800; color: var(--z-isaret); }
@@ -3368,11 +3375,11 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
       </div>
   </div>
   <ul class="kazanimlar">
-        <li class="kutu kutu--zk"><b class="kutu-ad t-alt">Zihin</b> <span class="kutu-ara t-okuma">·</span> <span class="kutu-is t-okuma">Algılama</span> <span class="kutu-ara t-okuma">·</span> <span class="kutu-yer t-okuma">ZK</span></li>
-        <li class="kutu kutu--zk"><b class="kutu-ad t-alt">Akıl</b> <span class="kutu-ara t-okuma">·</span> <span class="kutu-is t-okuma">Anlama</span> <span class="kutu-ara t-okuma">·</span> <span class="kutu-yer t-okuma">ZK</span></li>
-        <li class="kutu kutu--zk"><b class="kutu-ad t-alt">Zeka</b> <span class="kutu-ara t-okuma">·</span> <span class="kutu-is t-okuma">Öğrenme</span> <span class="kutu-ara t-okuma">·</span> <span class="kutu-yer t-okuma">ZK</span></li>
-        <li class="kutu kutu--akademi" data-adim="1"><b class="kutu-ad t-alt">Fiziksel Beden</b> <span class="kutu-ara t-okuma">·</span> <span class="kutu-is t-okuma">Deneyimleme</span> <span class="kutu-ara t-okuma">·</span> <span class="kutu-yer t-okuma">Akademi</span></li>
-        <li class="kutu kutu--akademi" data-adim="1"><b class="kutu-ad t-alt">Dil</b> <span class="kutu-ara t-okuma">·</span> <span class="kutu-is t-okuma">Anlaşma-İletişim</span> <span class="kutu-ara t-okuma">·</span> <span class="kutu-yer t-okuma">Akademi</span></li>
+        <li class="kutu kutu--zk" data-adim="1"><b class="kutu-ad t-alt">Zihin</b> <span class="kutu-ara t-okuma">·</span> <span class="kutu-is t-okuma">Algılama</span> <span class="kutu-ara t-okuma">·</span> <span class="kutu-yer t-okuma">ZK</span></li>
+        <li class="kutu kutu--zk" data-adim="1"><b class="kutu-ad t-alt">Akıl</b> <span class="kutu-ara t-okuma">·</span> <span class="kutu-is t-okuma">Anlama</span> <span class="kutu-ara t-okuma">·</span> <span class="kutu-yer t-okuma">ZK</span></li>
+        <li class="kutu kutu--zk" data-adim="1"><b class="kutu-ad t-alt">Zeka</b> <span class="kutu-ara t-okuma">·</span> <span class="kutu-is t-okuma">Öğrenme</span> <span class="kutu-ara t-okuma">·</span> <span class="kutu-yer t-okuma">ZK</span></li>
+        <li class="kutu kutu--akademi" data-adim="2"><b class="kutu-ad t-alt">Fiziksel Beden</b> <span class="kutu-ara t-okuma">·</span> <span class="kutu-is t-okuma">Deneyimleme</span> <span class="kutu-ara t-okuma">·</span> <span class="kutu-yer t-okuma">Akademi</span></li>
+        <li class="kutu kutu--akademi" data-adim="3"><b class="kutu-ad t-alt">Dil</b> <span class="kutu-ara t-okuma">·</span> <span class="kutu-is t-okuma">Anlaşma-İletişim</span> <span class="kutu-ara t-okuma">·</span> <span class="kutu-yer t-okuma">Akademi</span></li>
   </ul>
 </section>
 
@@ -3896,19 +3903,22 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="aile"].s-y83 .tiyatro > .etiket { color: var(--z-anlam); font-weight: 700; }
   [data-bolum="aile"].s-y84 .gorsel--yari-sag { left: 1152px; top: 0px; width: 768px; height: 1080px; }
   [data-bolum="aile"].s-y84 .alan { left: 96px; top: 296px; width: 992px; height: 688px; }
-  [data-bolum="aile"].s-y84b .gorsel--kapak { left: 307px; top: 30px; width: 1306px; height: 735px; }
-  [data-bolum="aile"].s-y84b .plaka-alan { left: 481px; top: 268px; width: 973px; height: 238px; align-items: center; }
+  /* Tur 5 üçüncü ek düzeltmesi (Eren, 7 Aralık 2026): koşullar alt alta üç madde oldu. Dört satıra yer açmak için kapak
+     bileşimi üst kenarı yerinde kalarak %96'ya küçüldü (1306 x 735 → 1254 x 706, ortası 960); plaka bileşimin boş
+     ortasında kalır (merkez 387 → 373). Fiyat alanı 748'den 96 sp güvenli çizgisine (984) kadar iner. */
+  [data-bolum="aile"].s-y84b .gorsel--kapak { left: 333px; top: 30px; width: 1254px; height: 706px; }
+  [data-bolum="aile"].s-y84b .plaka-alan { left: 481px; top: 254px; width: 973px; height: 238px; align-items: center; }
   [data-bolum="aile"].s-y84b .plaka { align-items: center; column-gap: 40px; padding: 30px 56px 34px; color: var(--z-guclu); }
   [data-bolum="aile"].s-y84b .plaka-ad { width: min-content; line-height: 1.25; font-weight: 600; color: var(--z-metin); }
   [data-bolum="aile"].s-y84b .plaka-tutar { position: relative; white-space: nowrap; color: var(--z-sonuk); }
   [data-bolum="aile"].s-y84b .plaka-tutar > .p-c13__ciz { left: -.04em; right: 0; top: calc(50% + .08em); }
-  [data-bolum="aile"].s-y84b .fiyat-alan { left: 96px; top: 780px; width: 1728px; height: 190px; display: grid; grid-template-columns: auto auto; justify-content: center; align-items: center; column-gap: 96px; }
+  [data-bolum="aile"].s-y84b .fiyat-alan { left: 96px; top: 748px; width: 1728px; height: 236px; display: grid; grid-template-columns: auto auto; justify-content: center; align-items: center; column-gap: 96px; }
   [data-bolum="aile"].s-y84b .fiyat-alan > * { margin: 0; }
   [data-bolum="aile"].s-y84b .fiyat-kosul { display: grid; gap: 6px; align-content: center; }
   [data-bolum="aile"].s-y84b .fiyat-kosul > * { margin: 0; }
-  [data-bolum="aile"].s-y84b .ozel { color: var(--z-anlam); font-weight: 700; }
-  [data-bolum="aile"].s-y84b .kosul { color: var(--z-metin); font-weight: 600; line-height: 1.3; }
-  [data-bolum="aile"].s-y84b .kosul > .bitisik { display: block; }
+  [data-bolum="aile"].s-y84b .ozel { color: var(--z-anlam); font-weight: 700; line-height: 1.25; }
+  [data-bolum="aile"].s-y84b .kosul { gap: 4px; padding: 0; }
+  [data-bolum="aile"].s-y84b .kosul > li { color: var(--z-metin); font-weight: 600; line-height: 1.25; }
   [data-bolum="aile"].s-y84b .fiyat-tutar { color: var(--z-guclu); white-space: nowrap; }
   /* Tur 5 (Eren, 7 Aralık 2026): başlık girişte, altındaki her yazı satırı ayrı tıkta gelir. Tıkla gelen satır bugünkü
      kalınlığını ve rengini korur: bu kural yalnız motorun .t-alt[data-adim] vurgusunu ve geçen maddenin sönmesini kaldırır
@@ -4022,7 +4032,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <figure class="gorsel gorsel--yari-sag"><img src="medya/gorsel/G23B.jpg" alt="Aralık kapı: loş odada aralık duran ahşap kapı; kulp ışığın girdiği kenarda, yere ince ışık çizgisi düşüyor" style="object-position: 100% 50%" data-goruntu="kenburns"></figure>
   <div class="alan">
       <div class="soru">
-        <h2 class="t-buyuk">Yarın karar verebilir miyim? <span class="t-baglam">Diye soranlar var.</span></h2>
+        <h2 class="t-buyuk">Yarın karar verebilir miyim? <span class="t-baglam">Diye sorabilirsin.</span></h2>
         <p class="t-alt" data-adim="1"><b class="kalem-alti">Sunduğum fırsat sadece bu yayına özel!</b></p>
       </div>
   </div>
@@ -4036,7 +4046,11 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <div class="alan fiyat-alan">
       <div class="fiyat-kosul">
         <p class="ozel t-taban">Yayına özel</p>
-        <p class="kosul t-taban"><span class="bitisik"><span class="p-c05">Vade farksız 6 taksit</span> · +1 yıl erişim ·</span> <span class="bitisik">%30 indirimle şimdi katıl</span></p>
+        <ul class="liste liste--taban kosul">
+          <li class="t-taban"><span class="p-c05">Vade farksız 6 taksit</span></li>
+          <li class="t-taban">+1 yıl erişim</li>
+          <li class="t-taban">%30 indirimle şimdi katıl</li>
+        </ul>
       </div>
       <p class="fiyat-tutar t-ekran" data-efekt="fiyat">18.000 TL</p>
   </div>
