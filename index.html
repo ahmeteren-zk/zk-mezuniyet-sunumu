@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Zihin Kodlama Mezuniyet Semineri</title>
-<!-- derleme 2026-12-07 11:21 · zk-mezuniyet-sunum · 70 slayt -->
+<!-- derleme 2026-12-07 12:22 · zk-mezuniyet-sunum · 70 slayt -->
 <script>window.__zkHatalar = []; window.addEventListener('error', function (e) { window.__zkHatalar.push(String(e.message || 'hata') + (e.lineno ? ' (satır ' + e.lineno + ')' : '')); });</script>
 <style>
 /* Zihin Kodlama UI Dili — generated from tokens.json */
@@ -2053,6 +2053,10 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
      kalınlığını ve rengini korur: bu kural yalnız motorun .t-alt[data-adim] vurgusunu ve geçen maddenin sönmesini kaldırır
      (özgüllük 0,2,1; slayta özel kurallar yine geçerlidir). */
   [data-bolum="kapi"] :is(p, li).duz { font-weight: 500; color: var(--z-metin); }
+  /* Tur 5 ek düzeltmesi (Eren, 7 Aralık 2026): soluk gri yazı yok. Gece ailesinde gövde, ikincil ve sönük
+     yazı beyaz; kağıtta ikincil ve sönük yazı gövde mürekkebi. Kalınlıklar değişmez. */
+  [data-bolum="kapi"].slayt:is([data-zemin="gece"], [data-zemin="derin"], [data-zemin="lacivert"]) { --z-metin: var(--z-guclu); --z-ikincil: var(--z-guclu); --z-sonuk: var(--z-guclu); }
+  [data-bolum="kapi"].slayt[data-zemin="kagit"] { --z-ikincil: var(--z-metin); --z-sonuk: var(--z-metin); }
 </style>
 
 <section data-no="1" class="slayt d-kapak s-y01" data-bolum="kapi" data-plan="Y01" data-zemin="kagit" data-ag="tam" data-ag-yer="sag-alt" data-gecis="karart" data-kamera="sag-alt">
@@ -2205,6 +2209,10 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="hayatimdan-1"] :is(p, li).duz { font-weight: 500; color: var(--z-metin); }
   /* Y16 · tur 5: alt satır 1. tıkta gelir; C20'nin ikincil rengi ve 600 kalınlığı korunur */
   [data-bolum="hayatimdan-1"].s-y16 .p-c20__ek[data-adim] { font-weight: 600; color: var(--z-ikincil); }
+  /* Tur 5 ek düzeltmesi (Eren, 7 Aralık 2026): soluk gri yazı yok. Gece ailesinde gövde, ikincil ve sönük
+     yazı beyaz; kağıtta ikincil ve sönük yazı gövde mürekkebi. Kalınlıklar değişmez. */
+  [data-bolum="hayatimdan-1"].slayt:is([data-zemin="gece"], [data-zemin="derin"], [data-zemin="lacivert"]) { --z-metin: var(--z-guclu); --z-ikincil: var(--z-guclu); --z-sonuk: var(--z-guclu); }
+  [data-bolum="hayatimdan-1"].slayt[data-zemin="kagit"] { --z-ikincil: var(--z-metin); --z-sonuk: var(--z-metin); }
 </style>
 
 <section data-no="7" class="slayt d-ayrac s-y07" data-bolum="hayatimdan-1" data-plan="Y07" data-zemin="gece" data-ag="tam" data-ag-yer="sol-alt" data-gecis="akis" data-kamera="sol-alt">
@@ -2245,7 +2253,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </svg>
   <div class="alan">
       <div class="soru">
-        <h2 class="t-buyuk"><span class="t-baglam">Peki o zamana kadar ben bunu tercih edene kadar</span> anne babamla olan ilişkim de mi benden <span class="tasi-soz p-c03">ötürüydü</span>?</h2>
+        <h2 class="t-buyuk"><span class="t-baglam">Peki ben bunu tercih edene kadar</span> anne babamla olan ilişkim de mi benden <span class="tasi-soz p-c03">ötürüydü</span>?</h2>
         <p class="t-alt" data-adim="1" data-efekt="bam" data-bam-olcek="1.4">Bingo. Her şey senden ötürü.</p>
       </div>
   </div>
@@ -2464,6 +2472,10 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="hayatimdan-2"].s-y26a .hedef-alan { width: 1124px; }
   [data-bolum="hayatimdan-2"].s-y26b .hedef-alan { width: 1728px; }
   [data-bolum="hayatimdan-2"].s-y26 .soru > .hedef-baslik { margin-bottom: var(--bosluk-4); }
+  /* Tur 5 ek düzeltmesi (Eren, 7 Aralık 2026): soluk gri yazı yok. Gece ailesinde gövde, ikincil ve sönük
+     yazı beyaz; kağıtta ikincil ve sönük yazı gövde mürekkebi. Kalınlıklar değişmez. */
+  [data-bolum="hayatimdan-2"].slayt:is([data-zemin="gece"], [data-zemin="derin"], [data-zemin="lacivert"]) { --z-metin: var(--z-guclu); --z-ikincil: var(--z-guclu); --z-sonuk: var(--z-guclu); }
+  [data-bolum="hayatimdan-2"].slayt[data-zemin="kagit"] { --z-ikincil: var(--z-metin); --z-sonuk: var(--z-metin); }
 </style>
 
 <section data-no="20" class="slayt d-soru s-y19" data-bolum="hayatimdan-2" data-plan="Y19" data-zemin="gece" data-ag="kose" data-ag-yer="sag-ust" data-ortam="sihir-tozu" data-ortam-bitir="2">
@@ -2859,6 +2871,10 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="otuz-gun"].s-y40 .tac-yer { position: absolute; left: 50%; bottom: 90%; width: 104px; height: 72px; margin-left: -52px; pointer-events: none; }
   [data-bolum="otuz-gun"].s-y40 .tac { display: block; width: 104px; height: 72px; overflow: visible; }
   [data-bolum="otuz-gun"].s-y40 .tac > * { fill: none; stroke: var(--z-guclu); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+  /* Tur 5 ek düzeltmesi (Eren, 7 Aralık 2026): soluk gri yazı yok. Gece ailesinde gövde, ikincil ve sönük
+     yazı beyaz; kağıtta ikincil ve sönük yazı gövde mürekkebi. Kalınlıklar değişmez. */
+  [data-bolum="otuz-gun"].slayt:is([data-zemin="gece"], [data-zemin="derin"], [data-zemin="lacivert"]) { --z-metin: var(--z-guclu); --z-ikincil: var(--z-guclu); --z-sonuk: var(--z-guclu); }
+  [data-bolum="otuz-gun"].slayt[data-zemin="kagit"] { --z-ikincil: var(--z-metin); --z-sonuk: var(--z-metin); }
 </style>
 
 <section data-no="32" class="slayt d-ayrac s-y30" data-bolum="otuz-gun" data-plan="Y30" data-zemin="gece" data-ag="tam" data-ag-yer="sol" data-kamera="sol">
@@ -3287,6 +3303,10 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="ustalik-1"] :is(p, li).duz { font-weight: 500; color: var(--z-metin); }
   /* Y47 · tur 5: ikinci madde 4. tıkta geçen madde olur; bugünkü güçlü rengini korur (sönmez) */
   [data-bolum="ustalik-1"].s-y47 .liste > li.gecti:not(.duz) { color: var(--z-guclu); }
+  /* Tur 5 ek düzeltmesi (Eren, 7 Aralık 2026): soluk gri yazı yok. Gece ailesinde gövde, ikincil ve sönük
+     yazı beyaz; kağıtta ikincil ve sönük yazı gövde mürekkebi. Kalınlıklar değişmez. */
+  [data-bolum="ustalik-1"].slayt:is([data-zemin="gece"], [data-zemin="derin"], [data-zemin="lacivert"]) { --z-metin: var(--z-guclu); --z-ikincil: var(--z-guclu); --z-sonuk: var(--z-guclu); }
+  [data-bolum="ustalik-1"].slayt[data-zemin="kagit"] { --z-ikincil: var(--z-metin); --z-sonuk: var(--z-metin); }
 </style>
 
 <section data-no="42" class="slayt d-ayrac s-y46" data-bolum="ustalik-1" data-plan="Y46" data-zemin="gece" data-ag="tam" data-ag-yer="sol" data-kamera="sol">
@@ -3442,6 +3462,10 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="ustalik-2"].s-y67 .liste > li.vurgulu, [data-bolum="ustalik-2"].s-y67b .liste > li.vurgulu, [data-bolum="ustalik-2"].s-y67c .liste > li.vurgulu { font-weight: 700; color: var(--z-guclu); }
   [data-bolum="ustalik-2"].s-y65 .no, [data-bolum="ustalik-2"].s-y67 .no, [data-bolum="ustalik-2"].s-y67b .no, [data-bolum="ustalik-2"].s-y67c .no { position: absolute; left: 0; top: 0; width: 88px; text-align: right; font-weight: 500; color: var(--z-ikincil); font-variant-numeric: tabular-nums; }
   [data-bolum="ustalik-2"].s-y67 .vurgulu > .no, [data-bolum="ustalik-2"].s-y67b .vurgulu > .no, [data-bolum="ustalik-2"].s-y67c .vurgulu > .no { font-weight: 700; color: var(--turuncu-metin); }
+  /* Tur 5 ek düzeltmesi (Eren, 7 Aralık 2026): soluk gri yazı yok. Gece ailesinde gövde, ikincil ve sönük
+     yazı beyaz; kağıtta ikincil ve sönük yazı gövde mürekkebi. Kalınlıklar değişmez. */
+  [data-bolum="ustalik-2"].slayt:is([data-zemin="gece"], [data-zemin="derin"], [data-zemin="lacivert"]) { --z-metin: var(--z-guclu); --z-ikincil: var(--z-guclu); --z-sonuk: var(--z-guclu); }
+  [data-bolum="ustalik-2"].slayt[data-zemin="kagit"] { --z-ikincil: var(--z-metin); --z-sonuk: var(--z-metin); }
 </style>
 
 <section data-no="48" class="slayt d-liste s-y63" data-bolum="ustalik-2" data-plan="Y63" data-zemin="kagit" data-ag="sessiz" data-ag-yer="sol-alt">
@@ -3640,7 +3664,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="deger-teklif"].s-y68 .bilgelik { color: var(--z-anlam); }
   [data-bolum="deger-teklif"].s-y68 .hediye-soz { margin-top: 4px; }
   /* Y73 · tur 5 (Eren, 7 Aralık 2026): kapak halkası tam ekran (ağ yok); halkanın boş ortası yaklaşık x 250-1692, y 316-748.
-     1. tıkta plaka halkanın üst yarısında; 2. tıkta 26.000 TL çizilir, altında 'Yayına özel' ile 18.000 TL bir arada ortalı,
+     1. tıkta plaka halkanın ortasını doldurur; 2. tıkta 26.000 TL çizilirken üst yarıdaki yerine kayıp küçülür; 3. tıkta altında 'Yayına özel' ile 18.000 TL bir arada ortalı,
      koşul satırı onların altında tam genişlikte ortalı gelir. Kapak sıralarıyla yazı arasındaki boşluklar 24-28 sp. */
   [data-bolum="deger-teklif"].s-y73 .gorsel--kapak { left: 0; top: 0; width: 1920px; height: 1080px; }
   [data-bolum="deger-teklif"].s-y73 .plaka-alan { left: 250px; top: 334px; width: 1442px; height: 176px; align-items: center; }
@@ -3650,8 +3674,14 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="deger-teklif"].s-y73 .fiyat-alan { left: 250px; top: 518px; width: 1442px; flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 40px; row-gap: 0; }
   [data-bolum="deger-teklif"].s-y73 .fiyat-alan > * { margin: 0; }
   [data-bolum="deger-teklif"].s-y73 .ozel { width: min-content; line-height: 1.25; color: var(--z-anlam); font-weight: 700; }
-  [data-bolum="deger-teklif"].s-y73 .kosul { flex: 0 0 100%; text-align: center; white-space: nowrap; color: var(--z-metin); font-weight: 600; line-height: 1.3; }
+  [data-bolum="deger-teklif"].s-y73 .kosul { flex: 0 0 100%; text-align: center; white-space: nowrap; color: var(--z-guclu); font-weight: 600; line-height: 1.3; }
   [data-bolum="deger-teklif"].s-y73 .fiyat-tutar { color: var(--z-guclu); white-space: nowrap; }
+  /* Tur 5 ek düzeltmesi (Eren, 7 Aralık 2026): plaka 1. tıkta halkanın ortasını doldurur (1,6 kat, merkezi
+     y 517); 2. tıkta 26.000 TL çizilirken asıl yerine kayıp küçülür. Dönüşüm iç sarmalayıcıdadır; motorun
+     açılış hareketi plakanın kendisinde kalır. Etkin olmayan slaytta geçiş anında biter. */
+  [data-bolum="deger-teklif"].s-y73 .plaka-sahne { transform: translateY(95px) scale(1.6); transition: transform 480ms var(--e-sinema); }
+  [data-bolum="deger-teklif"].s-y73 .plaka-sahne:has(.isaretli) { transform: none; }
+  [data-bolum="deger-teklif"].s-y73:not(.etkin):not(.cikan) .plaka-sahne { transition-duration: 1ms; }
   /* Y77 · tur 5 düzeltmesi (Eren, 7 Aralık 2026): görsel girişte; alt başlık 1. tıkta, dört bonus adı 2. tıkta birlikte gelir. */
   [data-bolum="deger-teklif"].s-y77 .bonus-baslik { left: 96px; top: 104px; width: 1728px; height: 176px; justify-content: flex-start; align-items: center; gap: 16px; text-align: center; }
   [data-bolum="deger-teklif"].s-y77 .bonus-baslik > * { margin: 0; }
@@ -3697,6 +3727,10 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="deger-teklif"].s-y77d .ifade > h2 { max-width: 1300px; }
   [data-bolum="deger-teklif"].s-y77d .goz-isik { position: absolute; inset: 0; }
   [data-bolum="deger-teklif"].s-y77d .goz-isik > video { display: block; width: 100%; height: 100%; object-fit: cover; }
+  /* Tur 5 ek düzeltmesi (Eren, 7 Aralık 2026): soluk gri yazı yok. Gece ailesinde gövde, ikincil ve sönük
+     yazı beyaz; kağıtta ikincil ve sönük yazı gövde mürekkebi. Kalınlıklar değişmez. */
+  [data-bolum="deger-teklif"].slayt:is([data-zemin="gece"], [data-zemin="derin"], [data-zemin="lacivert"]) { --z-metin: var(--z-guclu); --z-ikincil: var(--z-guclu); --z-sonuk: var(--z-guclu); }
+  [data-bolum="deger-teklif"].slayt[data-zemin="kagit"] { --z-ikincil: var(--z-metin); --z-sonuk: var(--z-metin); }
 </style>
 
 <section data-no="55" class="slayt d-iki s-y68" data-bolum="deger-teklif" data-plan="Y68" data-zemin="gece" data-ag="kose" data-ag-yer="ust">
@@ -3719,12 +3753,12 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 <section data-no="56" class="slayt d-deger s-y73" data-bolum="deger-teklif" data-plan="Y73" data-zemin="lacivert" data-ag="yok" data-ag-yer="sag-alt" data-kamera="sag-alt" data-gecis="akis">
   <figure class="gorsel gorsel--kapak" data-acilis="solma"><img src="medya/eski/s032-kapaklar.webp" alt="Akademinin yirmi eğitim kapağı tablet ekranlarında; kapaklar ortası boş bir çerçeve halinde dizili" style="object-fit: contain; object-position: 50% 50%"></figure>
   <div class="alan plaka-alan">
-      <p class="p-c13 plaka" data-adim="1"><span class="plaka-ad t-taban">Toplam Değer</span> <span class="p-c30 t-buyuk" data-isaret="2">26.000 TL</span></p>
+      <div class="plaka-sahne"><p class="p-c13 plaka" data-adim="1"><span class="plaka-ad t-taban">Toplam Değer</span> <span class="p-c30 t-buyuk" data-isaret="2">26.000 TL</span></p></div>
   </div>
   <div class="alan fiyat-alan">
-      <p class="ozel t-taban" data-adim="2">Yayına özel</p>
-      <p class="fiyat-tutar t-ekran" data-adim="2" data-efekt="fiyat">18.000 TL</p>
-      <p class="kosul t-taban" data-adim="2">Vade farksız 6 taksit · +1 yıl erişim · %30 indirimle şimdi katıl</p>
+      <p class="ozel t-taban" data-adim="3">Yayına özel</p>
+      <p class="fiyat-tutar t-ekran" data-adim="3" data-efekt="fiyat">18.000 TL</p>
+      <p class="kosul t-taban" data-adim="3"><span class="p-c05">Vade farksız 6 taksit</span> · +1 yıl erişim · %30 indirimle şimdi katıl</p>
   </div>
 </section>
 
@@ -3864,6 +3898,10 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
      kalınlığını ve rengini korur: bu kural yalnız motorun .t-alt[data-adim] vurgusunu ve geçen maddenin sönmesini kaldırır
      (özgüllük 0,2,1; slayta özel kurallar yine geçerlidir). */
   [data-bolum="aile"] :is(p, li).duz { font-weight: 500; color: var(--z-metin); }
+  /* Tur 5 ek düzeltmesi (Eren, 7 Aralık 2026): soluk gri yazı yok. Gece ailesinde gövde, ikincil ve sönük
+     yazı beyaz; kağıtta ikincil ve sönük yazı gövde mürekkebi. Kalınlıklar değişmez. */
+  [data-bolum="aile"].slayt:is([data-zemin="gece"], [data-zemin="derin"], [data-zemin="lacivert"]) { --z-metin: var(--z-guclu); --z-ikincil: var(--z-guclu); --z-sonuk: var(--z-guclu); }
+  [data-bolum="aile"].slayt[data-zemin="kagit"] { --z-ikincil: var(--z-metin); --z-sonuk: var(--z-metin); }
 </style>
 
 <section data-no="61" class="slayt d-ayrac s-y78" data-bolum="aile" data-plan="Y78" data-zemin="gece" data-ag="tam" data-ag-yer="sol" data-kamera="sol">
@@ -4041,6 +4079,10 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
      kalınlığını ve rengini korur: bu kural yalnız motorun .t-alt[data-adim] vurgusunu ve geçen maddenin sönmesini kaldırır
      (özgüllük 0,2,1; slayta özel kurallar yine geçerlidir). */
   [data-bolum="kapanis"] :is(p, li).duz { font-weight: 500; color: var(--z-metin); }
+  /* Tur 5 ek düzeltmesi (Eren, 7 Aralık 2026): soluk gri yazı yok. Gece ailesinde gövde, ikincil ve sönük
+     yazı beyaz; kağıtta ikincil ve sönük yazı gövde mürekkebi. Kalınlıklar değişmez. */
+  [data-bolum="kapanis"].slayt:is([data-zemin="gece"], [data-zemin="derin"], [data-zemin="lacivert"]) { --z-metin: var(--z-guclu); --z-ikincil: var(--z-guclu); --z-sonuk: var(--z-guclu); }
+  [data-bolum="kapanis"].slayt[data-zemin="kagit"] { --z-ikincil: var(--z-metin); --z-sonuk: var(--z-metin); }
 </style>
 
 <section data-no="69" class="slayt d-iki s-y116" data-bolum="kapanis" data-plan="Y116" data-zemin="gece" data-ag="kose" data-ag-yer="ust">
