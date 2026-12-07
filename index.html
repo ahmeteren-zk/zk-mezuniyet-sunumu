@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Zihin Kodlama Mezuniyet Semineri</title>
-<!-- derleme 2026-12-06 17:43 · zk-mezuniyet-sunum · 64 slayt -->
+<!-- derleme 2026-12-07 02:58 · zk-mezuniyet-sunum · 69 slayt -->
 <script>window.__zkHatalar = []; window.addEventListener('error', function (e) { window.__zkHatalar.push(String(e.message || 'hata') + (e.lineno ? ' (satır ' + e.lineno + ')' : '')); });</script>
 <style>
 /* Zihin Kodlama UI Dili — generated from tokens.json */
@@ -1442,14 +1442,16 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
    Örgü: her çiftte üst kesişimde soldaki, alt kesişimde sağdaki bakla öndedir; öndeki baklanın iki yanında 3 sp zemin
    renginde boşluk (kılıf) kalır. Soldaki baklanın sağ ucunun üst çeyreği (.p-c09-ust) sağdaki baklanın üstüne yeniden
    çizilir; kılıf yayları 8-82 derecededir, uçları dolgunun içinde kaldığı için dikiş izi bırakmaz.
-   Renk: baklalar kağıt rengiyle zeminin %80 karışımı (opak: üst üste binen parça parlamaz); son bakla turuncu (sonuç).
-   Hareket: baklalar motorla sırayla sağdan gelip bir öncekine takılır (sag, --gecikme 0-720 ms, 130 ms ara). Üst
+   Renk: baklalar kağıt rengiyle zeminin %80 karışımı (opak: üst üste binen parça parlamaz); beşlide son bakla turuncu (sonuç);
+   tur 5'te (Eren, 7 Aralık 2026) dörtlüde turuncu, ikinci bakla (anlamlandırma) ve onun sağ ucunun üst çeyreğidir.
+   Hareket: tur 5'te dörtlü zincir 1. tıkta, beşli 2. tıkta gelir (data-adim); her zincirde baklalar motorla sırayla
+   sağdan gelip bir öncekine takılır (sag, --gecikme 0-520 ms, 130 ms ara). Üst
    çeyrek kaymaz: sağdaki bakla başladıktan 300 ms sonra yerinde belirir (solma), bakla o anda öne geçer ve takılır.
-   Böylece saydamlıkla açılan iki katman üst üste binip parlamaz. Son bakla 1,9 sn içinde oturur; yazı beklemez. */
+   Böylece saydamlıkla açılan iki katman üst üste binip parlamaz. Son bakla tıktan sonra 1,7 sn içinde oturur; yazı beklemez. */
 .p-c09 { --p-c09-bakla: color-mix(in srgb, var(--z-guclu) 80%, var(--z-zemin)); width: 560px; height: 560px; }
 .p-c09 .p-c09-bant { fill: var(--p-c09-bakla); fill-rule: evenodd; }
 .p-c09 .p-c09-bakla > .p-c09-bant { stroke: var(--z-zemin); stroke-width: calc(6px / var(--p-olcek)); paint-order: stroke; }
-.p-c09 .p-c09-bakla--son > .p-c09-bant { fill: var(--p-vurgu); }
+.p-c09 .p-c09-bakla--son > .p-c09-bant, .p-c09 .p-c09-bakla--vurgu > .p-c09-bant, .p-c09 .p-c09-ust--vurgu > .p-c09-bant { fill: var(--p-vurgu); }
 .p-c09 .p-c09-kilif { fill: none; stroke: var(--z-zemin); stroke-width: calc(6px / var(--p-olcek)); stroke-linecap: butt; }
 
 /* ------------------------------------------- C10 beş araç şeması (Y52) -- */
@@ -2047,6 +2049,10 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="kapi"].s-y04 .yan-cizim .t { fill: none; stroke: var(--z-isaret); stroke-width: 3px; stroke-linecap: round; }
   [data-bolum="kapi"].s-y06 .defter-yazi { position: absolute; z-index: 1; left: 1080px; top: 180px; width: 720px; height: 720px; overflow: visible; }
   [data-bolum="kapi"].s-y06 .defter-yazi .m { fill: none; stroke: var(--v2-murekkep); stroke-opacity: .88; stroke-width: 2.5px; stroke-linecap: round; stroke-linejoin: round; }
+  /* Tur 5 (Eren, 7 Aralık 2026): başlık girişte, altındaki her yazı satırı ayrı tıkta gelir. Tıkla gelen satır bugünkü
+     kalınlığını ve rengini korur: bu kural yalnız motorun .t-alt[data-adim] vurgusunu ve geçen maddenin sönmesini kaldırır
+     (özgüllük 0,2,1; slayta özel kurallar yine geçerlidir). */
+  [data-bolum="kapi"] :is(p, li).duz { font-weight: 500; color: var(--z-metin); }
 </style>
 
 <section data-no="1" class="slayt d-kapak s-y01" data-bolum="kapi" data-plan="Y01" data-zemin="kagit" data-ag="tam" data-ag-yer="sag-alt" data-gecis="karart" data-kamera="sag-alt">
@@ -2112,7 +2118,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <div class="alan alan--ust">
       <div class="tam-yazi">
         <h2 class="t-buyuk">Muhteşem, eşsiz hatta harikulade bir deneyimin içindesin şu an! <span class="anlam">Fark et!</span></h2>
-        <p class="t-alt">Farkında mısın?</p>
+        <p class="t-alt duz" data-adim="1">Farkında mısın?</p>
       </div>
   </div>
 </section>
@@ -2131,7 +2137,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <div class="alan">
       <div class="ifade">
         <h2 class="t-buyuk">Bu Oyun Sadece Cesurlara Göredir!</h2>
-        <p class="t-alt">Lütfen bunu not alın.</p>
+        <p class="t-alt duz" data-adim="1">Lütfen bunu not alın.</p>
       </div>
   </div>
 </section>
@@ -2185,20 +2191,27 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="hayatimdan-1"].s-y14 .kunye-kucuk > span { white-space: nowrap; }
   [data-bolum="hayatimdan-1"].s-y14 .kunye-kucuk > span + span::before { content: ""; display: inline-block; width: 2px; height: .8em; margin: 0 20px 0 16px; vertical-align: -.06em; background: var(--z-cizgi-guclu); }
   [data-bolum="hayatimdan-1"].s-y14 .liste, [data-bolum="hayatimdan-1"].s-y17 .liste { margin-top: var(--bosluk-12); }
-  /* maddeler tıkla eklenir; önceki madde sönmez (eski destedeki gibi hepsi okunur), turuncu halka en son gelen maddededir */
-  [data-bolum="hayatimdan-1"].s-y14 .liste > li.gecti, [data-bolum="hayatimdan-1"].s-y17 .liste > li.gecti { color: var(--z-guclu); }
+  /* maddeler tıkla eklenir; önceki madde sönmez, gövde renginde kalır (eski destedeki gibi hepsi okunur; tur 5'te Y14'ün künyesi
+     1. tıkta, maddeleri 2-4. tıkta), turuncu halka en son gelen maddededir */
+  [data-bolum="hayatimdan-1"].s-y14 .liste > li.gecti, [data-bolum="hayatimdan-1"].s-y17 .liste > li.gecti { color: var(--z-metin); }
   [data-bolum="hayatimdan-1"].s-y15 .yer-c28 { left: 1344px; top: 300px; width: 480px; height: 480px; }
   [data-bolum="hayatimdan-1"].s-y15 .alan { left: 96px; top: 96px; width: 1184px; height: 888px; }
   [data-bolum="hayatimdan-1"].s-y17 .gorsel--yari-sol { width: 576px; }
   [data-bolum="hayatimdan-1"].s-y17 .alan { left: 672px; top: 96px; width: 1024px; height: 888px; }
   [data-bolum="hayatimdan-1"].s-y18 .alan { left: 1024px; top: 96px; width: 664px; height: 888px; }
+  /* Tur 5 (Eren, 7 Aralık 2026): başlık girişte, altındaki her yazı satırı ayrı tıkta gelir. Tıkla gelen satır bugünkü
+     kalınlığını ve rengini korur: bu kural yalnız motorun .t-alt[data-adim] vurgusunu ve geçen maddenin sönmesini kaldırır
+     (özgüllük 0,2,1; slayta özel kurallar yine geçerlidir). */
+  [data-bolum="hayatimdan-1"] :is(p, li).duz { font-weight: 500; color: var(--z-metin); }
+  /* Y16 · tur 5: alt satır 1. tıkta gelir; C20'nin ikincil rengi ve 600 kalınlığı korunur */
+  [data-bolum="hayatimdan-1"].s-y16 .p-c20__ek[data-adim] { font-weight: 600; color: var(--z-ikincil); }
 </style>
 
 <section data-no="7" class="slayt d-ayrac s-y07" data-bolum="hayatimdan-1" data-plan="Y07" data-zemin="gece" data-ag="tam" data-ag-yer="sol-alt" data-gecis="akis" data-kamera="sol-alt">
   <div class="alan">
       <div class="ayrac">
         <h2 class="t-ekran p-c14">Kendi Hayat Deneyimimden Örnekler</h2>
-        <p class="t-alt">Sorgulama, anlama, öğrenme, uygulama, dönüşüm deneyimlerim</p>
+        <p class="t-alt duz" data-adim="1">Sorgulama, anlama, öğrenme, uygulama, dönüşüm deneyimlerim</p>
       </div>
   </div>
 </section>
@@ -2208,7 +2221,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <div class="alan">
       <div class="foto-metin">
         <h2 class="t-baslik">İlişkiler</h2>
-        <p class="t-alt">Ailemle keyifle vakit geçirmeyi bilmiyordum.</p>
+        <p class="t-alt duz" data-adim="1">Ailemle keyifle vakit geçirmeyi bilmiyordum.</p>
       </div>
   </div>
 </section>
@@ -2232,7 +2245,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </svg>
   <div class="alan">
       <div class="soru">
-        <h2 class="t-buyuk"><span class="t-baglam">Peki o zamana kadar ben bunu tercih edene kadar</span> anne babamla olan ilişkim de mi benden <span class="tasi-soz p-c03" data-tasi="c03-oturu">ötürüydü</span>?</h2>
+        <h2 class="t-buyuk"><span class="t-baglam">Peki o zamana kadar ben bunu tercih edene kadar</span> anne babamla olan ilişkim de mi benden <span class="tasi-soz p-c03">ötürüydü</span>?</h2>
         <p class="t-alt" data-adim="1" data-efekt="bam" data-bam-olcek="1.4">Bingo. Her şey senden ötürü.</p>
       </div>
   </div>
@@ -2251,8 +2264,8 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <div class="alan">
       <div class="ifade">
         <h2 class="t-buyuk">Abimle olan ilişkimde en ufak bir paylaşımım yoktu.</h2>
-        <p class="t-alt">Abimle olan ilişkim de mi benden <span class="tasi-soz p-c03 p-c03--tasindi" data-tasi="c03-oturu">ötürüydü</span>?</p>
-        <p class="t-alt" data-adim="1">Tüm ilişkilerimde en değerli eylemin; her şeyi samimiyetle paylaşmak olduğunu bilerek dostluklar kurdum.</p>
+        <p class="t-alt duz" data-adim="1">Abimle olan ilişkim de mi benden <span class="tasi-soz p-c03">ötürüydü</span>?</p>
+        <p class="t-alt" data-adim="2">Tüm ilişkilerimde en değerli eylemin; her şeyi samimiyetle paylaşmak olduğunu bilerek dostluklar kurdum.</p>
       </div>
   </div>
 </section>
@@ -2262,8 +2275,8 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <div class="alan">
       <div class="foto-metin">
         <h2 class="t-baslik"><span class="t-baglam">Zihin Kodlama ekibini kurarken</span> iş arkadaşları değil, yol arkadaşları var etmeyi tercih ettim.</h2>
-        <p class="t-alt">Bu da mı benden <span class="tasi-soz p-c03 p-c03--son" data-tasi="c03-oturu">ötürü</span>?</p>
-        <p class="t-alt" data-adim="1">3’üncü seçenekte yeni bir <span class="anlam" data-efekt="bam" data-bam-sessiz>Özel Kuvvetler Timi</span> kurdum.</p>
+        <p class="t-alt duz" data-adim="1">Bu da mı benden <span class="tasi-soz p-c03">ötürü</span>?</p>
+        <p class="t-alt" data-adim="2">3’üncü seçenekte yeni bir <span class="anlam" data-efekt="bam" data-bam-sessiz>Özel Kuvvetler Timi</span> kurdum.</p>
       </div>
   </div>
 </section>
@@ -2289,8 +2302,8 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <div class="alan">
       <div class="ifade">
         <h2 class="t-buyuk" data-tasi="para-baslik">Para</h2>
-        <p class="t-alt">Para çok değersiz bir şeydi hep gözümde.</p>
-        <p class="t-alt" data-adim="1">Bugün de dün gibi, sadece istediğim ve keyif aldığım şeyi yapıyorum ve <span class="anlam">yan sonuçlardan sadece biri</span> para!</p>
+        <p class="t-alt duz" data-adim="1">Para çok değersiz bir şeydi hep gözümde.</p>
+        <p class="t-alt" data-adim="2">Bugün de dün gibi, sadece istediğim ve keyif aldığım şeyi yapıyorum ve <span class="anlam">yan sonuçlardan sadece biri</span> para!</p>
       </div>
   </div>
 </section>
@@ -2300,8 +2313,8 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <div class="alan">
       <div class="ifade">
         <h2 class="t-buyuk" data-tasi="para-baslik">Para</h2>
-        <p class="t-alt">Türkiye’de ve İngiltere’de toplam 4 şirket kurdum.</p>
-        <p class="t-alt" data-adim="1">Dünyanın herhangi bir yerinde istediğim gibi yaşayabilecek bilgiye, donanıma ve araçlara sahibim.</p>
+        <p class="t-alt duz" data-adim="1">Türkiye’de ve İngiltere’de toplam 4 şirket kurdum.</p>
+        <p class="t-alt" data-adim="2">Dünyanın herhangi bir yerinde istediğim gibi yaşayabilecek bilgiye, donanıma ve araçlara sahibim.</p>
       </div>
   </div>
 </section>
@@ -2311,11 +2324,11 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <div class="alan">
       <div class="foto-metin">
         <h2 class="t-baslik">Sağlık</h2>
-        <p class="kunye-kucuk t-taban"><span>29 Ocak 2016</span> <span>Yılda 2 doğum günü kutluyorum.</span></p>
+        <p class="kunye-kucuk t-taban" data-adim="1"><span>29 Ocak 2016</span> <span>Yılda 2 doğum günü kutluyorum.</span></p>
         <ul class="liste">
-          <li>Kafamdan yaralandım. Beyin ameliyatı oldum ve ayağa kalktım.</li>
-          <li data-adim="1">Sağ elime EYP’nin metal parçası saplandı. Uzun bir süre sinir kaybı yaşadım.</li>
-          <li data-adim="2">Yıllarca bitmeyen <span class="anlam">baş ağrılarını ve uykusuzluğu</span> yaşadım.</li>
+          <li data-adim="2">Kafamdan yaralandım. Beyin ameliyatı oldum ve ayağa kalktım.</li>
+          <li data-adim="3">Sağ elime EYP’nin metal parçası saplandı. Uzun bir süre sinir kaybı yaşadım.</li>
+          <li data-adim="4">Yıllarca bitmeyen <span class="anlam">baş ağrılarını ve uykusuzluğu</span> yaşadım.</li>
         </ul>
       </div>
   </div>
@@ -2343,7 +2356,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 <section data-no="17" class="slayt d-ifade s-y16" data-bolum="hayatimdan-1" data-plan="Y16" data-zemin="turuncu" data-ag="yok" data-ag-yer="alt" data-kamera="alt">
   <div class="p-c20">
     <h2 class="p-c20__soz t-ekran" data-efekt="bam">Patron Benim!</h2>
-    <p class="p-c20__ek t-alt">Deneyimimin her anı paha biçilmezdi.</p>
+    <p class="p-c20__ek t-alt" data-adim="1">Deneyimimin her anı paha biçilmezdi.</p>
   </div>
 </section>
 
@@ -2353,9 +2366,9 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
       <div class="foto-metin">
         <h2 class="t-baslik">Yanma Deneyimim</h2>
         <ul class="liste">
-          <li>Sağ kolum ve gövdem 3’üncü derece yandı. <span class="anlam">18 defa</span> ameliyat oldum.</li>
-          <li data-adim="1">Ayak bileği bağlarım yırtıldı. Parmaklarım kırıldı.</li>
+          <li data-adim="1">Sağ kolum ve gövdem 3’üncü derece yandı. <span class="anlam">18 defa</span> ameliyat oldum.</li>
           <li data-adim="2">90 günde açılmaz denen kolumu ve parmaklarımı <span class="anlam">12 günde</span> eski haline getirdim.</li>
+          <li data-adim="3">Ayak bileği bağlarım yırtıldı. Parmaklarım kırıldı.</li>
         </ul>
       </div>
   </div>
@@ -2366,7 +2379,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <div class="alan">
       <div class="soru">
         <h2 class="t-buyuk">12 günde neler yaptım?</h2>
-        <p class="t-alt" data-adim="1">Kolumu emekleyerek özveriyle yeniden yarattım.</p>
+        <p class="t-alt" data-adim="1">Kolumu emekleyerek özveriyle yeniden var ettim.</p>
       </div>
   </div>
 </section>
@@ -2391,7 +2404,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
      Y21 sütunu bilerek 680 sp: gövde satırı dört anlam öbeğine kırılır (daha geniş sütunda "ve o" satır sonunda kalır).
      Tur 3: Y23 ve Y28'de görsel sağda tam boy durur; metin sütunu görselden önce biter. */
   [data-bolum="hayatimdan-2"].s-y19 .alan { left: 96px; top: 96px; width: 1424px; height: 888px; }
-  [data-bolum="hayatimdan-2"].s-y19 .soru > [data-adim] { margin-top: var(--bosluk-6); }
+  [data-bolum="hayatimdan-2"].s-y19 .soru > [data-adim="2"] { margin-top: var(--bosluk-6); }
   [data-bolum="hayatimdan-2"].s-y20 .gorsel--yari-sag { left: 1152px; top: 0px; width: 768px; height: 1080px; }
   [data-bolum="hayatimdan-2"].s-y20 .alan { left: 96px; top: 352px; width: 992px; height: 632px; justify-content: flex-start; }
   [data-bolum="hayatimdan-2"].s-y20 .soru > [data-adim] { margin-top: var(--bosluk-6); }
@@ -2399,8 +2412,8 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="hayatimdan-2"].s-y22 .alan { left: 360px; top: 136px; width: 1464px; height: 848px; justify-content: flex-start; }
   [data-bolum="hayatimdan-2"].s-y22 .liste { gap: var(--bosluk-8); }
   [data-bolum="hayatimdan-2"].s-y22 .liste > li:last-child { margin-top: var(--bosluk-8); }
-  /* Y22 (tur 3, zamanlayıcı yok): 1. tıkta üçüncü madde gelir; ilk iki maddenin sözü aynı tıkta C30 ile üstten çizilir
-     (data-isaret="1") ve düğümü sözle birlikte (260 ms sonra, 360 ms) söner */
+  /* Y22 (tur 3, zamanlayıcı yok; tur 5: her madde ayrı tıkta): 3. tıkta üçüncü madde gelir; ilk iki maddenin sözü aynı tıkta C30 ile üstten çizilir
+     (data-isaret="3") ve düğümü sözle birlikte (260 ms sonra, 360 ms) söner */
   [data-bolum="hayatimdan-2"].s-y22 .liste > li:has(> .p-c30.isaretli)::before { background: var(--z-sonuk); transition: background-color 360ms var(--egri-yerles) 260ms; }
   [data-bolum="hayatimdan-2"].s-y22:not(.etkin):not(.cikan) .liste > li:has(> .p-c30)::before { background: var(--z-dugum); transition-duration: 1ms; transition-delay: 0ms; }
   @media (prefers-reduced-motion: reduce) { [data-bolum="hayatimdan-2"].s-y22 .liste > li:has(> .p-c30.isaretli)::before { transition-duration: 1ms; transition-delay: 0ms; } }
@@ -2414,9 +2427,9 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="hayatimdan-2"].s-y25 .alan { left: 96px; top: 96px; width: 1424px; height: 888px; }
   [data-bolum="hayatimdan-2"].s-y25 .ifade > p { padding-left: var(--bosluk-24); }
   [data-bolum="hayatimdan-2"].s-y26 .yer-c06 { left: 96px; top: 864px; width: 1728px; height: 48px; }
-  [data-bolum="hayatimdan-2"].s-y26 .alan { left: 96px; top: 96px; width: 1464px; height: 704px; }
+  [data-bolum="hayatimdan-2"].s-y26 .alan { left: 96px; top: 96px; width: 1464px; height: 704px; justify-content: flex-start; }
   [data-bolum="hayatimdan-2"].s-y26 .soru { gap: var(--bosluk-6); }
-  [data-bolum="hayatimdan-2"].s-y26 .soru > [data-adim] { margin-top: var(--bosluk-12); }
+  [data-bolum="hayatimdan-2"].s-y26 .soru > [data-adim="2"] { margin-top: var(--bosluk-12); }
   [data-bolum="hayatimdan-2"].s-y28 .foto-panel { left: 1248px; top: 0; width: 672px; height: 1080px; }
   [data-bolum="hayatimdan-2"].s-y28 .alan { left: 96px; top: 296px; width: 1056px; height: 688px; }
   [data-bolum="hayatimdan-2"].s-y28 .soru { gap: var(--bosluk-6); }
@@ -2431,27 +2444,42 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="hayatimdan-2"].slayt .yan-oge > .kalin { stroke-width: 3; }
   [data-bolum="hayatimdan-2"].slayt .yan-oge > .dugum { fill: var(--z-cizgi-guclu); fill-opacity: var(--o-saydam); }
   /* Y19 · tercih çatalı: sağ üstteki boşlukta (ortamlı slaytta köşe ağı yok); sapı cevap satırının sağ ucunun 99 sp
-     üstünde biter, yol oradan basamakla yükselir. 1. tıkta toz dağılırken çizilir */
+     üstünde biter, yol oradan basamakla yükselir. 2. tıkta toz dağılırken çizilir (tur 5) */
   [data-bolum="hayatimdan-2"].s-y19 .yan-oge { left: 1360px; top: 200px; }
   /* Y22 · liste üste yaslanır (alan 136 sp'den); düalitenin ötesi öğesi sağ altta, üçüncü maddenin altında. Zikzak girişte
-     çizilir; ötesine çıkan iki çizgi ve halka 1. tıkta üçüncü maddeyle birlikte gelir */
+     çizilir; ötesine çıkan iki çizgi ve halka 3. tıkta üçüncü maddeyle birlikte gelir */
   [data-bolum="hayatimdan-2"].s-y22 .yan-oge { left: 1440px; top: 712px; }
+  /* Tur 5 (Eren, 7 Aralık 2026): başlık girişte, altındaki her yazı satırı ayrı tıkta gelir. Tıkla gelen satır bugünkü
+     kalınlığını ve rengini korur: bu kural yalnız motorun .t-alt[data-adim] vurgusunu ve geçen maddenin sönmesini kaldırır
+     (özgüllük 0,2,1; slayta özel kurallar yine geçerlidir). */
+  [data-bolum="hayatimdan-2"] :is(p, li).duz { font-weight: 500; color: var(--z-metin); }
+  /* Hedeflere Ulaşma · tur 5 (Eren, 7 Aralık 2026): Y26a, Y26 ve Y26b aynı başlığı aynı yerde taşır (data-tasi; başlık
+     96 96'da, genişliği yazısı kadar). Y26a'da askerlik görseli (M18) sağda tam boy ve saydam zeminli, satırlar solda 1124 sp
+     sütunda; Y26b'de satırlar tam genişlikte. Her satır ayrı tıkta gelir; geçen satır sönmez. */
+  [data-bolum="hayatimdan-2"].slayt .hedef-alan { left: 96px; top: 96px; height: 888px; justify-content: flex-start; }
+  [data-bolum="hayatimdan-2"].slayt .hedef-baslik { margin: 0; width: max-content; max-width: 100%; }
+  [data-bolum="hayatimdan-2"].slayt .hedef-liste { margin-top: var(--bosluk-10); gap: var(--bosluk-6); }
+  [data-bolum="hayatimdan-2"].slayt .hedef-liste > li.gecti { color: var(--z-metin); }
+  [data-bolum="hayatimdan-2"].s-y26a .gorsel--asker { left: 1284px; top: 0; width: 636px; height: 1080px; }
+  [data-bolum="hayatimdan-2"].s-y26a .hedef-alan { width: 1124px; }
+  [data-bolum="hayatimdan-2"].s-y26b .hedef-alan { width: 1728px; }
+  [data-bolum="hayatimdan-2"].s-y26 .soru > .hedef-baslik { margin-bottom: var(--bosluk-4); }
 </style>
 
-<section data-no="20" class="slayt d-soru s-y19" data-bolum="hayatimdan-2" data-plan="Y19" data-zemin="gece" data-ag="kose" data-ag-yer="sag-ust" data-ortam="sihir-tozu" data-ortam-bitir="1">
+<section data-no="20" class="slayt d-soru s-y19" data-bolum="hayatimdan-2" data-plan="Y19" data-zemin="gece" data-ag="kose" data-ag-yer="sag-ust" data-ortam="sihir-tozu" data-ortam-bitir="2">
   <svg class="yan-oge" aria-hidden="true" focusable="false" viewBox="0 0 352 400" width="352" height="400">
-    <path d="M64 392V304" pathLength="1" data-acilis="ciz" data-adim="1" data-ciz-sure="300" style="--gecikme:450ms"/>
-    <path d="M64 304L8 248" pathLength="1" data-acilis="ciz" data-adim="1" data-ciz-sure="300" style="--gecikme:750ms"/>
-    <path d="M64 304H136V232H208V160H280V79" pathLength="1" data-acilis="ciz" data-adim="1" data-ciz-sure="900" style="--gecikme:750ms"/>
-    <circle class="dugum" cx="64" cy="304" r="7" pathLength="1" data-acilis="ciz" data-adim="1" data-ciz-sure="300" style="--gecikme:750ms"/>
-    <circle cx="280" cy="64" r="15" pathLength="1" data-acilis="ciz" data-adim="1" data-ciz-sure="450" style="--gecikme:1550ms"/>
-    <circle class="dugum" cx="280" cy="64" r="7" pathLength="1" data-acilis="ciz" data-adim="1" data-ciz-sure="300" style="--gecikme:1550ms"/>
+    <path d="M64 392V304" pathLength="1" data-acilis="ciz" data-adim="2" data-ciz-sure="300" style="--gecikme:450ms"/>
+    <path d="M64 304L8 248" pathLength="1" data-acilis="ciz" data-adim="2" data-ciz-sure="300" style="--gecikme:750ms"/>
+    <path d="M64 304H136V232H208V160H280V79" pathLength="1" data-acilis="ciz" data-adim="2" data-ciz-sure="900" style="--gecikme:750ms"/>
+    <circle class="dugum" cx="64" cy="304" r="7" pathLength="1" data-acilis="ciz" data-adim="2" data-ciz-sure="300" style="--gecikme:750ms"/>
+    <circle cx="280" cy="64" r="15" pathLength="1" data-acilis="ciz" data-adim="2" data-ciz-sure="450" style="--gecikme:1550ms"/>
+    <circle class="dugum" cx="280" cy="64" r="7" pathLength="1" data-acilis="ciz" data-adim="2" data-ciz-sure="300" style="--gecikme:1550ms"/>
   </svg>
   <div class="alan">
       <div class="soru">
         <h2 class="t-buyuk">12 gün sihir var mı?</h2>
-        <p class="t-alt">Yok. Gizem var mı? O da yok. Mucize var mı? O da yok.</p>
-        <p class="t-alt" data-adim="1"><span class="p-c05">Ne var? Bilinçli zihinle bir tercih var ve özveri var.</span></p>
+        <p class="t-alt duz" data-adim="1">Yok. Gizem var mı? O da yok. Mucize var mı? O da yok.</p>
+        <p class="t-alt" data-adim="2"><span class="p-c05">Ne var? Bilinçli zihinle bir tercih var ve özveri var.</span></p>
       </div>
   </div>
 </section>
@@ -2461,7 +2489,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <div class="alan">
       <div class="soru">
         <h2 class="t-baslik"><span class="t-baglam">Sen hayatın boyunca beklenti içerisinde olmadan ve sonuçla ilgilenmeden</span> tek bir şey yaptın mı?</h2>
-        <p class="t-alt" data-adim="1">Senin için yazdım bu kitabı.</p>
+        <p class="t-alt" data-adim="1">Senin için yazdım bu kitapları.</p>
       </div>
   </div>
 </section>
@@ -2472,7 +2500,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <div class="alan">
       <div class="foto-metin">
         <h2 class="t-baslik">Mutluluk</h2>
-        <p class="t-alt">Hayatımın tamamında mutlu bir bireyim ve o mutluluğu var eden benim.</p>
+        <p class="t-alt duz" data-adim="1">Hayatımın tamamında mutlu bir bireyim ve o mutluluğu var eden benim.</p>
       </div>
   </div>
 </section>
@@ -2480,19 +2508,19 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 <section data-no="23" class="slayt d-liste s-y22" data-bolum="hayatimdan-2" data-plan="Y22" data-zemin="derin" data-ag="kose" data-ag-yer="sol" data-gecis="akis">
   <svg class="yan-oge" aria-hidden="true" focusable="false" viewBox="0 0 352 264" width="352" height="264">
     <path class="kalin" d="M32 232L48 212L80 252L112 212L144 252L176 212L208 252L240 212L272 252L304 212L320 232" pathLength="1" data-acilis="ciz" data-ciz-sure="800" style="--gecikme:200ms"/>
-    <path d="M32 232L167.46 36.33" pathLength="1" data-acilis="ciz" data-adim="1" data-ciz-sure="800" style="--gecikme:300ms"/>
-    <path d="M320 232L184.54 36.33" pathLength="1" data-acilis="ciz" data-adim="1" data-ciz-sure="800" style="--gecikme:300ms"/>
+    <path d="M32 232L167.46 36.33" pathLength="1" data-acilis="ciz" data-adim="3" data-ciz-sure="800" style="--gecikme:300ms"/>
+    <path d="M320 232L184.54 36.33" pathLength="1" data-acilis="ciz" data-adim="3" data-ciz-sure="800" style="--gecikme:300ms"/>
     <circle class="dugum" cx="32" cy="232" r="7" pathLength="1" data-acilis="ciz" data-ciz-sure="300" style="--gecikme:200ms"/>
     <circle class="dugum" cx="320" cy="232" r="7" pathLength="1" data-acilis="ciz" data-ciz-sure="300" style="--gecikme:200ms"/>
-    <circle cx="176" cy="24" r="15" pathLength="1" data-acilis="ciz" data-adim="1" data-ciz-sure="400" style="--gecikme:1000ms"/>
-    <circle class="dugum" cx="176" cy="24" r="7" pathLength="1" data-acilis="ciz" data-adim="1" data-ciz-sure="300" style="--gecikme:1000ms"/>
+    <circle cx="176" cy="24" r="15" pathLength="1" data-acilis="ciz" data-adim="3" data-ciz-sure="400" style="--gecikme:1000ms"/>
+    <circle class="dugum" cx="176" cy="24" r="7" pathLength="1" data-acilis="ciz" data-adim="3" data-ciz-sure="300" style="--gecikme:1000ms"/>
   </svg>
   <div class="alan">
       <h2 class="baslik t-baslik">Duygular ve Korkular</h2>
       <ul class="liste">
-        <li class="t-alt"><span class="p-c30" data-isaret="1">Eskiden inanılmaz öfkeli bir insandım.</span></li>
-        <li class="t-alt"><span class="p-c30" data-isaret="1">Hiç durmadan her şey ile savaşan bir insandım.</span></li>
-        <li class="t-alt" data-adim="1">Bugün savaşmanın veya savaşmamanın çok ötesinde bir noktadayım.</li>
+        <li class="t-alt duz" data-adim="1"><span class="p-c30" data-isaret="3">Eskiden inanılmaz öfkeli bir insandım.</span></li>
+        <li class="t-alt duz" data-adim="2"><span class="p-c30" data-isaret="3">Hiç durmadan her şey ile savaşan bir insandım.</span></li>
+        <li class="t-alt" data-adim="3">Bugün savaşmanın veya savaşmamanın çok ötesinde bir noktadayım.</li>
       </ul>
   </div>
 </section>
@@ -2542,13 +2570,26 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </svg><!--/parca:C27--></div>
           <h2 class="t-buyuk">Sevdiklerimi kaybetmekten korkuyordum.</h2>
         </div>
-        <p class="t-alt">Bugün hiç kimseyi ama hiç kimseyi kaybedemeyeceğimi biliyorum.</p>
+        <p class="t-alt duz" data-adim="1">Bugün hiç kimseyi ama hiç kimseyi kaybedemeyeceğimi biliyorum.</p>
       </div>
   </div>
 </section>
 
-<section data-no="27" class="slayt d-soru s-y26" data-bolum="hayatimdan-2" data-plan="Y26" data-zemin="kagit" data-ag="kose" data-ag-yer="sag">
-  <div class="yer yer-c06" data-cik="1"><!--parca:C06--><svg class="p-c06" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1728 48" aria-hidden="true" focusable="false">
+<section data-no="27" class="slayt d-foto s-y26a" data-bolum="hayatimdan-2" data-plan="Y26a" data-zemin="kagit" data-ag="yok" data-ag-yer="sag-alt" data-kamera="sag-alt">
+  <figure class="gorsel gorsel--asker" data-malzeme="M18" data-acilis="solma"><img src="medya/foto/askerlik-y26a.webp" alt="Askerlik yıllarından üç fotoğraf bir arada: özel kuvvetler kaskıyla yakın çekim, beyaz deniz subayı üniforması, silahıyla diz çökmüş asker" style="object-fit: contain; object-position: 100% 100%"></figure>
+  <div class="alan hedef-alan">
+      <h2 class="hedef-baslik t-baslik" data-tasi="hedef-baslik">Hedeflere Ulaşma</h2>
+      <ul class="liste hedef-liste">
+        <li class="t-taban" data-adim="1">8 yıllık bir eğitimin sonunda G.M.K. Atatürk’ün kurduğu bu ülkede yine onun gibi Harp Okulundan mezun olarak bir Subay oldum.</li>
+        <li class="t-taban" data-adim="2">Donanmada önce 2’inci Mühendis sonra Baş Mühendis olarak görev yaptım.</li>
+        <li class="t-taban" data-adim="3">Gönüllü olarak Özel Kuvvetlere katıldım ve 3 sene boyunca dünyanın en zorlu eğitimlerinden geçerek Tim Komutanı oldum.</li>
+        <li class="t-taban" data-adim="4">Var olan savaş platformlarında görev yaparak timimi tek parça olarak geri getirdim.</li>
+      </ul>
+  </div>
+</section>
+
+<section data-no="28" class="slayt d-soru s-y26" data-bolum="hayatimdan-2" data-plan="Y26" data-zemin="kagit" data-ag="kose" data-ag-yer="sag">
+  <div class="yer yer-c06" data-cik="2"><!--parca:C06--><svg class="p-c06" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1728 48" aria-hidden="true" focusable="false">
   <g class="c06-yol c06-yol--7">
     <path class="c06-iz" data-acilis="solma" style="--gecikme:150ms" d="M40 24H288"/>
     <path class="c06-iz" data-acilis="solma" style="--gecikme:320ms" d="M320 24H568"/>
@@ -2613,7 +2654,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
     <circle class="c06-varis-nokta" cx="1704" cy="24" r="7"/>
   </g>
 </svg><!--/parca:C06--></div>
-  <div class="yer yer-c06" data-adim="1"><!--parca:C06 adim-1--><svg class="p-c06 p-c06--adim-1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1728 48" aria-hidden="true" focusable="false">
+  <div class="yer yer-c06" data-adim="2"><!--parca:C06 adim-1--><svg class="p-c06 p-c06--adim-1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1728 48" aria-hidden="true" focusable="false">
   <g class="c06-yol c06-yol--7">
     <path class="c06-iz" data-acilis="solma" style="--gecikme:150ms" d="M40 24H288"/>
     <path class="c06-iz" data-acilis="solma" style="--gecikme:320ms" d="M320 24H568"/>
@@ -2680,29 +2721,41 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </svg><!--/parca:C06--></div>
   <div class="alan">
       <div class="soru">
-        <p class="etiket t-taban">Hedeflere Ulaşma</p>
-        <h2 class="t-buyuk">Bir insan yaşamı boyunca kaç tane kimlik var edebilir?</h2>
-        <p class="t-alt" data-adim="1">Bugün sana bunları anlatan kişi olarak yeni bir kimlik var ettim.</p>
+        <h2 class="hedef-baslik t-baslik" data-tasi="hedef-baslik">Hedeflere Ulaşma</h2>
+        <p class="t-buyuk" data-adim="1">Bir insan yaşamı boyunca kaç tane kimlik var edebilir?</p>
+        <p class="t-alt" data-adim="2">Bugün sana bunları anlatan kişi olarak yeni bir kimlik var ettim.</p>
       </div>
   </div>
 </section>
 
-<section data-no="28" class="slayt d-soru s-y28" data-bolum="hayatimdan-2" data-plan="Y28" data-zemin="derin" data-ag="kose" data-ag-yer="ust" data-gecis="akis">
+<section data-no="29" class="slayt d-liste s-y26b" data-bolum="hayatimdan-2" data-plan="Y26b" data-zemin="kagit" data-ag="yok" data-ag-yer="sag" data-kamera="sag">
+  <div class="alan hedef-alan">
+      <h2 class="hedef-baslik t-baslik" data-tasi="hedef-baslik">Hedeflere Ulaşma</h2>
+      <ul class="liste hedef-liste">
+        <li data-adim="1">İnsan odaklı eşsiz bir sistem oluşturmak istedim ve Zihin Kodlama Sistemini kurdum.</li>
+        <li data-adim="2">Bugün ekibimle beraber Zihin Kodlama Eğitiminin mevcut platformunu kurduk.</li>
+        <li data-adim="3">Çocuklar (Küçük insanlar) için Zihin Kodlama Eğitimini hazırlayarak yeni bir jenerasyonu seninle beraber yaratacağız.</li>
+        <li data-adim="4">Önümüzdeki süreçte Zihin Kodlama Eğitimini, İngiltere üzerinden İngilizce olarak tüm dünya insanına yayın yapacağız.</li>
+      </ul>
+  </div>
+</section>
+
+<section data-no="30" class="slayt d-soru s-y28" data-bolum="hayatimdan-2" data-plan="Y28" data-zemin="derin" data-ag="kose" data-ag-yer="ust" data-gecis="akis">
   <figure class="gorsel foto-panel" data-malzeme="M01" data-adim="1" data-acilis="solma"><img src="medya/foto/burak-y28b.jpg" alt="Burak Dalgül: siyah paltoyla nehir kıyısında; arkada taş kuleli demir kemer köprü" style="object-position: 50% 50%"></figure>
   <div class="alan">
       <div class="soru">
         <h2 class="t-buyuk">Şimdi peki ben bunları neden anlattım arkadaş sana?</h2>
         <p class="t-alt" data-adim="1">Ben de sizden biriyim.</p>
-        <p class="t-alt" data-adim="1">Ben de sizler gibiydim.</p>
+        <p class="t-alt" data-adim="2">Ben de sizler gibiydim.</p>
       </div>
   </div>
 </section>
 
-<section data-no="29" class="slayt d-ifade s-y29" data-bolum="hayatimdan-2" data-plan="Y29" data-zemin="gece" data-ag="kose" data-ag-yer="sol-ust" data-gecis="akis">
+<section data-no="31" class="slayt d-ifade s-y29" data-bolum="hayatimdan-2" data-plan="Y29" data-zemin="gece" data-ag="kose" data-ag-yer="sol-ust" data-gecis="akis">
   <div class="alan">
       <div class="ifade">
         <h2 class="t-buyuk">Söylediklerimi bire bir uygulayan birisiyim.</h2>
-        <div class="tirnakli">
+        <div class="tirnakli" data-adim="1">
           <div class="yer yer-c27" data-acilis="solma"><!--parca:C27 kucuk--><svg class="p-c27 p-c27--kucuk" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 76" aria-hidden="true" focusable="false" data-acilis="solma">
   <path class="c27-kuyruk" d="M12 55C12 33 21 17 38 8"/>
   <circle class="c27-bas" cx="21" cy="55" r="9"/>
@@ -2775,19 +2828,34 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="otuz-gun"].s-y42 .yan-oge { position: absolute; z-index: 1; left: 1000px; top: 128px; overflow: visible; }
   [data-bolum="otuz-gun"].s-y42 .yan-oge > * { fill: none; stroke: var(--z-cizgi-guclu); stroke-opacity: var(--o-saydam); stroke-width: 2; stroke-linecap: round; }
   [data-bolum="otuz-gun"].s-y42 .yan-oge > .kalin { stroke-width: 3; }
+  /* Tur 5 (Eren, 7 Aralık 2026): başlık girişte, altındaki her yazı satırı ayrı tıkta gelir. Tıkla gelen satır bugünkü
+     kalınlığını ve rengini korur: bu kural yalnız motorun .t-alt[data-adim] vurgusunu ve geçen maddenin sönmesini kaldırır
+     (özgüllük 0,2,1; slayta özel kurallar yine geçerlidir). */
+  [data-bolum="otuz-gun"] :is(p, li).duz { font-weight: 500; color: var(--z-metin); }
+  /* Y40 · tur 5 (Eren, 7 Aralık 2026): turuncu vuruş. Girişte alt yarıda 'Krallar gibi, kraliçeler gibi acı çekersin!'; kral ve
+     kraliçe tacı ince çizgiyle kendini çizerek kelimelerin üstüne iner (perde-ust ve ciz; motor değişmez). 1. tıkta en üstte
+     destenin en büyük yazısı 'Anlamak derin bir mevzudur.' bam ile gelir. Ağ yok; kamera Y36'nın noktasında bekler. */
+  [data-bolum="otuz-gun"].s-y40 .anlam-alan { left: 96px; top: 96px; width: 1728px; height: 400px; justify-content: flex-start; }
+  [data-bolum="otuz-gun"].s-y40 .anlam-soz { margin: 0; max-width: 1600px; }
+  [data-bolum="otuz-gun"].s-y40 .aci-alan { left: 96px; top: 560px; width: 1728px; height: 424px; justify-content: flex-end; }
+  [data-bolum="otuz-gun"].s-y40 .aci-soz { margin: 0; max-width: 1500px; }
+  [data-bolum="otuz-gun"].s-y40 .tacli { position: relative; display: inline-block; }
+  [data-bolum="otuz-gun"].s-y40 .tac-yer { position: absolute; left: 50%; bottom: 90%; width: 104px; height: 72px; margin-left: -52px; pointer-events: none; }
+  [data-bolum="otuz-gun"].s-y40 .tac { display: block; width: 104px; height: 72px; overflow: visible; }
+  [data-bolum="otuz-gun"].s-y40 .tac > * { fill: none; stroke: var(--z-guclu); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
 </style>
 
-<section data-no="30" class="slayt d-ayrac s-y30" data-bolum="otuz-gun" data-plan="Y30" data-zemin="gece" data-ag="tam" data-ag-yer="sol" data-kamera="sol">
+<section data-no="32" class="slayt d-ayrac s-y30" data-bolum="otuz-gun" data-plan="Y30" data-zemin="gece" data-ag="tam" data-ag-yer="sol" data-kamera="sol">
   <figure class="tam-gorsel"><img src="medya/gorsel/G07.jpg" alt="Kök kesiti: cam panelin ardında toprak; üstte genç fidan, altta geniş ve derin kökler" style="object-position: 50% 50%" data-goruntu="kenburns"></figure>
   <div class="alan">
       <div class="ayrac">
         <h2 class="t-ekran">Neler Anlattım Sana?</h2>
-        <p class="t-alt">Nasıl sen bu 30 günde buraya geldin?</p>
+        <p class="t-alt duz" data-adim="1">Nasıl sen bu 30 günde buraya geldin?</p>
       </div>
   </div>
 </section>
 
-<section data-no="31" class="slayt d-liste s-y31" data-bolum="otuz-gun" data-plan="Y31" data-zemin="kagit" data-ag="kose" data-ag-yer="sol-alt">
+<section data-no="33" class="slayt d-liste s-y31" data-bolum="otuz-gun" data-plan="Y31" data-zemin="kagit" data-ag="kose" data-ag-yer="sol-alt">
   <div class="yer yer-c07"><!--parca:C07 hafta-1--><svg class="p-c07 p-c07--hafta-1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 48" aria-hidden="true" focusable="false">
   <path class="c07-yol c07-yol--1" pathLength="1" data-acilis="ciz" d="M24 24H328"/>
   <path class="c07-yol c07-yol--2" pathLength="1" data-acilis="ciz" style="--gecikme:300ms" d="M328 24H632"/>
@@ -2845,7 +2913,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="32" class="slayt d-liste s-y33" data-bolum="otuz-gun" data-plan="Y33" data-zemin="kagit" data-ag="kose" data-ag-yer="sag-alt">
+<section data-no="34" class="slayt d-liste s-y33" data-bolum="otuz-gun" data-plan="Y33" data-zemin="kagit" data-ag="kose" data-ag-yer="sag-alt">
   <div class="yer yer-c07" data-tasi="c07-hafta"><!--parca:C07 hafta-2--><svg class="p-c07 p-c07--hafta-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 48" aria-hidden="true" focusable="false">
   <path class="c07-yol c07-yol--1" pathLength="1" data-acilis="ciz" d="M24 24H328"/>
   <path class="c07-yol c07-yol--2" pathLength="1" data-acilis="ciz" style="--gecikme:300ms" d="M328 24H632"/>
@@ -2903,7 +2971,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="33" class="slayt d-liste s-y34" data-bolum="otuz-gun" data-plan="Y34" data-zemin="kagit" data-ag="kose" data-ag-yer="sag">
+<section data-no="35" class="slayt d-liste s-y34" data-bolum="otuz-gun" data-plan="Y34" data-zemin="kagit" data-ag="kose" data-ag-yer="sag">
   <div class="yer yer-c07" data-tasi="c07-hafta"><!--parca:C07 hafta-3--><svg class="p-c07 p-c07--hafta-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 48" aria-hidden="true" focusable="false">
   <path class="c07-yol c07-yol--1" pathLength="1" data-acilis="ciz" d="M24 24H328"/>
   <path class="c07-yol c07-yol--2" pathLength="1" data-acilis="ciz" style="--gecikme:300ms" d="M328 24H632"/>
@@ -2961,7 +3029,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="34" class="slayt d-liste s-y35" data-bolum="otuz-gun" data-plan="Y35" data-zemin="kagit" data-ag="yok" data-ag-yer="sag-ust" data-kamera="sag-ust">
+<section data-no="36" class="slayt d-liste s-y35" data-bolum="otuz-gun" data-plan="Y35" data-zemin="kagit" data-ag="yok" data-ag-yer="sag-ust" data-kamera="sag-ust">
   <div class="yer yer-c07" data-tasi="c07-hafta"><!--parca:C07 hafta-4--><svg class="p-c07 p-c07--hafta-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 48" aria-hidden="true" focusable="false">
   <path class="c07-yol c07-yol--1" pathLength="1" data-acilis="ciz" d="M24 24H328"/>
   <path class="c07-yol c07-yol--2" pathLength="1" data-acilis="ciz" style="--gecikme:300ms" d="M328 24H632"/>
@@ -3020,7 +3088,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="35" class="slayt d-tam s-y36" data-bolum="otuz-gun" data-plan="Y36" data-zemin="gece" data-ag="yok" data-ag-yer="ust" data-kamera="ust">
+<section data-no="37" class="slayt d-tam s-y36" data-bolum="otuz-gun" data-plan="Y36" data-zemin="gece" data-ag="yok" data-ag-yer="ust" data-kamera="ust">
   <figure class="gorsel gorsel--ikiz-sol"><img src="medya/gorsel/G02.jpg" alt="Yol, bir ay önce: sisin içinde birkaç metre sonra kaybolan dar toprak yol" style="object-position: 12% 50%"></figure>
   <figure class="gorsel gorsel--ikiz-sag"><img src="medya/gorsel/G03.jpg" alt="Yol, bugün: aynı yol, aynı kadraj; berrak sabahta tepeye ve açık ufka kadar görünür" style="object-position: 12% 50%"></figure>
   <div data-sahne="sis" data-alan="sol"></div>
@@ -3028,42 +3096,51 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <div class="alan alan--ust koyu-yazi">
       <div class="tam-yazi">
         <h2 class="t-buyuk"><span class="zk-vurgu">Fark</span> Et!</h2>
-        <p class="t-alt"><span class="bitisik">30 gün önceki senle,</span> bugünkü sen arasındaki farka bak!</p>
+        <p class="t-alt duz" data-adim="1"><span class="bitisik">30 gün önceki senle,</span> bugünkü sen arasındaki farka bak!</p>
       </div>
   </div>
 </section>
 
-<section data-no="36" class="slayt d-sema s-y41" data-bolum="otuz-gun" data-plan="Y41" data-zemin="gece" data-ag="sessiz" data-ag-yer="sag-alt">
+<section data-no="38" class="slayt d-ifade s-y40" data-bolum="otuz-gun" data-plan="Y40" data-zemin="turuncu" data-ag="yok" data-ag-yer="ust" data-kamera="ust">
+  <div class="alan anlam-alan">
+      <p class="anlam-soz t-dev" data-adim="1" data-efekt="bam">Anlamak derin bir mevzudur.</p>
+  </div>
+  <div class="alan aci-alan">
+      <h2 class="aci-soz t-buyuk"><span class="tacli">Krallar<span class="tac-yer" aria-hidden="true"><svg class="tac tac--kral" viewBox="0 0 104 72" width="104" height="72" focusable="false" data-acilis="perde-ust" style="--gecikme:350ms"><path pathLength="1" data-acilis="ciz" data-ciz-sure="760" d="M14 62 L8 18 L32 40 L52 8 L72 40 L96 18 L90 62 Z"/><path pathLength="1" data-acilis="ciz" data-ciz-sure="520" d="M16 52 H88"/><circle pathLength="1" data-acilis="ciz" data-ciz-sure="360" cx="52" cy="8" r="5"/><circle pathLength="1" data-acilis="ciz" data-ciz-sure="360" cx="8" cy="18" r="4"/><circle pathLength="1" data-acilis="ciz" data-ciz-sure="360" cx="96" cy="18" r="4"/></svg></span></span> gibi, <span class="tacli">kraliçeler<span class="tac-yer" aria-hidden="true"><svg class="tac tac--kralice" viewBox="0 0 104 72" width="104" height="72" focusable="false" data-acilis="perde-ust" style="--gecikme:650ms"><path pathLength="1" data-acilis="ciz" data-ciz-sure="760" d="M12 62 C16 44 24 34 30 46 C36 30 44 22 52 12 C60 22 68 30 74 46 C80 34 88 44 92 62"/><path pathLength="1" data-acilis="ciz" data-ciz-sure="520" d="M12 62 Q52 54 92 62"/><circle pathLength="1" data-acilis="ciz" data-ciz-sure="360" cx="52" cy="7" r="5"/><circle pathLength="1" data-acilis="ciz" data-ciz-sure="360" cx="30" cy="40" r="3"/><circle pathLength="1" data-acilis="ciz" data-ciz-sure="360" cx="74" cy="40" r="3"/></svg></span></span> gibi acı çekersin!</h2>
+  </div>
+</section>
+
+<section data-no="39" class="slayt d-sema s-y41" data-bolum="otuz-gun" data-plan="Y41" data-zemin="gece" data-ag="sessiz" data-ag-yer="sag-alt">
   <div class="yer yer-c09"><!--parca:C09--><svg class="p-c09 p-halka" aria-hidden="true" viewBox="0 0 560 560" width="560" height="560">
-  <g class="p-c09-zincir p-c09-zincir--4">
+  <g class="p-c09-zincir p-c09-zincir--4" data-adim="1">
     <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:0ms"><path class="p-c09-bant" d="M46 96H98.8A44 44 0 0 1 98.8 184H46A44 44 0 0 1 46 96ZM46 111H98.8A29 29 0 0 1 98.8 169H46A29 29 0 0 1 46 111Z"/></g>
-    <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:130ms"><path class="p-c09-bant" d="M149.8 96H202.6A44 44 0 0 1 202.6 184H149.8A44 44 0 0 1 149.8 96ZM149.8 111H202.6A29 29 0 0 1 202.6 169H149.8A29 29 0 0 1 149.8 111Z"/></g>
+    <g class="p-c09-bakla p-c09-bakla--vurgu" data-acilis="sag" style="--gecikme:130ms"><path class="p-c09-bant" d="M149.8 96H202.6A44 44 0 0 1 202.6 184H149.8A44 44 0 0 1 149.8 96ZM149.8 111H202.6A29 29 0 0 1 202.6 169H149.8A29 29 0 0 1 149.8 111Z"/></g>
     <g class="p-c09-ust" data-acilis="solma" style="--gecikme:430ms"><path class="p-c09-kilif" d="M142.4 133.9A44 44 0 0 0 104.9 96.4M127.5 136A29 29 0 0 0 102.8 111.3"/><path class="p-c09-bant" d="M142.8 140A44.0 44.0 0 0 0 98.8 96V111A29 29 0 0 1 127.8 140Z"/></g>
     <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:260ms"><path class="p-c09-bant" d="M253.6 96H306.4A44 44 0 0 1 306.4 184H253.6A44 44 0 0 1 253.6 96ZM253.6 111H306.4A29 29 0 0 1 306.4 169H253.6A29 29 0 0 1 253.6 111Z"/></g>
-    <g class="p-c09-ust" data-acilis="solma" style="--gecikme:560ms"><path class="p-c09-kilif" d="M246.2 133.9A44 44 0 0 0 208.7 96.4M231.3 136A29 29 0 0 0 206.6 111.3"/><path class="p-c09-bant" d="M246.6 140A44.0 44.0 0 0 0 202.6 96V111A29 29 0 0 1 231.6 140Z"/></g>
-    <g class="p-c09-bakla p-c09-bakla--son" data-acilis="sag" style="--gecikme:390ms"><path class="p-c09-bant" d="M357.4 96H410.2A44 44 0 0 1 410.2 184H357.4A44 44 0 0 1 357.4 96ZM357.4 111H410.2A29 29 0 0 1 410.2 169H357.4A29 29 0 0 1 357.4 111Z"/></g>
+    <g class="p-c09-ust p-c09-ust--vurgu" data-acilis="solma" style="--gecikme:560ms"><path class="p-c09-kilif" d="M246.2 133.9A44 44 0 0 0 208.7 96.4M231.3 136A29 29 0 0 0 206.6 111.3"/><path class="p-c09-bant" d="M246.6 140A44.0 44.0 0 0 0 202.6 96V111A29 29 0 0 1 231.6 140Z"/></g>
+    <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:390ms"><path class="p-c09-bant" d="M357.4 96H410.2A44 44 0 0 1 410.2 184H357.4A44 44 0 0 1 357.4 96ZM357.4 111H410.2A29 29 0 0 1 410.2 169H357.4A29 29 0 0 1 357.4 111Z"/></g>
     <g class="p-c09-ust" data-acilis="solma" style="--gecikme:690ms"><path class="p-c09-kilif" d="M350 133.9A44 44 0 0 0 312.5 96.4M335.1 136A29 29 0 0 0 310.4 111.3"/><path class="p-c09-bant" d="M350.4 140A44.0 44.0 0 0 0 306.4 96V111A29 29 0 0 1 335.4 140Z"/></g>
   </g>
-  <g class="p-c09-zincir p-c09-zincir--5">
-    <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:200ms"><path class="p-c09-bant" d="M46 376H98.8A44 44 0 0 1 98.8 464H46A44 44 0 0 1 46 376ZM46 391H98.8A29 29 0 0 1 98.8 449H46A29 29 0 0 1 46 391Z"/></g>
-    <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:330ms"><path class="p-c09-bant" d="M149.8 376H202.6A44 44 0 0 1 202.6 464H149.8A44 44 0 0 1 149.8 376ZM149.8 391H202.6A29 29 0 0 1 202.6 449H149.8A29 29 0 0 1 149.8 391Z"/></g>
-    <g class="p-c09-ust" data-acilis="solma" style="--gecikme:630ms"><path class="p-c09-kilif" d="M142.4 413.9A44 44 0 0 0 104.9 376.4M127.5 416A29 29 0 0 0 102.8 391.3"/><path class="p-c09-bant" d="M142.8 420A44.0 44.0 0 0 0 98.8 376V391A29 29 0 0 1 127.8 420Z"/></g>
-    <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:460ms"><path class="p-c09-bant" d="M253.6 376H306.4A44 44 0 0 1 306.4 464H253.6A44 44 0 0 1 253.6 376ZM253.6 391H306.4A29 29 0 0 1 306.4 449H253.6A29 29 0 0 1 253.6 391Z"/></g>
-    <g class="p-c09-ust" data-acilis="solma" style="--gecikme:760ms"><path class="p-c09-kilif" d="M246.2 413.9A44 44 0 0 0 208.7 376.4M231.3 416A29 29 0 0 0 206.6 391.3"/><path class="p-c09-bant" d="M246.6 420A44.0 44.0 0 0 0 202.6 376V391A29 29 0 0 1 231.6 420Z"/></g>
-    <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:590ms"><path class="p-c09-bant" d="M357.4 376H410.2A44 44 0 0 1 410.2 464H357.4A44 44 0 0 1 357.4 376ZM357.4 391H410.2A29 29 0 0 1 410.2 449H357.4A29 29 0 0 1 357.4 391Z"/></g>
-    <g class="p-c09-ust" data-acilis="solma" style="--gecikme:890ms"><path class="p-c09-kilif" d="M350 413.9A44 44 0 0 0 312.5 376.4M335.1 416A29 29 0 0 0 310.4 391.3"/><path class="p-c09-bant" d="M350.4 420A44.0 44.0 0 0 0 306.4 376V391A29 29 0 0 1 335.4 420Z"/></g>
-    <g class="p-c09-bakla p-c09-bakla--son" data-acilis="sag" style="--gecikme:720ms"><path class="p-c09-bant" d="M461.2 376H514A44 44 0 0 1 514 464H461.2A44 44 0 0 1 461.2 376ZM461.2 391H514A29 29 0 0 1 514 449H461.2A29 29 0 0 1 461.2 391Z"/></g>
-    <g class="p-c09-ust" data-acilis="solma" style="--gecikme:1020ms"><path class="p-c09-kilif" d="M453.8 413.9A44 44 0 0 0 416.3 376.4M438.9 416A29 29 0 0 0 414.2 391.3"/><path class="p-c09-bant" d="M454.2 420A44.0 44.0 0 0 0 410.2 376V391A29 29 0 0 1 439.2 420Z"/></g>
+  <g class="p-c09-zincir p-c09-zincir--5" data-adim="2">
+    <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:0ms"><path class="p-c09-bant" d="M46 376H98.8A44 44 0 0 1 98.8 464H46A44 44 0 0 1 46 376ZM46 391H98.8A29 29 0 0 1 98.8 449H46A29 29 0 0 1 46 391Z"/></g>
+    <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:130ms"><path class="p-c09-bant" d="M149.8 376H202.6A44 44 0 0 1 202.6 464H149.8A44 44 0 0 1 149.8 376ZM149.8 391H202.6A29 29 0 0 1 202.6 449H149.8A29 29 0 0 1 149.8 391Z"/></g>
+    <g class="p-c09-ust" data-acilis="solma" style="--gecikme:430ms"><path class="p-c09-kilif" d="M142.4 413.9A44 44 0 0 0 104.9 376.4M127.5 416A29 29 0 0 0 102.8 391.3"/><path class="p-c09-bant" d="M142.8 420A44.0 44.0 0 0 0 98.8 376V391A29 29 0 0 1 127.8 420Z"/></g>
+    <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:260ms"><path class="p-c09-bant" d="M253.6 376H306.4A44 44 0 0 1 306.4 464H253.6A44 44 0 0 1 253.6 376ZM253.6 391H306.4A29 29 0 0 1 306.4 449H253.6A29 29 0 0 1 253.6 391Z"/></g>
+    <g class="p-c09-ust" data-acilis="solma" style="--gecikme:560ms"><path class="p-c09-kilif" d="M246.2 413.9A44 44 0 0 0 208.7 376.4M231.3 416A29 29 0 0 0 206.6 391.3"/><path class="p-c09-bant" d="M246.6 420A44.0 44.0 0 0 0 202.6 376V391A29 29 0 0 1 231.6 420Z"/></g>
+    <g class="p-c09-bakla" data-acilis="sag" style="--gecikme:390ms"><path class="p-c09-bant" d="M357.4 376H410.2A44 44 0 0 1 410.2 464H357.4A44 44 0 0 1 357.4 376ZM357.4 391H410.2A29 29 0 0 1 410.2 449H357.4A29 29 0 0 1 357.4 391Z"/></g>
+    <g class="p-c09-ust" data-acilis="solma" style="--gecikme:690ms"><path class="p-c09-kilif" d="M350 413.9A44 44 0 0 0 312.5 376.4M335.1 416A29 29 0 0 0 310.4 391.3"/><path class="p-c09-bant" d="M350.4 420A44.0 44.0 0 0 0 306.4 376V391A29 29 0 0 1 335.4 420Z"/></g>
+    <g class="p-c09-bakla p-c09-bakla--son" data-acilis="sag" style="--gecikme:520ms"><path class="p-c09-bant" d="M461.2 376H514A44 44 0 0 1 514 464H461.2A44 44 0 0 1 461.2 376ZM461.2 391H514A29 29 0 0 1 514 449H461.2A29 29 0 0 1 461.2 391Z"/></g>
+    <g class="p-c09-ust" data-acilis="solma" style="--gecikme:820ms"><path class="p-c09-kilif" d="M453.8 413.9A44 44 0 0 0 416.3 376.4M438.9 416A29 29 0 0 0 414.2 391.3"/><path class="p-c09-bant" d="M454.2 420A44.0 44.0 0 0 0 410.2 376V391A29 29 0 0 1 439.2 420Z"/></g>
   </g>
 </svg><!--/parca:C09--></div>
   <div class="alan alan--ust">
       <h2 class="baslik t-baslik">Nasıl gerçekliğini var ediyorsun?</h2>
       <div class="sema-gruplar">
-        <div class="sema-grup">
+        <div class="sema-grup" data-adim="1">
           <h3 class="t-alt">Gerçeklik 4’lüsü</h3>
           <p class="t-okuma">Duyumsama, anlamlandırma, algılama, gerçeklik</p>
         </div>
-        <div class="sema-grup">
+        <div class="sema-grup" data-adim="2">
           <h3 class="t-alt">Muhteşem 5’li</h3>
           <p class="t-okuma">Sorgulama, anlama, öğrenme, uygulama, dönüşüm</p>
         </div>
@@ -3071,7 +3148,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="37" class="slayt d-ifade s-y42" data-bolum="otuz-gun" data-plan="Y42" data-zemin="kagit" data-ag="kose" data-ag-yer="sag">
+<section data-no="40" class="slayt d-ifade s-y42" data-bolum="otuz-gun" data-plan="Y42" data-zemin="kagit" data-ag="kose" data-ag-yer="sag">
   <svg class="yan-oge" aria-hidden="true" focusable="false" viewBox="0 0 480 288" width="480" height="288">
     <path class="kalin" d="M176 112Q176 144 208 144Q176 144 176 176Q176 144 144 144Q176 144 176 112Z" pathLength="1" data-acilis="ciz" data-ciz-sure="1200" style="--sira:2"/>
     <path d="M330 52Q330 70 348 70Q330 70 330 88Q330 70 312 70Q330 70 330 52Z" pathLength="1" data-acilis="ciz" data-ciz-sure="1000" style="--sira:4"/>
@@ -3082,7 +3159,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <div class="alan">
       <div class="ifade">
         <h2 class="t-buyuk">30 gün boyunca <span class="p-c05">sihir yapmadık</span>. <span class="bitisik">Gizem de yok, sır da yok.</span></h2>
-        <p class="t-alt">Hayatındaki bilinçsiz tercihlerinin tamamını artık senin elinden aldım.</p>
+        <p class="t-alt duz" data-adim="1">Hayatındaki bilinçsiz tercihlerinin tamamını artık senin elinden aldım.</p>
       </div>
   </div>
 </section>
@@ -3120,12 +3197,12 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="ustalik-1"].s-y46 .ayrac { row-gap: var(--bosluk-10); }
   [data-bolum="ustalik-1"].s-y46 .ayrac > h2 { max-width: 1160px; }
   [data-bolum="ustalik-1"].s-y46 .akademi { justify-self: start; color: var(--z-anlam); }
-  /* Y47 · tur 3 (eski Y48 katıldı; eski S016): başlık, 'Çünkü;' ve ilk madde girişte üst bantta. 1. tıkta ikinci madde ile
-     devam satırı açılır; bildirim kartları kenara çekilir; çizgi figürler yazının altındaki bantta (96 624 1728 360, boy 320)
+  /* Y47 · tur 3 (eski Y48 katıldı; eski S016), tur 5: başlık girişte üst bantta; 'Çünkü;' 1., ilk madde 2., ikinci madde 3.,
+     devam satırı 4. tıkta gelir. 3. tıkta bildirim kartları kenara çekilir; çizgi figürler yazının altındaki bantta (96 624 1728 360, boy 320)
      hızlı sırayla oturur, kalkar, yürür, koşar ve dans eder (~5,3 sn). Bant yazıdan 58 sp aşağıda; ağ bu slaytta çıkmaz. */
   [data-bolum="ustalik-1"].s-y47 .alan { left: 96px; top: 96px; width: 1728px; height: 480px; justify-content: flex-start; }
   [data-bolum="ustalik-1"].s-y47 .baslik { margin-bottom: var(--bosluk-8); }
-  [data-bolum="ustalik-1"].s-y47 .cunku { margin: 0 0 var(--bosluk-4); color: var(--z-ikincil); }
+  [data-bolum="ustalik-1"].s-y47 .cunku { margin: 0 0 var(--bosluk-4); font-weight: 500; color: var(--z-ikincil); }
   [data-bolum="ustalik-1"].s-y47 .liste { gap: var(--bosluk-4); }
   [data-bolum="ustalik-1"].s-y47 .devam { margin: var(--bosluk-2) 0 0; padding-left: 72px; font-weight: 600; color: var(--z-ikincil); }
   /* Y49 · ara çizgi ekseni: soru levhası üstte eksenin üstünde, fidanın ve tacın arasında; iki cevap levhası altta, eksenden 48 sp */
@@ -3167,9 +3244,15 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="ustalik-1"].s-y54 .kapaklar { position: absolute; z-index: 1; left: 96px; top: 248px; width: 1728px; display: grid; row-gap: 64px; }
   [data-bolum="ustalik-1"].s-y54 .raf { display: flex; justify-content: space-between; align-items: center; height: 330px; }
   [data-bolum="ustalik-1"].s-y54 .kapak { display: block; width: auto; height: 330px; }
+  /* Tur 5 (Eren, 7 Aralık 2026): başlık girişte, altındaki her yazı satırı ayrı tıkta gelir. Tıkla gelen satır bugünkü
+     kalınlığını ve rengini korur: bu kural yalnız motorun .t-alt[data-adim] vurgusunu ve geçen maddenin sönmesini kaldırır
+     (özgüllük 0,2,1; slayta özel kurallar yine geçerlidir). */
+  [data-bolum="ustalik-1"] :is(p, li).duz { font-weight: 500; color: var(--z-metin); }
+  /* Y47 · tur 5: ikinci madde 4. tıkta geçen madde olur; bugünkü güçlü rengini korur (sönmez) */
+  [data-bolum="ustalik-1"].s-y47 .liste > li.gecti:not(.duz) { color: var(--z-guclu); }
 </style>
 
-<section data-no="38" class="slayt d-ayrac s-y46" data-bolum="ustalik-1" data-plan="Y46" data-zemin="gece" data-ag="tam" data-ag-yer="sol" data-kamera="sol">
+<section data-no="41" class="slayt d-ayrac s-y46" data-bolum="ustalik-1" data-plan="Y46" data-zemin="gece" data-ag="tam" data-ag-yer="sol" data-kamera="sol">
   <figure class="tam-gorsel"><img src="medya/gorsel/G10.jpg" alt="Taş basamaklar: sabah sisinde yamaca tırmanan on iki eski taş basamak" style="object-position: 50% 50%"></figure>
   <div data-sahne="sis" data-alan="sag" data-sis="incelen" data-sahne-sure="4000"></div>
   <div class="alan">
@@ -3180,40 +3263,40 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="39" class="slayt d-liste s-y47" data-bolum="ustalik-1" data-plan="Y47" data-zemin="kagit" data-ag="yok" data-ag-yer="sol-alt" data-kamera="sol-alt" data-ortam="bildirimler figurler" data-figur-adim="1" data-figur-hiz="hizli" data-figur-alan="96 624 1728 360" data-figur-boy="320">
+<section data-no="42" class="slayt d-liste s-y47" data-bolum="ustalik-1" data-plan="Y47" data-zemin="kagit" data-ag="yok" data-ag-yer="sol-alt" data-kamera="sol-alt" data-ortam="bildirimler figurler" data-figur-adim="3" data-figur-hiz="hizli" data-figur-alan="96 624 1728 360" data-figur-boy="320">
   <div class="alan">
       <h2 class="baslik t-baslik">Zihin Kodlama Akademisini Neden Var Ettim?</h2>
-      <p class="cunku t-alt">Çünkü;</p>
+      <p class="cunku t-alt" data-adim="1">Çünkü;</p>
       <ul class="liste">
-        <li class="t-alt">Hızlı ve çözüm odaklı olmalıydık.</li>
-        <li class="t-alt" data-adim="1">Önce ayağa kalkmalıydın.</li>
+        <li class="t-alt duz" data-adim="2">Hızlı ve çözüm odaklı olmalıydık.</li>
+        <li class="t-alt" data-adim="3">Önce ayağa kalkmalıydın.</li>
       </ul>
-      <p class="devam t-alt" data-adim="1">Sonrasında yürüyelim, koşalım hatta dans edelim beraber</p>
+      <p class="devam t-alt" data-adim="4">Sonrasında yürüyelim, koşalım hatta dans edelim beraber</p>
   </div>
 </section>
 
-<section data-no="40" class="slayt d-iki s-y49" data-bolum="ustalik-1" data-plan="Y49" data-zemin="kagit" data-ag="yok" data-ag-yer="sag-alt" data-kamera="sag-alt">
+<section data-no="43" class="slayt d-iki s-y49" data-bolum="ustalik-1" data-plan="Y49" data-zemin="kagit" data-ag="yok" data-ag-yer="sag-alt" data-kamera="sag-alt">
   <figure class="gorsel gorsel--ikiz-sol" data-adim="1" data-acilis="solma"><img src="medya/gorsel/G07.jpg" alt="Kök kesiti: cam panelin ardında toprak; üstte genç fidan, altta geniş ve derin kökler" style="object-position: 100% 50%"></figure>
-  <figure class="gorsel gorsel--ikiz-sag" data-adim="1" data-acilis="solma" data-tasi="g08b-mese"><img src="medya/gorsel/G08B.jpg" alt="Fırtına öncesi meşe: G08&#x27;in yağmursuz varyantı; aynı ağaç ve kadraj, koyu fırtına göğü, yağmur yok" style="object-position: 4% 50%"></figure>
+  <figure class="gorsel gorsel--ikiz-sag" data-adim="2" data-acilis="solma" data-tasi="g08b-mese"><img src="medya/gorsel/G08B.jpg" alt="Fırtına öncesi meşe: G08&#x27;in yağmursuz varyantı; aynı ağaç ve kadraj, koyu fırtına göğü, yağmur yok" style="object-position: 4% 50%"></figure>
   <div class="alan alan--ust">
       <h2 class="levha levha--baslik t-baslik">Zihin Kodlama Akademinin Farkı Nedir?</h2>
       <p class="levha levha--sol t-alt" data-adim="1">Zihin Kodlama Eğitimi, köklenmektir.</p>
-      <p class="levha levha--sag t-alt" data-adim="1">Akademi ise; güçlü bir gövdeyi var edip durmadan büyüyerek yıkılamaz olmaktır.</p>
+      <p class="levha levha--sag t-alt" data-adim="2">Akademi ise; güçlü bir gövdeyi var edip durmadan büyüyerek yıkılamaz olmaktır.</p>
   </div>
 </section>
 
-<section data-no="41" class="slayt d-tam s-y50" data-bolum="ustalik-1" data-plan="Y50" data-zemin="gece" data-ag="yok" data-ag-yer="sag" data-kamera="sag">
+<section data-no="44" class="slayt d-tam s-y50" data-bolum="ustalik-1" data-plan="Y50" data-zemin="gece" data-ag="yok" data-ag-yer="sag" data-kamera="sag">
   <figure class="tam-gorsel" data-tasi="g08b-mese"><img src="medya/gorsel/G08B.jpg" alt="Fırtına öncesi meşe: G08&#x27;in yağmursuz varyantı; aynı ağaç ve kadraj, koyu fırtına göğü, yağmur yok" style="object-position: 50% 50%"></figure>
   <div data-sahne="yagmur" data-alan="sol"></div>
   <div class="alan alan--ust">
       <div class="tam-yazi">
         <h2 class="t-baslik"><span class="t-baglam">Sence fırtına çıktığında, kasırga çıktığında</span> hangisi kasırgayı düşünür, endişelenir?</h2>
-        <p class="t-alt">Bunlar gerçekleştiğinde ne yapacaksın?</p>
+        <p class="t-alt duz" data-adim="1">Bunlar gerçekleştiğinde ne yapacaksın?</p>
       </div>
   </div>
 </section>
 
-<section data-no="42" class="slayt d-sema s-y52" data-bolum="ustalik-1" data-plan="Y52" data-zemin="gece" data-ag="sessiz" data-ag-yer="ust">
+<section data-no="45" class="slayt d-sema s-y52" data-bolum="ustalik-1" data-plan="Y52" data-zemin="gece" data-ag="sessiz" data-ag-yer="ust">
   <div class="yer yer-c10"><!--parca:C10--><div class="p-c10 p-halka" aria-hidden="true" data-acilis="solma">
   <i class="p-c10-kutu p-c10-kutu--dolu" data-tasi="basamak-1"></i>
   <i class="p-c10-kutu p-c10-kutu--dolu" data-tasi="basamak-2"></i>
@@ -3236,24 +3319,24 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </ul>
 </section>
 
-<section data-no="43" class="slayt d-duvar s-y54" data-bolum="ustalik-1" data-plan="Y54" data-zemin="lacivert" data-ag="sessiz" data-ag-yer="sol">
+<section data-no="46" class="slayt d-duvar s-y54" data-bolum="ustalik-1" data-plan="Y54" data-zemin="lacivert" data-ag="sessiz" data-ag-yer="sol">
   <div class="alan">
       <h2 class="baslik t-baslik">Zihin Kodlama Akademisi</h2>
   </div>
-  <div class="kapaklar" data-acilis="yuksel">
+  <div class="kapaklar">
     <div class="raf">
-      <img class="kapak" src="medya/eski/s019-kapak-01.png" alt="Akademi bölüm kapağı, tablette: Güçlü Bir Konsantrasyonun Stratejisi" style="object-view-box: inset(0.00% 30.61% 15.93% 5.44%)">
-      <img class="kapak" src="medya/eski/s019-kapak-02.png" alt="Akademi bölüm kapağı, tablette: Oyundaki Kuralların Derin Nedenleri" style="object-view-box: inset(0.00% 16.35% 1.92% 23.07%)">
-      <img class="kapak" src="medya/eski/s019-kapak-03.png" alt="Akademi bölüm kapağı, tablette: Öz ile Başlayan Kavramları İnşa Etmenin Yolu" style="object-view-box: inset(0.00% 49.30% 1.70% 0.00%)">
-      <img class="kapak" src="medya/eski/s019-kapak-04.png" alt="Akademi bölüm kapağı, tablette: Fiziksel Bedenin Kullanma Kılavuzu" style="object-view-box: inset(0.00% 23.10% 2.08% 16.24%)">
-      <img class="kapak" src="medya/eski/s019-kapak-05.png" alt="Akademi bölüm kapağı, tablette: Gözlem ve Ustaca Bir Gerçeklik Var Etme" style="object-view-box: inset(9.70% 39.46% 17.81% 34.11%)">
+      <img class="kapak" data-adim="1" data-acilis="yuksel" src="medya/eski/s019-kapak-02.png" alt="Akademi bölüm kapağı, tablette: Oyundaki Kuralların Derin Nedenleri" style="object-view-box: inset(0.00% 16.35% 1.92% 23.07%)">
+      <img class="kapak" data-adim="2" data-acilis="yuksel" src="medya/eski/s019-kapak-09.png" alt="Akademi bölüm kapağı, tablette: İçsel Ustalık" style="object-view-box: inset(0.00% 0.00% 1.69% 49.30%)">
+      <img class="kapak" data-adim="3" data-acilis="yuksel" src="medya/eski/s019-kapak-08.png" alt="Akademi bölüm kapağı, tablette: Yaşam Sanatında Ustalık" style="object-view-box: inset(0.00% 24.17% 0.18% 27.72%)">
+      <img class="kapak" data-adim="4" data-acilis="yuksel" src="medya/eski/s019-kapak-03.png" alt="Akademi bölüm kapağı, tablette: Öz ile Başlayan Kavramları İnşa Etmenin Yolu" style="object-view-box: inset(0.00% 49.30% 1.70% 0.00%)">
+      <img class="kapak" data-adim="5" data-acilis="yuksel" src="medya/eski/s019-kapak-04.png" alt="Akademi bölüm kapağı, tablette: Fiziksel Bedenin Kullanma Kılavuzu" style="object-view-box: inset(0.00% 23.10% 2.08% 16.24%)">
     </div>
     <div class="raf">
-      <img class="kapak" src="medya/eski/s019-kapak-06.png" alt="Akademi bölüm kapağı, tablette: İletişim Sanatı" style="object-view-box: inset(0.00% 30.61% 15.93% 5.44%)">
-      <img class="kapak" src="medya/eski/s019-kapak-07.png" alt="Akademi bölüm kapağı, tablette: İlişkilerde Bilgelik" style="object-view-box: inset(0.00% 30.59% 19.70% 5.55%)">
-      <img class="kapak" src="medya/eski/s019-kapak-08.png" alt="Akademi bölüm kapağı, tablette: Yaşam Sanatında Ustalık" style="object-view-box: inset(0.00% 24.17% 0.18% 27.72%)">
-      <img class="kapak" src="medya/eski/s019-kapak-09.png" alt="Akademi bölüm kapağı, tablette: İçsel Ustalık" style="object-view-box: inset(0.00% 0.00% 1.69% 49.30%)">
-      <img class="kapak" src="medya/eski/s019-kapak-10.png" alt="Akademi bölüm kapağı, tablette: Sezgisel ve Yaratıcı Zekanın Stratejisi" style="object-view-box: inset(0.00% 30.57% 11.08% 5.53%)">
+      <img class="kapak" data-adim="6" data-acilis="yuksel" src="medya/eski/s019-kapak-05.png" alt="Akademi bölüm kapağı, tablette: Gözlem ve Ustaca Bir Gerçeklik Var Etme" style="object-view-box: inset(9.70% 39.46% 17.81% 34.11%)">
+      <img class="kapak" data-adim="7" data-acilis="yuksel" src="medya/eski/s019-kapak-01.png" alt="Akademi bölüm kapağı, tablette: Güçlü Bir Konsantrasyonun Stratejisi" style="object-view-box: inset(0.00% 30.61% 15.93% 5.44%)">
+      <img class="kapak" data-adim="8" data-acilis="yuksel" src="medya/eski/s019-kapak-10.png" alt="Akademi bölüm kapağı, tablette: Sezgisel ve Yaratıcı Zekanın Stratejisi" style="object-view-box: inset(0.00% 30.57% 11.08% 5.53%)">
+      <img class="kapak" data-adim="9" data-acilis="yuksel" src="medya/eski/s019-kapak-06.png" alt="Akademi bölüm kapağı, tablette: İletişim Sanatı" style="object-view-box: inset(0.00% 30.61% 15.93% 5.44%)">
+      <img class="kapak" data-adim="10" data-acilis="yuksel" src="medya/eski/s019-kapak-07.png" alt="Akademi bölüm kapağı, tablette: İlişkilerde Bilgelik" style="object-view-box: inset(0.00% 30.59% 19.70% 5.55%)">
     </div>
   </div>
 </section>
@@ -3324,7 +3407,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="ustalik-2"].s-y67 .vurgulu > .no, [data-bolum="ustalik-2"].s-y67b .vurgulu > .no, [data-bolum="ustalik-2"].s-y67c .vurgulu > .no { font-weight: 700; color: var(--turuncu-metin); }
 </style>
 
-<section data-no="44" class="slayt d-liste s-y63" data-bolum="ustalik-2" data-plan="Y63" data-zemin="kagit" data-ag="sessiz" data-ag-yer="sol-alt">
+<section data-no="47" class="slayt d-liste s-y63" data-bolum="ustalik-2" data-plan="Y63" data-zemin="kagit" data-ag="sessiz" data-ag-yer="sol-alt">
   <div class="alan">
       <h2 class="baslik t-baslik"><span class="p-c05">Akademi Eğitiminin Ana Bölümleri;</span></h2>
       <ul class="liste">
@@ -3342,7 +3425,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="45" class="slayt d-soru s-y65a" data-bolum="ustalik-2" data-plan="Y65a" data-zemin="gece" data-ag="kose" data-ag-yer="sag-ust">
+<section data-no="48" class="slayt d-soru s-y65a" data-bolum="ustalik-2" data-plan="Y65a" data-zemin="gece" data-ag="kose" data-ag-yer="sag-ust">
   <div class="yer yer-c35g"><!--parca:C35--><svg class="p-c35 p-halka" aria-hidden="true" viewBox="0 0 520 480" width="520" height="480">
   <path class="p-hl-iz p-c35-beden" d="M24 456H110C82 456 66 444 68 428C70 410 96 402 128 402C148 402 160 396 164 386C170 360 152 320 150 290C148 256 156 232 176 222C204 210 238 212 246 196L247 183.7A38 38 0 1 1 273 183.7L274 196C282 212 316 210 344 222C364 232 372 256 370 290C368 320 350 360 356 386C360 396 372 402 392 402C424 402 450 410 452 428C454 444 438 456 410 456H496" pathLength="1" data-acilis="ciz"/>
   <g class="p-c35-odak" data-acilis="olcek" style="--gecikme:380ms">
@@ -3359,7 +3442,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="46" class="slayt d-liste s-y65" data-bolum="ustalik-2" data-plan="Y65" data-zemin="kagit" data-ag="sessiz" data-ag-yer="sag-alt">
+<section data-no="49" class="slayt d-liste s-y65" data-bolum="ustalik-2" data-plan="Y65" data-zemin="kagit" data-ag="sessiz" data-ag-yer="sag-alt">
   <div class="alan">
       <h2 class="baslik t-baslik"><span class="t-baglam">4’üncü Bölüm:</span> Fiziksel Bedenin Kullanma Kılavuzu</h2>
       <ul class="liste">
@@ -3377,7 +3460,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="47" class="slayt d-soru s-y66" data-bolum="ustalik-2" data-plan="Y66" data-zemin="gece" data-ag="kose" data-ag-yer="sag">
+<section data-no="50" class="slayt d-soru s-y66" data-bolum="ustalik-2" data-plan="Y66" data-zemin="gece" data-ag="kose" data-ag-yer="sag">
   <div class="yer yer-c37" data-cik="1"><!--parca:C37--><svg class="p-c37 p-halka" aria-hidden="true" viewBox="0 0 640 600" width="640" height="600">
   <g class="p-c37-bag p-c37-bag--eski p-c37-bag--kosullu">
     <circle class="p-hl-iz" cx="120" cy="100" r="40" transform="rotate(180 120 100)" pathLength="1" data-acilis="ciz"/>
@@ -3442,7 +3525,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="48" class="slayt d-liste s-y67" data-bolum="ustalik-2" data-plan="Y67" data-zemin="kagit" data-ag="sessiz" data-ag-yer="sag-ust">
+<section data-no="51" class="slayt d-liste s-y67" data-bolum="ustalik-2" data-plan="Y67" data-zemin="kagit" data-ag="sessiz" data-ag-yer="sag-ust">
   <div class="alan">
       <h2 class="baslik t-baslik" data-tasi="y67-baslik"><span class="p-c05"><span class="t-baglam">7’nci Bölüm:</span> İlişkilerde Bilgelik</span></h2>
       <ul class="liste">
@@ -3460,7 +3543,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="49" class="slayt d-liste s-y67b" data-bolum="ustalik-2" data-plan="Y67b" data-zemin="kagit" data-ag="sessiz" data-ag-yer="ust">
+<section data-no="52" class="slayt d-liste s-y67b" data-bolum="ustalik-2" data-plan="Y67b" data-zemin="kagit" data-ag="sessiz" data-ag-yer="ust">
   <div class="alan">
       <h2 class="baslik t-baslik" data-tasi="y67-baslik"><span class="p-c05"><span class="t-baglam">7’nci Bölüm:</span> İlişkilerde Bilgelik</span></h2>
       <ul class="liste">
@@ -3478,7 +3561,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="50" class="slayt d-liste s-y67c" data-bolum="ustalik-2" data-plan="Y67c" data-zemin="kagit" data-ag="sessiz" data-ag-yer="sol-ust">
+<section data-no="53" class="slayt d-liste s-y67c" data-bolum="ustalik-2" data-plan="Y67c" data-zemin="kagit" data-ag="sessiz" data-ag-yer="sol-ust">
   <div class="alan">
       <h2 class="baslik t-baslik" data-tasi="y67-baslik"><span class="p-c05"><span class="t-baglam">7’nci Bölüm:</span> İlişkilerde Bilgelik</span></h2>
       <ul class="liste">
@@ -3494,7 +3577,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 <!-- bolum: 07-deger-teklif.html -->
-<!-- 07-deger-teklif.html · deger-teklif · Y68-Y77b · betik/plan-derle.py ile kuruldu (kurgu-plani.json sürüm 1) · iskelet-imza 73363718c56f064c. Kurallar: anlama/kurulum/kurulum-sartnamesi.md -->
+<!-- 07-deger-teklif.html · deger-teklif · Y68-Y77d · betik/plan-derle.py ile kuruldu (kurgu-plani.json sürüm 1) · iskelet-imza 73363718c56f064c. Kurallar: anlama/kurulum/kurulum-sartnamesi.md -->
 <style>
   [data-bolum="deger-teklif"].slayt .alan { position: absolute; z-index: 2; display: flex; flex-direction: column; justify-content: center; margin: 0; }
   [data-bolum="deger-teklif"].slayt .alan--ust { justify-content: flex-start; }
@@ -3519,18 +3602,18 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="deger-teklif"].s-y68 .iki-sutun { display: grid; gap: 12px; align-content: start; }
   [data-bolum="deger-teklif"].s-y68 .bilgelik { color: var(--z-anlam); }
   [data-bolum="deger-teklif"].s-y68 .hediye-soz { margin-top: 4px; }
-  [data-bolum="deger-teklif"].s-y73 .gorsel--kapak { left: 307px; top: 30px; width: 1306px; height: 735px; }
-  [data-bolum="deger-teklif"].s-y73 .plaka-alan { left: 481px; top: 268px; width: 973px; height: 238px; align-items: center; }
+  /* Y73 · tur 5 (Eren, 7 Aralık 2026): kapak halkası tam ekran (ağ yok); halkanın boş ortası yaklaşık x 250-1692, y 316-748.
+     1. tıkta plaka halkanın üst yarısında; 2. tıkta 26.000 TL çizilir, altında 'Yayına özel' ile 18.000 TL bir arada ortalı,
+     koşul satırı onların altında tam genişlikte ortalı gelir. Kapak sıralarıyla yazı arasındaki boşluklar 24-28 sp. */
+  [data-bolum="deger-teklif"].s-y73 .gorsel--kapak { left: 0; top: 0; width: 1920px; height: 1080px; }
+  [data-bolum="deger-teklif"].s-y73 .plaka-alan { left: 250px; top: 334px; width: 1442px; height: 176px; align-items: center; }
   [data-bolum="deger-teklif"].s-y73 .plaka { align-items: center; column-gap: 40px; padding: 30px 56px 34px; color: var(--z-guclu); }
   [data-bolum="deger-teklif"].s-y73 .plaka-ad { width: min-content; line-height: 1.25; font-weight: 600; color: var(--z-metin); }
   [data-bolum="deger-teklif"].s-y73 .plaka .p-c30::after { right: 0; }
-  [data-bolum="deger-teklif"].s-y73 .fiyat-alan { left: 96px; top: 780px; width: 1728px; height: 190px; display: grid; grid-template-columns: auto auto; justify-content: center; align-items: center; column-gap: 96px; }
+  [data-bolum="deger-teklif"].s-y73 .fiyat-alan { left: 250px; top: 518px; width: 1442px; flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 40px; row-gap: 0; }
   [data-bolum="deger-teklif"].s-y73 .fiyat-alan > * { margin: 0; }
-  [data-bolum="deger-teklif"].s-y73 .fiyat-kosul { display: grid; gap: 6px; align-content: center; }
-  [data-bolum="deger-teklif"].s-y73 .fiyat-kosul > * { margin: 0; }
-  [data-bolum="deger-teklif"].s-y73 .ozel { color: var(--z-anlam); font-weight: 700; }
-  [data-bolum="deger-teklif"].s-y73 .kosul { color: var(--z-metin); font-weight: 600; line-height: 1.3; }
-  [data-bolum="deger-teklif"].s-y73 .kosul > .bitisik { display: block; }
+  [data-bolum="deger-teklif"].s-y73 .ozel { width: min-content; line-height: 1.25; color: var(--z-anlam); font-weight: 700; }
+  [data-bolum="deger-teklif"].s-y73 .kosul { flex: 0 0 100%; text-align: center; white-space: nowrap; color: var(--z-metin); font-weight: 600; line-height: 1.3; }
   [data-bolum="deger-teklif"].s-y73 .fiyat-tutar { color: var(--z-guclu); white-space: nowrap; }
   [data-bolum="deger-teklif"].s-y77 .bonus-baslik { left: 96px; top: 104px; width: 1728px; height: 176px; justify-content: flex-start; align-items: center; gap: 16px; text-align: center; }
   [data-bolum="deger-teklif"].s-y77 .bonus-baslik > * { margin: 0; }
@@ -3547,9 +3630,38 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="deger-teklif"].s-y77b .liste > li::before { display: none; }
   [data-bolum="deger-teklif"].s-y77b .rakam { color: var(--z-anlam); line-height: 1; white-space: nowrap; }
   [data-bolum="deger-teklif"].s-y77b .ozel-not { margin: 48px 0 0; color: var(--z-ikincil); font-weight: 600; }
+  /* Tur 5 (Eren, 7 Aralık 2026): başlık girişte, altındaki her yazı satırı ayrı tıkta gelir. Tıkla gelen satır bugünkü
+     kalınlığını ve rengini korur: bu kural yalnız motorun .t-alt[data-adim] vurgusunu ve geçen maddenin sönmesini kaldırır
+     (özgüllük 0,2,1; slayta özel kurallar yine geçerlidir). */
+  [data-bolum="deger-teklif"] :is(p, li).duz { font-weight: 500; color: var(--z-metin); }
+  /* Y77c · tur 5 (Eren, 7 Aralık 2026; taslak A1 'Yol ve dört durak'): başlık girişte; yol, dört durak ve sondaki turuncu halka
+     girişte kendini çizer. Her tıkta durak yanar (ölçekle) ve o haftanın bilinçsiz tercihi gelir; 1,2 sn sonra turuncu çizgiyle
+     üstü çizilir (C30). 2. haftanın iki tercihi aynı durağın altında. Ağ yok; kamera Y77b'nin noktasında bekler. */
+  [data-bolum="deger-teklif"].s-y77c .alan { left: 96px; top: 96px; width: 1728px; height: 120px; justify-content: flex-start; }
+  [data-bolum="deger-teklif"].s-y77c .yol-cizim { position: absolute; left: 96px; top: 520px; width: 1728px; height: 80px; overflow: visible; }
+  [data-bolum="deger-teklif"].s-y77c .yol-cizim > * { fill: none; stroke: var(--z-cizgi-guclu); stroke-width: 3; stroke-linecap: round; }
+  [data-bolum="deger-teklif"].s-y77c .yol-cizim .durak { fill: var(--z-zemin); stroke-width: 4; }
+  [data-bolum="deger-teklif"].s-y77c .yol-cizim .son-halka { stroke: var(--z-isaret); stroke-width: 4; }
+  [data-bolum="deger-teklif"].s-y77c .yol-cizim .son-isaret { fill: var(--z-isaret); stroke: none; }
+  [data-bolum="deger-teklif"].s-y77c .isik { position: absolute; top: 538px; width: 44px; height: 44px; overflow: visible; }
+  [data-bolum="deger-teklif"].s-y77c .isik circle { fill: var(--z-isaret); }
+  [data-bolum="deger-teklif"].s-y77c .durak-yazi { position: absolute; width: 640px; display: grid; justify-items: center; gap: 10px; text-align: center; }
+  [data-bolum="deger-teklif"].s-y77c .durak-yazi--ust { top: 230px; height: 290px; align-content: end; }
+  [data-bolum="deger-teklif"].s-y77c .durak-yazi--alt { top: 600px; }
+  [data-bolum="deger-teklif"].s-y77c .durak-yazi--alt2 { top: 760px; }
+  [data-bolum="deger-teklif"].s-y77c .hafta { color: var(--z-ikincil); font-weight: 600; }
+  [data-bolum="deger-teklif"].s-y77c .secim { color: var(--z-guclu); font-weight: 700; line-height: 1.15; }
+  /* Y77d · tur 5 (Eren, 7 Aralık 2026; taslak B2 'Dev göz', Higgsfield): girişte yalnız kapalı göz; 1. tıkta söz gelir ve göz açılır
+     (video 1), 2. tıkta alt satır gelir, gözden turuncu ışık yayılır (video 2). Işık videosu açılış videosuyla aynı tam ekran
+     çerçevede, üstünde durur (motorun .tam-gorsel ~ * kuralına girmez). Göz yapay üretimdir, gerçek kişi değildir. */
+  [data-bolum="deger-teklif"].s-y77d .alan { left: 96px; top: 596px; width: 1728px; height: 388px; display: flex; flex-direction: column; justify-content: flex-start; }
+  [data-bolum="deger-teklif"].s-y77d .ifade { justify-items: center; text-align: center; gap: 24px; max-width: none; }
+  [data-bolum="deger-teklif"].s-y77d .ifade > h2 { max-width: 1300px; }
+  [data-bolum="deger-teklif"].s-y77d .goz-isik { position: absolute; inset: 0; }
+  [data-bolum="deger-teklif"].s-y77d .goz-isik > video { display: block; width: 100%; height: 100%; object-fit: cover; }
 </style>
 
-<section data-no="51" class="slayt d-iki s-y68" data-bolum="deger-teklif" data-plan="Y68" data-zemin="gece" data-ag="kose" data-ag-yer="ust">
+<section data-no="54" class="slayt d-iki s-y68" data-bolum="deger-teklif" data-plan="Y68" data-zemin="gece" data-ag="kose" data-ag-yer="ust">
   <figure class="gorsel gorsel--nesne" data-hediye="1"><img src="medya/gorsel/G14.webp" alt="Hediye kutusu: krem el yapımı kağıda sarılı, lacivert kurdeleli, kapağı aralık kutu (saydam zemin)" style="object-fit: contain; object-position: 50% 50%"></figure>
   <div class="alan">
       <div class="iki-yigin">
@@ -3566,43 +3678,73 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="52" class="slayt d-deger s-y73" data-bolum="deger-teklif" data-plan="Y73" data-zemin="lacivert" data-ag="kose" data-ag-yer="sag-alt" data-gecis="akis">
+<section data-no="55" class="slayt d-deger s-y73" data-bolum="deger-teklif" data-plan="Y73" data-zemin="lacivert" data-ag="yok" data-ag-yer="sag-alt" data-kamera="sag-alt" data-gecis="akis">
   <figure class="gorsel gorsel--kapak" data-acilis="solma"><img src="medya/eski/s032-kapaklar.webp" alt="Akademinin yirmi eğitim kapağı tablet ekranlarında; kapaklar ortası boş bir çerçeve halinde dizili" style="object-fit: contain; object-position: 50% 50%"></figure>
   <div class="alan plaka-alan">
-      <p class="p-c13 plaka"><span class="plaka-ad t-taban">Toplam Değer</span> <span class="p-c30 t-buyuk" data-isaret="1">26.000 TL</span></p>
+      <p class="p-c13 plaka" data-adim="1"><span class="plaka-ad t-taban">Toplam Değer</span> <span class="p-c30 t-buyuk" data-isaret="2">26.000 TL</span></p>
   </div>
   <div class="alan fiyat-alan">
-      <div class="fiyat-kosul">
-        <p class="ozel t-taban" data-adim="1">Yayına özel</p>
-        <p class="kosul t-taban" data-adim="1"><span class="bitisik">Vade farksız 6 taksit ·</span> <span class="bitisik">%30 indirimle şimdi katıl</span></p>
-      </div>
-      <p class="fiyat-tutar t-ekran" data-adim="1" data-efekt="fiyat">18.000 TL</p>
+      <p class="ozel t-taban" data-adim="2">Yayına özel</p>
+      <p class="fiyat-tutar t-ekran" data-adim="2" data-efekt="fiyat">18.000 TL</p>
+      <p class="kosul t-taban" data-adim="2">Vade farksız 6 taksit · +1 yıl erişim · %30 indirimle şimdi katıl</p>
   </div>
 </section>
 
-<section data-no="53" class="slayt d-foto s-y77" data-bolum="deger-teklif" data-plan="Y77" data-zemin="gece" data-ag="kose" data-ag-yer="sol-ust">
+<section data-no="56" class="slayt d-foto s-y77" data-bolum="deger-teklif" data-plan="Y77" data-zemin="gece" data-ag="kose" data-ag-yer="sol-ust">
   <div class="alan bonus-baslik">
       <h2 class="t-baslik"><span class="bonus-deger">4.800 TL</span> Değerinde Bonus Hediyeler</h2>
-      <p class="t-alt">Bu yayında akademiye katılanlar için</p>
+      <p class="t-alt duz" data-adim="1">Bu yayında akademiye katılanlar için</p>
   </div>
   <figure class="gorsel gorsel--bonus" data-acilis="yuksel"><img src="medya/eski/s034-bonus.webp" alt="Dört bonus PDF'in kapakları dört telefon ekranında yan yana" style="object-fit: cover; object-view-box: inset(2.8% 0% 42% 0%)"></figure>
   <ul class="bonus-adlar">
-    <li class="t-taban">Hipnotik Dil Kalıpları</li>
-    <li class="t-taban">Fiziksel Bedenini Ustaca Kullanmanın Stratejisi</li>
-    <li class="t-taban">Hayatının Yönünü Belirleme Stratejisi</li>
-    <li class="t-taban">Özdenetim: Tüm Özkavramların Nedeni</li>
+    <li class="t-taban" data-adim="2">Hipnotik Dil Kalıpları</li>
+    <li class="t-taban" data-adim="3">Fiziksel Bedenini Ustaca Kullanmanın Stratejisi</li>
+    <li class="t-taban" data-adim="4">Hayatının Yönünü Belirleme Stratejisi</li>
+    <li class="t-taban" data-adim="5">Özdenetim: Tüm Özkavramların Nedeni</li>
   </ul>
 </section>
 
-<section data-no="54" class="slayt d-liste s-y77b" data-bolum="deger-teklif" data-plan="Y77b" data-zemin="lacivert" data-ag="kose" data-ag-yer="sag-alt">
+<section data-no="57" class="slayt d-liste s-y77b" data-bolum="deger-teklif" data-plan="Y77b" data-zemin="lacivert" data-ag="kose" data-ag-yer="sag-alt">
   <div class="alan">
       <h2 class="ozel-baslik t-baslik"><span class="p-c05">Canlı Yayına Özel</span></h2>
       <ul class="liste">
-        <li class="t-alt"><span class="rakam t-baslik">%30</span> indirim</li>
-        <li class="t-alt"><span class="rakam t-baslik">6</span> taksit fırsatı</li>
-        <li class="t-alt"><span class="rakam t-baslik">+1 yıl</span> eğitim panellerine erişim</li>
+        <li class="t-alt duz" data-adim="1"><span class="rakam t-baslik">%30</span> indirim</li>
+        <li class="t-alt duz" data-adim="2"><span class="rakam t-baslik">6</span> taksit fırsatı</li>
+        <li class="t-alt duz" data-adim="3"><span class="rakam t-baslik">+1 yıl</span> eğitim panellerine erişim</li>
       </ul>
-      <p class="ozel-not t-taban">Not: Sadece bu canlı yayında akademiye katılanlar için</p>
+      <p class="ozel-not t-taban" data-adim="3">Not: Sadece bu canlı yayında akademiye katılanlar için</p>
+  </div>
+</section>
+
+<section data-no="58" class="slayt d-liste s-y77c" data-bolum="deger-teklif" data-plan="Y77c" data-zemin="kagit" data-ag="yok" data-ag-yer="sag-alt" data-kamera="sag-alt">
+  <div class="alan"><h2 class="baslik t-baslik">Geçtiğimiz 4 canlı yayında</h2></div>
+  <svg class="yol-cizim" aria-hidden="true" focusable="false" viewBox="0 0 1728 80" width="1728" height="80">
+    <path class="yol" pathLength="1" data-acilis="ciz" data-ciz-sure="1100" d="M0 40H1668"/>
+    <circle class="durak" pathLength="1" data-acilis="ciz" data-ciz-sure="240" style="--gecikme:500ms" cx="284" cy="40" r="12"/>
+    <circle class="durak" pathLength="1" data-acilis="ciz" data-ciz-sure="240" style="--gecikme:660ms" cx="684" cy="40" r="12"/>
+    <circle class="durak" pathLength="1" data-acilis="ciz" data-ciz-sure="240" style="--gecikme:820ms" cx="1084" cy="40" r="12"/>
+    <circle class="durak" pathLength="1" data-acilis="ciz" data-ciz-sure="240" style="--gecikme:980ms" cx="1484" cy="40" r="12"/>
+    <circle class="son-halka" pathLength="1" data-acilis="ciz" data-ciz-sure="420" style="--gecikme:1250ms" cx="1700" cy="40" r="26" transform="rotate(180 1700 40)"/>
+    <circle class="son-isaret" pathLength="1" data-acilis="ciz" data-ciz-sure="260" style="--gecikme:1600ms" cx="1700" cy="40" r="9"/>
+  </svg>
+  <svg class="isik" data-adim="1" data-acilis="olcek" aria-hidden="true" focusable="false" viewBox="0 0 44 44" style="left:358px"><circle cx="22" cy="22" r="14"/></svg><div class="durak-yazi durak-yazi--ust" data-adim="1" style="left:60px"><p class="secim t-alt"><span class="p-c30">Hikaye anlatma</span></p><p class="hafta t-taban">1. hafta</p></div>
+  <svg class="isik" data-adim="2" data-acilis="olcek" aria-hidden="true" focusable="false" viewBox="0 0 44 44" style="left:758px"><circle cx="22" cy="22" r="14"/></svg><div class="durak-yazi durak-yazi--alt" data-adim="2" style="left:460px"><p class="hafta t-taban">2. hafta</p><p class="secim t-alt"><span class="p-c30">Şikayet etme</span></p></div>
+  <div class="durak-yazi durak-yazi--alt2" data-adim="3" style="left:460px"><p class="secim t-alt"><span class="p-c30">Kaygı, endişe ve korku</span></p></div>
+  <svg class="isik" data-adim="4" data-acilis="olcek" aria-hidden="true" focusable="false" viewBox="0 0 44 44" style="left:1158px"><circle cx="22" cy="22" r="14"/></svg><div class="durak-yazi durak-yazi--ust" data-adim="4" style="left:860px"><p class="secim t-alt"><span class="p-c30">Para ve ilişkiler</span></p><p class="hafta t-taban">3. hafta</p></div>
+  <svg class="isik" data-adim="5" data-acilis="olcek" aria-hidden="true" focusable="false" viewBox="0 0 44 44" style="left:1558px"><circle cx="22" cy="22" r="14"/></svg><div class="durak-yazi durak-yazi--alt" data-adim="5" style="left:1260px"><p class="hafta t-taban">4. hafta</p><p class="secim t-alt"><span class="p-c30">Sağlık, mutluluk</span> <br><span class="p-c30">ve başarı</span></p></div>
+</section>
+
+<section data-no="59" class="slayt d-ifade s-y77d" data-bolum="deger-teklif" data-plan="Y77d" data-zemin="gece" data-ag="yok" data-ag-yer="sag-alt" data-kamera="sag-alt">
+  <div class="tam-gorsel" aria-hidden="true">
+    <video src="medya/video/goz-acilis.mp4" poster="medya/video/goz-kapali.webp" muted playsinline preload="auto" data-adim-oynat="1"></video>
+    <div class="goz-isik" data-adim="2" data-acilis="solma"><video src="medya/video/goz-isik.mp4" poster="medya/video/goz-isik.webp" muted playsinline preload="auto" data-adim-oynat="2"></video></div>
+  </div>
+  <div class="alan">
+    <div class="ifade">
+      <p class="etiket t-taban" data-adim="1">Şimdi de Akademi için;</p>
+      <h2 class="t-baslik" data-adim="1">Gözlerin açık uyuma tercihini elinden alacağım.</h2>
+      <p class="t-alt" data-adim="2">Uyuman için hiçbir sebebin kalmayacak.</p>
+    </div>
   </div>
 </section>
 
@@ -3680,31 +3822,35 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="aile"].s-y84b .kosul { color: var(--z-metin); font-weight: 600; line-height: 1.3; }
   [data-bolum="aile"].s-y84b .kosul > .bitisik { display: block; }
   [data-bolum="aile"].s-y84b .fiyat-tutar { color: var(--z-guclu); white-space: nowrap; }
+  /* Tur 5 (Eren, 7 Aralık 2026): başlık girişte, altındaki her yazı satırı ayrı tıkta gelir. Tıkla gelen satır bugünkü
+     kalınlığını ve rengini korur: bu kural yalnız motorun .t-alt[data-adim] vurgusunu ve geçen maddenin sönmesini kaldırır
+     (özgüllük 0,2,1; slayta özel kurallar yine geçerlidir). */
+  [data-bolum="aile"] :is(p, li).duz { font-weight: 500; color: var(--z-metin); }
 </style>
 
-<section data-no="55" class="slayt d-ayrac s-y78" data-bolum="aile" data-plan="Y78" data-zemin="gece" data-ag="tam" data-ag-yer="sol" data-kamera="sol">
+<section data-no="60" class="slayt d-ayrac s-y78" data-bolum="aile" data-plan="Y78" data-zemin="gece" data-ag="tam" data-ag-yer="sol" data-kamera="sol">
   <figure class="gorsel gorsel--bant"><img src="medya/gorsel/G05.jpg" alt="Sırtta yürüyen siluetler: gün doğumunda arkadan görülen küçük topluluk; biri ötekine elini uzatır" style="object-position: 50% 92.8%" data-goruntu="kenburns"></figure>
   <div class="alan">
       <div class="ayrac">
         <h2 class="t-ekran">ZK <span class="zk-vurgu">Ailesinin</span> bir üyesi oluyorsun.</h2>
-        <p class="t-alt">Herkes birbirine her konuda destek oluyor.</p>
+        <p class="t-alt duz" data-adim="1">Herkes birbirine her konuda destek oluyor.</p>
       </div>
   </div>
 </section>
 
-<section data-no="56" class="slayt d-foto s-y79" data-bolum="aile" data-plan="Y79" data-zemin="kagit" data-ag="kose" data-ag-yer="sol-alt">
+<section data-no="61" class="slayt d-foto s-y79" data-bolum="aile" data-plan="Y79" data-zemin="kagit" data-ag="kose" data-ag-yer="sol-alt">
   <div class="alan baslik-alan">
       <h2 class="t-baslik">Birbirinizin deneyiminden beraber öğreniyorsunuz.</h2>
       <div class="yol-satir">
-        <p class="t-taban">Önce Zihin Kodlama sonra Akademi</p>
-        <p class="t-taban">Aynen senin yaptığın ve yapacağın gibi</p>
+        <p class="t-taban" data-adim="1">Önce Zihin Kodlama sonra Akademi</p>
+        <p class="t-taban" data-adim="2">Aynen senin yaptığın ve yapacağın gibi</p>
       </div>
   </div>
   <figure class="gorsel gorsel--paylasim gorsel--uye-1" data-acilis="yuksel"><img src="medya/eski/s035-uye-1.png" alt="Zihin Kodlama Ailesi grubunda bir üyenin paylaşımı: videoları her dinleyişte farklı aydınlanma (ekran görüntüsü)" style="object-fit: contain; object-position: 50% 50%"></figure>
   <figure class="gorsel gorsel--paylasim gorsel--uye-2" data-acilis="yuksel"><img src="medya/eski/s035-uye-2.png" alt="Zihin Kodlama Ailesi grubunda bir mezunun ve Akademi öğrencisinin paylaşımı (ekran görüntüsü)" style="object-fit: contain; object-position: 50% 50%"></figure>
 </section>
 
-<section data-no="57" class="slayt d-soz s-y80" data-bolum="aile" data-plan="Y80" data-zemin="gece" data-ag="yok" data-ag-yer="alt" data-kamera="alt" data-ortam="baloncuklar">
+<section data-no="62" class="slayt d-soz s-y80" data-bolum="aile" data-plan="Y80" data-zemin="gece" data-ag="yok" data-ag-yer="alt" data-kamera="alt" data-ortam="baloncuklar">
   <!-- C24 baloncuklar: data-ortam ile motor çizer (kenarlarda, en çok 4); yazı alanı ve iki görüntü arasındaki boşlukta durur -->
   <div class="alan">
       <figure class="soz">
@@ -3718,7 +3864,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <figure class="gorsel gorsel--paylasim gorsel--soz-2" data-acilis="yuksel"><img src="medya/eski/s036-uye-2.png" alt="Zihin Kodlama Ailesi grubunda Zihin Kodlama Çocuk Eğitimi paylaşımı (ekran görüntüsü)" style="object-fit: contain; object-position: 50% 50%"></figure>
 </section>
 
-<section data-no="58" class="slayt d-foto s-y81" data-bolum="aile" data-plan="Y81" data-zemin="kagit" data-ag="kose" data-ag-yer="sag-alt">
+<section data-no="63" class="slayt d-foto s-y81" data-bolum="aile" data-plan="Y81" data-zemin="kagit" data-ag="kose" data-ag-yer="sag-alt">
   <figure class="gorsel gorsel--sertifika" data-acilis="yuksel"><img src="medya/eski/s037-tema.png" alt="TEMA Vakfı hatıra ormanı sertifikası: Zihin Kodlama Ailesi adına Karaman Gökçeköy Hatıra Ormanı'na bağışlanan 3.047 fidan" style="object-fit: contain; object-position: 50% 50%"></figure>
   <div class="yer yer-c45" data-adim="1"><!--parca:C45--><svg class="p-c45 p-halka" aria-hidden="true" viewBox="0 0 320 420" width="320" height="420">
   <path class="p-hl-iz p-c45-yer" d="M160 396H40" pathLength="1" data-acilis="ciz" data-ciz-sure="480"/>
@@ -3758,7 +3904,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="59" class="slayt d-foto s-y82" data-bolum="aile" data-plan="Y82" data-zemin="gece" data-ag="kose" data-ag-yer="sag">
+<section data-no="64" class="slayt d-foto s-y82" data-bolum="aile" data-plan="Y82" data-zemin="gece" data-ag="kose" data-ag-yer="sag">
   <figure class="gorsel gorsel--harita" data-acilis="yuksel"><img src="medya/eski/s038-harita.webp" alt="Yaşadım Diyebilmen İçin paneli: Türkiye haritasında kitap ulaştırılan kurumlar ve süreç sayıları" style="object-fit: contain; object-position: 50% 50%"></figure>
   <figure class="gorsel gorsel--kitap" data-acilis="yuksel"><img src="medya/eski/s038-kitap.png" alt="Kurumlara gönderilmek üzere kolilere yerleştirilmiş kitaplar ve üst yazılar" style="object-fit: cover; object-view-box: inset(15.84% 0% 42.34% 72.97%)"></figure>
   <div class="alan">
@@ -3770,7 +3916,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="60" class="slayt d-foto s-y83" data-bolum="aile" data-plan="Y83" data-zemin="lacivert" data-ag="yok" data-ag-yer="sag-ust" data-gecis="akis">
+<section data-no="65" class="slayt d-foto s-y83" data-bolum="aile" data-plan="Y83" data-zemin="lacivert" data-ag="yok" data-ag-yer="sag-ust" data-gecis="akis">
   <figure class="gorsel gorsel--tam"><img src="medya/gorsel/G21.jpg" alt="Boş sahne: koyu mavi kadife perdeler arasında tahta sahne; tepeden inen ışık huzmesinde yerde beyaz bir maske" style="object-position: 50% 50%"></figure>
   <div class="alan">
       <div class="tiyatro">
@@ -3780,7 +3926,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="61" class="slayt d-soru s-y84" data-bolum="aile" data-plan="Y84" data-zemin="kagit" data-ag="kose" data-ag-yer="ust">
+<section data-no="66" class="slayt d-soru s-y84" data-bolum="aile" data-plan="Y84" data-zemin="kagit" data-ag="kose" data-ag-yer="ust">
   <figure class="gorsel gorsel--yari-sag"><img src="medya/gorsel/G23B.jpg" alt="Aralık kapı: loş odada aralık duran ahşap kapı; kulp ışığın girdiği kenarda, yere ince ışık çizgisi düşüyor" style="object-position: 100% 50%" data-goruntu="kenburns"></figure>
   <div class="alan">
       <div class="soru">
@@ -3790,7 +3936,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </div>
 </section>
 
-<section data-no="62" class="slayt d-deger s-y84b" data-bolum="aile" data-plan="Y84b" data-zemin="lacivert" data-ag="kose" data-ag-yer="sol-ust">
+<section data-no="67" class="slayt d-deger s-y84b" data-bolum="aile" data-plan="Y84b" data-zemin="lacivert" data-ag="kose" data-ag-yer="sol-ust">
   <figure class="gorsel gorsel--kapak" data-acilis="solma"><img src="medya/eski/s032-kapaklar.webp" alt="Akademinin yirmi eğitim kapağı tablet ekranlarında; kapaklar ortası boş bir çerçeve halinde dizili" style="object-fit: contain; object-position: 50% 50%"></figure>
   <div class="alan plaka-alan">
       <p class="p-c13 plaka"><span class="plaka-ad t-taban">Toplam Değer</span> <span class="plaka-tutar t-buyuk">26.000 TL<span class="p-c13__ciz" aria-hidden="true"></span></span></p>
@@ -3798,7 +3944,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   <div class="alan fiyat-alan">
       <div class="fiyat-kosul">
         <p class="ozel t-taban">Yayına özel</p>
-        <p class="kosul t-taban"><span class="bitisik">Vade farksız 6 taksit ·</span> <span class="bitisik">%30 indirimle şimdi katıl</span></p>
+        <p class="kosul t-taban"><span class="bitisik">Vade farksız 6 taksit · +1 yıl erişim ·</span> <span class="bitisik">%30 indirimle şimdi katıl</span></p>
       </div>
       <p class="fiyat-tutar t-ekran" data-efekt="fiyat">18.000 TL</p>
   </div>
@@ -3840,7 +3986,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="kapanis"].s-y116 .iki-tek { display: grid; gap: 40px; align-content: start; }
   [data-bolum="kapanis"].s-y116 .iki-tek > h2 { margin-bottom: 16px; }
   [data-bolum="kapanis"].s-y116 .hediye-satir > .bitisik { display: block; }
-  [data-bolum="kapanis"].s-y116 .hediye-panel { text-wrap: balance; color: var(--z-ikincil); }
+  [data-bolum="kapanis"].s-y116 .hediye-panel { text-wrap: balance; font-weight: 500; color: var(--z-ikincil); }
   [data-bolum="kapanis"].s-y116 .hediye-satir [data-efekt="sayac"] { font-weight: 800; color: var(--z-anlam); }
   /* Y118 · Tur 4 düzeltmesi (Eren, 6 Aralık 2026: "kalpleri daha belirgin emojiler yapabiliriz, sevgi emojileri olabilir"):
      motorun çizgi kalpleri bu slaytta dolu kalp emojisine döner. Üç ton sırayla: turuncu (motorun o-vc'si, her üçüncü kalp),
@@ -3853,26 +3999,30 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   [data-bolum="kapanis"].s-y118 > .ortam-kat .o-sprite:nth-child(3n+1) .o-c { fill: var(--z-isaret); stroke: var(--z-guclu); }
   [data-bolum="kapanis"].s-y118 > .ortam-kat .o-sprite:nth-child(3n) .o-c { fill: var(--z-anlam); stroke: var(--z-guclu); }
   [data-bolum="kapanis"].s-y118 .alan { left: 96px; top: 96px; width: 1404px; height: 444px; }
+  /* Tur 5 (Eren, 7 Aralık 2026): başlık girişte, altındaki her yazı satırı ayrı tıkta gelir. Tıkla gelen satır bugünkü
+     kalınlığını ve rengini korur: bu kural yalnız motorun .t-alt[data-adim] vurgusunu ve geçen maddenin sönmesini kaldırır
+     (özgüllük 0,2,1; slayta özel kurallar yine geçerlidir). */
+  [data-bolum="kapanis"] :is(p, li).duz { font-weight: 500; color: var(--z-metin); }
 </style>
 
-<section data-no="63" class="slayt d-iki s-y116" data-bolum="kapanis" data-plan="Y116" data-zemin="gece" data-ag="kose" data-ag-yer="ust">
+<section data-no="68" class="slayt d-iki s-y116" data-bolum="kapanis" data-plan="Y116" data-zemin="gece" data-ag="kose" data-ag-yer="ust">
   <figure class="gorsel gorsel--hediye" data-acilis="solma"><img src="medya/eski/s041-hediye.png" alt="Mezuniyet hediyeleri: beş PDF kapağı, Akademi'nin ilk videosu ve üç özel yayın kapağı" style="object-fit: cover; object-view-box: inset(31% 28.4% 4% 2.8%)"></figure>
   <div class="alan">
       <div class="iki-tek">
         <h2 class="t-baslik">Mezuniyet Hediyesi</h2>
-        <p class="hediye-satir t-alt"><span class="bitisik"><span data-efekt="sayac">5</span> hediye PDF</span> <span class="bitisik"><span data-efekt="sayac">1</span> hediye video</span> <span class="bitisik"><span data-efekt="sayac">3</span> hediye yayın</span></p>
-        <p class="hediye-panel t-alt">Hediye pdf’lerde videolarla beraber yüklenecek panelinize</p>
+        <p class="hediye-satir t-alt duz" data-adim="1"><span class="bitisik"><span data-efekt="sayac">5</span> hediye PDF</span> <span class="bitisik"><span data-efekt="sayac">1</span> hediye video</span> <span class="bitisik"><span data-efekt="sayac">3</span> hediye yayın</span></p>
+        <p class="hediye-panel t-alt" data-adim="2">Hediye pdf’lerde videolarla beraber yüklenecek panelinize</p>
       </div>
   </div>
 </section>
 
-<section data-no="64" class="slayt d-tam s-y118" data-bolum="kapanis" data-plan="Y118" data-zemin="gece" data-ag="yok" data-ag-yer="sol" data-kamera="sol" data-ortam="kalpler" data-kalp-sayi="24">
+<section data-no="69" class="slayt d-tam s-y118" data-bolum="kapanis" data-plan="Y118" data-zemin="gece" data-ag="yok" data-ag-yer="sol" data-kamera="sol" data-ortam="kalpler" data-kalp-sayi="24">
   <!-- C26 kalpler: data-ortam ile motor çizer (en çok 24, en geç 60 sn'de durur); tur 4 düzeltmesinde bölüm stili onları dolu kalp emojisine çevirir (turuncu, kağıt beyazı, açık turuncu); yazının arkasında kalır -->
   <figure class="tam-gorsel"><img src="medya/gorsel/G18.jpg" alt="El ele siluetler: gün batımında tepede el ele duran yetişkinler, arkadan" style="object-view-box: inset(25.4% 15% 0% 10%)" data-goruntu="kenburns"></figure>
   <div class="alan alan--ust koyu-yazi">
       <div class="tam-yazi">
         <h2 class="t-buyuk">Son Söz</h2>
-        <p class="t-alt">Ne Mutlu “İyi Ki Bu Oyunda Beraber Varız!” Diyebilene!</p>
+        <p class="t-alt duz" data-adim="1">Ne Mutlu “İyi Ki Bu Oyunda Beraber Varız!” Diyebilene!</p>
       </div>
   </div>
 </section>
